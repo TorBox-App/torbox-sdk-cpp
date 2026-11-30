@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(torbox-sdk VERSION 9.3.2026112508 LANGUAGES CXX)
+project(torbox-sdk VERSION 9.3.2026113002 LANGUAGES CXX)
 
 include(GNUInstallDirs)
 
@@ -219,6 +219,10 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/GetChangelogsJsonResponse_data_inner.h
     model/GetConfirmationCodeResponse.cpp
     model/GetConfirmationCodeResponse.h
+    model/GetDownloadListResponse.cpp
+    model/GetDownloadListResponse.h
+    model/GetDownloadListResponse_data_inner.cpp
+    model/GetDownloadListResponse_data_inner.h
     model/GetHosterListResponse.cpp
     model/GetHosterListResponse.h
     model/GetHosterListResponse_data_inner.cpp
@@ -241,8 +245,8 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/GetOauthIntegrationsResponse_data.h
     model/GetQueuedDownloadsResponse.cpp
     model/GetQueuedDownloadsResponse.h
-    model/GetQueuedDownloadsResponse_data_inner.cpp
-    model/GetQueuedDownloadsResponse_data_inner.h
+    model/GetQueuedDownloadsResponseDataInner.cpp
+    model/GetQueuedDownloadsResponseDataInner.h
     model/GetReferralDataResponse.cpp
     model/GetReferralDataResponse.h
     model/GetReferralDataResponse_data.cpp
@@ -299,10 +303,10 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/GetTorrentInfoResponse_data_files_inner.h
     model/GetTorrentListResponse.cpp
     model/GetTorrentListResponse.h
-    model/GetTorrentListResponse_data_inner.cpp
-    model/GetTorrentListResponse_data_inner.h
-    model/GetTorrentListResponse_data_inner_files_inner.cpp
-    model/GetTorrentListResponse_data_inner_files_inner.h
+    model/GetTorrentListResponseDataInner.cpp
+    model/GetTorrentListResponseDataInner.h
+    model/GetTorrentListResponseDataInner_files_inner.cpp
+    model/GetTorrentListResponseDataInner_files_inner.h
     model/GetTransactionsResponse.cpp
     model/GetTransactionsResponse.h
     model/GetTransactionsResponse_data_inner.cpp
@@ -315,8 +319,8 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/GetUsenetCachedAvailabilityResponse.h
     model/GetUsenetListResponse.cpp
     model/GetUsenetListResponse.h
-    model/GetUsenetListResponse_data_inner.cpp
-    model/GetUsenetListResponse_data_inner.h
+    model/GetUsenetListResponseDataInner.cpp
+    model/GetUsenetListResponseDataInner.h
     model/GetUserDataResponse.cpp
     model/GetUserDataResponse.h
     model/GetUserDataResponse_data.cpp
@@ -327,8 +331,8 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/GetUserDataResponse_data_settings_dashboard_filter.h
     model/GetUserRssFeedsResponse.cpp
     model/GetUserRssFeedsResponse.h
-    model/GetUserRssFeedsResponse_data_inner.cpp
-    model/GetUserRssFeedsResponse_data_inner.h
+    model/GetUserRssFeedsResponseDataInner.cpp
+    model/GetUserRssFeedsResponseDataInner.h
     model/GetUserStatsResponse.cpp
     model/GetUserStatsResponse.h
     model/GetUserStatsResponse_data.cpp
@@ -355,8 +359,8 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/GetWebDownloadCachedAvailabilityResponse.h
     model/GetWebDownloadListResponse.cpp
     model/GetWebDownloadListResponse.h
-    model/GetWebDownloadListResponse_data_inner.cpp
-    model/GetWebDownloadListResponse_data_inner.h
+    model/GetWebDownloadListResponseDataInner.cpp
+    model/GetWebDownloadListResponseDataInner.h
     model/HTTPValidationError.cpp
     model/HTTPValidationError.h
     model/LinkDiscordRolesResponse.cpp
@@ -425,6 +429,10 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/RequestWebDownloadLinksPostResponse.h
     model/ResetNewsServerAccountPasswordResponse.cpp
     model/ResetNewsServerAccountPasswordResponse.h
+    model/SearchDownloadsResponse.cpp
+    model/SearchDownloadsResponse.h
+    model/SearchDownloadsResponse_data_inner.cpp
+    model/SearchDownloadsResponse_data_inner.h
     model/SendTestNotificationResponse.cpp
     model/SendTestNotificationResponse.h
     model/StartDeviceCodeAuthorizationProcessResponse.cpp
@@ -452,6 +460,8 @@ target_sources(${PROJECT_NAME} PRIVATE
 # apis
     api/AssistantApi.cpp
     api/AssistantApi.h
+    api/DownloadsApi.cpp
+    api/DownloadsApi.h
     api/GeneralApi.cpp
     api/GeneralApi.h
     api/IntegrationsApi.cpp
@@ -495,7 +505,6 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/schema_ir.generated.chunk2.cpp
     model/schema_ir.generated.chunk3.cpp
     model/schema_ir.generated.chunk4.cpp
-    model/schema_ir.generated.chunk5.cpp
     model/Oas31SchemaRegistry.h
 )
 

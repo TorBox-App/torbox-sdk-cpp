@@ -714,7 +714,7 @@ boost::json::object GetWebDownloadListResponse::toJsonObject_internal() const
         }
         object["detail"] = JsonValueConverter<std::string>::toJsonValue(getDetail());
         if (m_DataIsSet) {
-            object["data"] = JsonValueConverter<std::vector<GetWebDownloadListResponse_data_inner>>::toJsonValue(getData());
+            object["data"] = JsonValueConverter<boost::json::value>::toJsonValue(getData());
         }
     return object;
 }
@@ -773,13 +773,11 @@ void GetWebDownloadListResponse::fromJsonObject_internal(boost::json::object con
     {
         const auto DataIt = object.find("data");
         if (DataIt != object.end()) {
-            if (!DataIt->value().is_null()) {
             try {
-                setData(JsonValueConverter<std::vector<GetWebDownloadListResponse_data_inner>>::fromJsonValue(DataIt->value()));
+                setData(JsonValueConverter<boost::json::value>::fromJsonValue(DataIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
                     "Decode failed for 'data' in GetWebDownloadListResponse: " + std::string(ex.what()));
-            }
             }
         }
     }
@@ -816,12 +814,12 @@ void GetWebDownloadListResponse::setDetail(std::string value)
     
     m_Detail = std::move(value);
 }
-std::vector<GetWebDownloadListResponse_data_inner> GetWebDownloadListResponse::getData() const
+boost::json::value GetWebDownloadListResponse::getData() const
 {
     return m_Data;
 }
 
-void GetWebDownloadListResponse::setData(std::vector<GetWebDownloadListResponse_data_inner> value)
+void GetWebDownloadListResponse::setData(boost::json::value value)
 {
     
     m_Data = std::move(value);

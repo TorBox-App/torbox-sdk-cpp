@@ -19,9 +19,9 @@
 #ifndef TORBOX_MODEL_GetUsenetListResponse_MODEL_H_
 #define TORBOX_MODEL_GetUsenetListResponse_MODEL_H_
 
-#include "GetUsenetListResponse_data_inner.h"
 #include <string>
 #include <vector>
+#include "AnyType.h"
 #include <memory>
 #include <boost/json.hpp>
 #include "NullableField.h"
@@ -70,8 +70,8 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::vector<GetUsenetListResponse_data_inner> getData() const;
-    void setData(std::vector<GetUsenetListResponse_data_inner> value);
+    boost::json::value getData() const;
+    void setData(boost::json::value value);
 
 protected:
     //////////////////////////////////////
@@ -87,7 +87,7 @@ protected:
     std::string m_Error = "";
     bool m_ErrorIsSet = false;
     std::string m_Detail = "";
-    std::vector<GetUsenetListResponse_data_inner> m_Data;
+    boost::json::value m_Data = boost::json::value();
     bool m_DataIsSet = false;
 };
 

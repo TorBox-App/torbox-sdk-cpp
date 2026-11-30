@@ -11,16 +11,16 @@
  */
 
 /*
- * GetTorrentListResponse_data_inner.h
+ * GetTorrentListResponseDataInner.h
  *
  * 
  */
 
-#ifndef TORBOX_MODEL_GetTorrentListResponse_data_inner_MODEL_H_
-#define TORBOX_MODEL_GetTorrentListResponse_data_inner_MODEL_H_
+#ifndef TORBOX_MODEL_GetTorrentListResponseDataInner_MODEL_H_
+#define TORBOX_MODEL_GetTorrentListResponseDataInner_MODEL_H_
 
-#include "GetTorrentListResponse_data_inner_files_inner.h"
 #include <string>
+#include "GetTorrentListResponseDataInner_files_inner.h"
 #include <vector>
 #include <memory>
 #include <boost/json.hpp>
@@ -34,12 +34,12 @@ namespace model {
 /// <summary>
 /// 
 /// </summary>
-class GetTorrentListResponse_data_inner
+class GetTorrentListResponseDataInner
 {
 public:
-    GetTorrentListResponse_data_inner() = default;
-    explicit GetTorrentListResponse_data_inner(boost::json::value const& value);
-    virtual ~GetTorrentListResponse_data_inner() = default;
+    GetTorrentListResponseDataInner() = default;
+    explicit GetTorrentListResponseDataInner(boost::json::value const& value);
+    virtual ~GetTorrentListResponseDataInner() = default;
 
     std::string toJsonString(bool prettyJson = false) const;
     void fromJsonString(std::string const& jsonString);
@@ -47,7 +47,7 @@ public:
     void fromJsonValue(boost::json::value const& value);
 
     /////////////////////////////////////////////
-    /// GetTorrentListResponse_data_inner members
+    /// GetTorrentListResponseDataInner members
 
     /// <summary>
     /// 
@@ -178,8 +178,8 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::vector<GetTorrentListResponse_data_inner_files_inner> getFiles() const;
-    void setFiles(std::vector<GetTorrentListResponse_data_inner_files_inner> value);
+    std::vector<GetTorrentListResponseDataInner_files_inner> getFiles() const;
+    void setFiles(std::vector<GetTorrentListResponseDataInner_files_inner> value);
 
     /// <summary>
     /// 
@@ -294,7 +294,6 @@ protected:
 
 protected:
     std::int64_t m_Id = 0L;
-    bool m_IdIsSet = false;
     std::string m_Auth_id = "";
     bool m_Auth_idIsSet = false;
     double m_Server = 0.0;
@@ -335,7 +334,7 @@ protected:
     bool m_Expires_atIsSet = false;
     bool m_Download_present = false;
     bool m_Download_presentIsSet = false;
-    std::vector<GetTorrentListResponse_data_inner_files_inner> m_Files;
+    std::vector<GetTorrentListResponseDataInner_files_inner> m_Files;
     bool m_FilesIsSet = false;
     std::string m_Download_path = "";
     bool m_Download_pathIsSet = false;
@@ -373,12 +372,12 @@ protected:
     bool m_AirlockedIsSet = false;
 };
 
-std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetTorrentListResponse_data_inner>>& data);
+std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetTorrentListResponseDataInner>>& data);
 
-void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetTorrentListResponse_data_inner>>& vec, const std::string& json);
+void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetTorrentListResponseDataInner>>& vec, const std::string& json);
 
-GetTorrentListResponse_data_inner fromJsonValue_GetTorrentListResponse_data_inner(boost::json::value const& value);
+GetTorrentListResponseDataInner fromJsonValue_GetTorrentListResponseDataInner(boost::json::value const& value);
 
 }
 }
-#endif /* TORBOX_MODEL_GetTorrentListResponse_data_inner_MODEL_H_ */
+#endif /* TORBOX_MODEL_GetTorrentListResponseDataInner_MODEL_H_ */

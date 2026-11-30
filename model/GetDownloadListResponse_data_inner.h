@@ -11,15 +11,14 @@
  */
 
 /*
- * GetWebDownloadListResponse_data_inner.h
+ * GetDownloadListResponse_data_inner.h
  *
  * 
  */
 
-#ifndef TORBOX_MODEL_GetWebDownloadListResponse_data_inner_MODEL_H_
-#define TORBOX_MODEL_GetWebDownloadListResponse_data_inner_MODEL_H_
+#ifndef TORBOX_MODEL_GetDownloadListResponse_data_inner_MODEL_H_
+#define TORBOX_MODEL_GetDownloadListResponse_data_inner_MODEL_H_
 
-#include "GetTorrentListResponse_data_inner_files_inner.h"
 #include <string>
 #include <vector>
 #include <memory>
@@ -34,12 +33,12 @@ namespace model {
 /// <summary>
 /// 
 /// </summary>
-class GetWebDownloadListResponse_data_inner
+class GetDownloadListResponse_data_inner
 {
 public:
-    GetWebDownloadListResponse_data_inner() = default;
-    explicit GetWebDownloadListResponse_data_inner(boost::json::value const& value);
-    virtual ~GetWebDownloadListResponse_data_inner() = default;
+    GetDownloadListResponse_data_inner() = default;
+    explicit GetDownloadListResponse_data_inner(boost::json::value const& value);
+    virtual ~GetDownloadListResponse_data_inner() = default;
 
     std::string toJsonString(bool prettyJson = false) const;
     void fromJsonString(std::string const& jsonString);
@@ -47,7 +46,13 @@ public:
     void fromJsonValue(boost::json::value const& value);
 
     /////////////////////////////////////////////
-    /// GetWebDownloadListResponse_data_inner members
+    /// GetDownloadListResponse_data_inner members
+
+    /// <summary>
+    /// 
+    /// </summary>
+    std::string getDownloadType() const;
+    void setDownloadType(std::string value);
 
     /// <summary>
     /// 
@@ -66,12 +71,6 @@ public:
     /// </summary>
     std::string getUpdatedAt() const;
     void setUpdatedAt(std::string value);
-
-    /// <summary>
-    /// 
-    /// </summary>
-    std::string getAuthId() const;
-    void setAuthId(std::string value);
 
     /// <summary>
     /// 
@@ -100,12 +99,6 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::string getOriginalUrl() const;
-    void setOriginalUrl(std::string value);
-
-    /// <summary>
-    /// 
-    /// </summary>
     double getEta() const;
     void setEta(double value);
 
@@ -124,18 +117,6 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::string getDownloadId() const;
-    void setDownloadId(std::string value);
-
-    /// <summary>
-    /// 
-    /// </summary>
-    std::vector<GetTorrentListResponse_data_inner_files_inner> getFiles() const;
-    void setFiles(std::vector<GetTorrentListResponse_data_inner_files_inner> value);
-
-    /// <summary>
-    /// 
-    /// </summary>
     bool isActive() const;
     void setActive(bool value);
 
@@ -148,26 +129,8 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    bool isDownloadPresent() const;
-    void setDownloadPresent(bool value);
-
-    /// <summary>
-    /// 
-    /// </summary>
-    bool isDownloadFinished() const;
-    void setDownloadFinished(bool value);
-
-    /// <summary>
-    /// 
-    /// </summary>
-    std::string getExpiresAt() const;
-    void setExpiresAt(std::string value);
-
-    /// <summary>
-    /// 
-    /// </summary>
-    std::string getError() const;
-    void setError(std::string value);
+    bool isAirlocked() const;
+    void setAirlocked(bool value);
 
     /// <summary>
     /// 
@@ -178,26 +141,56 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    double getServer() const;
-    void setServer(double value);
-
-    /// <summary>
-    /// 
-    /// </summary>
-    std::vector<std::string> getAlternativeHashes() const;
-    void setAlternativeHashes(std::vector<std::string> value);
-
-    /// <summary>
-    /// 
-    /// </summary>
     std::vector<std::string> getTags() const;
     void setTags(std::vector<std::string> value);
 
     /// <summary>
     /// 
     /// </summary>
-    bool isAirlocked() const;
-    void setAirlocked(bool value);
+    std::string getMagnet() const;
+    void setMagnet(std::string value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    double getUploadSpeed() const;
+    void setUploadSpeed(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    std::int64_t getSeeds() const;
+    void setSeeds(std::int64_t value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    std::int64_t getPeers() const;
+    void setPeers(std::int64_t value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    double getRatio() const;
+    void setRatio(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    bool isRPrivate() const;
+    void setRPrivate(bool value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    bool isSeedTorrent() const;
+    void setSeedTorrent(bool value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    std::string getOriginalUrl() const;
+    void setOriginalUrl(std::string value);
 
 protected:
     //////////////////////////////////////
@@ -209,14 +202,14 @@ protected:
 
 
 protected:
+    std::string m_Download_type = "";
+    bool m_Download_typeIsSet = false;
     std::int64_t m_Id = 0L;
     bool m_IdIsSet = false;
     std::string m_Created_at = "";
     bool m_Created_atIsSet = false;
     std::string m_Updated_at = "";
     bool m_Updated_atIsSet = false;
-    std::string m_Auth_id = "";
-    bool m_Auth_idIsSet = false;
     std::string m_Name = "";
     bool m_NameIsSet = false;
     std::string m_Hash = "";
@@ -225,48 +218,46 @@ protected:
     bool m_Download_stateIsSet = false;
     double m_Download_speed = 0.0;
     bool m_Download_speedIsSet = false;
-    std::string m_Original_url = "";
-    bool m_Original_urlIsSet = false;
     double m_Eta = 0.0;
     bool m_EtaIsSet = false;
     double m_Progress = 0.0;
     bool m_ProgressIsSet = false;
     std::int64_t m_Size = 0L;
     bool m_SizeIsSet = false;
-    std::string m_Download_id = "";
-    bool m_Download_idIsSet = false;
-    std::vector<GetTorrentListResponse_data_inner_files_inner> m_Files;
-    bool m_FilesIsSet = false;
     bool m_Active = false;
     bool m_ActiveIsSet = false;
     bool m_Cached = false;
     bool m_CachedIsSet = false;
-    bool m_Download_present = false;
-    bool m_Download_presentIsSet = false;
-    bool m_Download_finished = false;
-    bool m_Download_finishedIsSet = false;
-    std::string m_Expires_at = "";
-    bool m_Expires_atIsSet = false;
-    std::string m_Error = "";
-    bool m_ErrorIsSet = false;
-    std::string m_Cached_at = "";
-    bool m_Cached_atIsSet = false;
-    double m_Server = 0.0;
-    bool m_ServerIsSet = false;
-    std::vector<std::string> m_Alternative_hashes;
-    bool m_Alternative_hashesIsSet = false;
-    std::vector<std::string> m_Tags;
-    bool m_TagsIsSet = false;
     bool m_Airlocked = false;
     bool m_AirlockedIsSet = false;
+    std::string m_Cached_at = "";
+    bool m_Cached_atIsSet = false;
+    std::vector<std::string> m_Tags;
+    bool m_TagsIsSet = false;
+    std::string m_Magnet = "";
+    bool m_MagnetIsSet = false;
+    double m_Upload_speed = 0.0;
+    bool m_Upload_speedIsSet = false;
+    std::int64_t m_Seeds = 0L;
+    bool m_SeedsIsSet = false;
+    std::int64_t m_Peers = 0L;
+    bool m_PeersIsSet = false;
+    double m_Ratio = 0.0;
+    bool m_RatioIsSet = false;
+    bool m_r_private = false;
+    bool m_r_privateIsSet = false;
+    bool m_Seed_torrent = false;
+    bool m_Seed_torrentIsSet = false;
+    std::string m_Original_url = "";
+    bool m_Original_urlIsSet = false;
 };
 
-std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetWebDownloadListResponse_data_inner>>& data);
+std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetDownloadListResponse_data_inner>>& data);
 
-void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetWebDownloadListResponse_data_inner>>& vec, const std::string& json);
+void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetDownloadListResponse_data_inner>>& vec, const std::string& json);
 
-GetWebDownloadListResponse_data_inner fromJsonValue_GetWebDownloadListResponse_data_inner(boost::json::value const& value);
+GetDownloadListResponse_data_inner fromJsonValue_GetDownloadListResponse_data_inner(boost::json::value const& value);
 
 }
 }
-#endif /* TORBOX_MODEL_GetWebDownloadListResponse_data_inner_MODEL_H_ */
+#endif /* TORBOX_MODEL_GetDownloadListResponse_data_inner_MODEL_H_ */

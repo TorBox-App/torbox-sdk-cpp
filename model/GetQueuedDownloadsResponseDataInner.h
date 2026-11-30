@@ -11,13 +11,13 @@
  */
 
 /*
- * GetQueuedDownloadsResponse_data_inner.h
+ * GetQueuedDownloadsResponseDataInner.h
  *
  * 
  */
 
-#ifndef TORBOX_MODEL_GetQueuedDownloadsResponse_data_inner_MODEL_H_
-#define TORBOX_MODEL_GetQueuedDownloadsResponse_data_inner_MODEL_H_
+#ifndef TORBOX_MODEL_GetQueuedDownloadsResponseDataInner_MODEL_H_
+#define TORBOX_MODEL_GetQueuedDownloadsResponseDataInner_MODEL_H_
 
 #include <string>
 #include <vector>
@@ -33,12 +33,12 @@ namespace model {
 /// <summary>
 /// 
 /// </summary>
-class GetQueuedDownloadsResponse_data_inner
+class GetQueuedDownloadsResponseDataInner
 {
 public:
-    GetQueuedDownloadsResponse_data_inner() = default;
-    explicit GetQueuedDownloadsResponse_data_inner(boost::json::value const& value);
-    virtual ~GetQueuedDownloadsResponse_data_inner() = default;
+    GetQueuedDownloadsResponseDataInner() = default;
+    explicit GetQueuedDownloadsResponseDataInner(boost::json::value const& value);
+    virtual ~GetQueuedDownloadsResponseDataInner() = default;
 
     std::string toJsonString(bool prettyJson = false) const;
     void fromJsonString(std::string const& jsonString);
@@ -46,7 +46,7 @@ public:
     void fromJsonValue(boost::json::value const& value);
 
     /////////////////////////////////////////////
-    /// GetQueuedDownloadsResponse_data_inner members
+    /// GetQueuedDownloadsResponseDataInner members
 
     /// <summary>
     /// 
@@ -113,7 +113,6 @@ protected:
 
 protected:
     std::int64_t m_Id = 0L;
-    bool m_IdIsSet = false;
     std::string m_Created_at = "";
     bool m_Created_atIsSet = false;
     std::string m_Magnet = "";
@@ -132,12 +131,12 @@ protected:
     bool m_Seed_torrent_overrideIsSet = false;
 };
 
-std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetQueuedDownloadsResponse_data_inner>>& data);
+std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetQueuedDownloadsResponseDataInner>>& data);
 
-void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetQueuedDownloadsResponse_data_inner>>& vec, const std::string& json);
+void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetQueuedDownloadsResponseDataInner>>& vec, const std::string& json);
 
-GetQueuedDownloadsResponse_data_inner fromJsonValue_GetQueuedDownloadsResponse_data_inner(boost::json::value const& value);
+GetQueuedDownloadsResponseDataInner fromJsonValue_GetQueuedDownloadsResponseDataInner(boost::json::value const& value);
 
 }
 }
-#endif /* TORBOX_MODEL_GetQueuedDownloadsResponse_data_inner_MODEL_H_ */
+#endif /* TORBOX_MODEL_GetQueuedDownloadsResponseDataInner_MODEL_H_ */

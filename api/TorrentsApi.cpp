@@ -2428,7 +2428,7 @@ TorrentsApi::getTorrentInfoFromFile(
 
 std::shared_ptr<GetTorrentListResponse>
 TorrentsApi::getTorrentList(
-    const boost::optional<std::int64_t>& id, const boost::optional<bool>& bypassCache, const boost::optional<std::int64_t>& offset, const boost::optional<std::int64_t>& limit, const boost::optional<bool>& files, const boost::optional<bool>& active) {
+    const boost::optional<std::int64_t>& id, const boost::optional<bool>& bypassCache, const boost::optional<std::int64_t>& offset, const boost::optional<std::int64_t>& limit, const boost::optional<bool>& files, const boost::optional<bool>& active, const boost::optional<bool>& cached, const boost::optional<bool>& airlocked, const boost::optional<bool>& hasTags, const boost::optional<std::vector<std::string>>& tag, const boost::optional<std::string>& tagMatch, const boost::optional<std::vector<std::string>>& downloadState, const boost::optional<std::vector<std::string>>& progress, const boost::optional<std::vector<std::string>>& downloadSpeed, const boost::optional<std::vector<std::string>>& eta, const boost::optional<std::vector<std::string>>& size, const boost::optional<bool>& r_private, const boost::optional<bool>& seed, const boost::optional<bool>& hasMagnet, const boost::optional<std::vector<std::string>>& seeds, const boost::optional<std::vector<std::string>>& peers, const boost::optional<std::vector<std::string>>& uploadSpeed, const boost::optional<std::vector<std::string>>& ratio) {
     std::string serializedRequestBody;
     std::string path = operationServerPrefix(m_context, "https://api.torbox.app") + "/v1/api/torrents/mylist";
     std::map<std::string, std::string> headers;
@@ -2496,6 +2496,193 @@ TorrentsApi::getTorrentList(
             queryParameterSeparator,
             "active",
             *active,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (cached) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "cached",
+            *cached,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (airlocked) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "airlocked",
+            *airlocked,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (hasTags) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "has_tags",
+            *hasTags,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (tag) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "tag",
+            *tag,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (tagMatch) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "tag_match",
+            *tagMatch,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (downloadState) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "download_state",
+            *downloadState,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (progress) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "progress",
+            *progress,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (downloadSpeed) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "download_speed",
+            *downloadSpeed,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (eta) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "eta",
+            *eta,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (size) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "size",
+            *size,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (r_private) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "private",
+            *r_private,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (seed) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "seed",
+            *seed,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (hasMagnet) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "has_magnet",
+            *hasMagnet,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (seeds) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "seeds",
+            *seeds,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (peers) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "peers",
+            *peers,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (uploadSpeed) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "upload_speed",
+            *uploadSpeed,
+            "form",
+            true,
+            false,
+            false);
+    }
+    if (ratio) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "ratio",
+            *ratio,
             "form",
             true,
             false,

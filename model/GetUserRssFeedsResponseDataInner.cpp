@@ -51,7 +51,7 @@
 // parse/serialization of valid instances matching the generated types.
 // ============================================================================
 
-#include "GetUserRssFeedsResponse_data_inner.h"
+#include "GetUserRssFeedsResponseDataInner.h"
 
 #include <cstddef>
 #include <cstdint>
@@ -659,12 +659,12 @@ void writePrettyJson(std::ostream& output, boost::json::value const& value, std:
 
 
 
-GetUserRssFeedsResponse_data_inner::GetUserRssFeedsResponse_data_inner(boost::json::value const& value)
+GetUserRssFeedsResponseDataInner::GetUserRssFeedsResponseDataInner(boost::json::value const& value)
 {
     fromJsonValue(value);
 }
 
-std::string GetUserRssFeedsResponse_data_inner::toJsonString(bool prettyJson /* = false */) const
+std::string GetUserRssFeedsResponseDataInner::toJsonString(bool prettyJson /* = false */) const
 {
     const auto value = toJsonValue();
     if (!prettyJson) {
@@ -677,7 +677,7 @@ std::string GetUserRssFeedsResponse_data_inner::toJsonString(bool prettyJson /* 
     return output.str();
 }
 
-void GetUserRssFeedsResponse_data_inner::fromJsonString(std::string const& jsonString)
+void GetUserRssFeedsResponseDataInner::fromJsonString(std::string const& jsonString)
 {
     torbox::model::detail::schema_validation::ExactJsonValue exactJson = torbox::model::detail::schema_validation::parseExactJson(jsonString);
     torbox::model::detail::schema_validation::requireModelConvertibleJson(exactJson);
@@ -685,32 +685,30 @@ void GetUserRssFeedsResponse_data_inner::fromJsonString(std::string const& jsonS
     fromJsonValue(exactJson.value);
 }
 
-boost::json::value GetUserRssFeedsResponse_data_inner::toJsonValue() const
+boost::json::value GetUserRssFeedsResponseDataInner::toJsonValue() const
 {
     return boost::json::value(toJsonObject_internal());
 }
 
-void GetUserRssFeedsResponse_data_inner::fromJsonValue(boost::json::value const& value)
+void GetUserRssFeedsResponseDataInner::fromJsonValue(boost::json::value const& value)
 {
     if (!value.is_object()) {
-        throw std::invalid_argument("Expected a JSON object for GetUserRssFeedsResponse_data_inner");
+        throw std::invalid_argument("Expected a JSON object for GetUserRssFeedsResponseDataInner");
     }
     fromJsonObject_internal(value.as_object());
 }
 
-GetUserRssFeedsResponse_data_inner fromJsonValue_GetUserRssFeedsResponse_data_inner(boost::json::value const& value)
+GetUserRssFeedsResponseDataInner fromJsonValue_GetUserRssFeedsResponseDataInner(boost::json::value const& value)
 {
-    GetUserRssFeedsResponse_data_inner result;
+    GetUserRssFeedsResponseDataInner result;
     result.fromJsonValue(value);
     return result;
 }
 
-boost::json::object GetUserRssFeedsResponse_data_inner::toJsonObject_internal() const
+boost::json::object GetUserRssFeedsResponseDataInner::toJsonObject_internal() const
 {
     boost::json::object object;
-        if (m_IdIsSet) {
-            object["id"] = JsonValueConverter<std::int64_t>::toJsonValue(getId());
-        }
+        object["id"] = JsonValueConverter<std::int64_t>::toJsonValue(getId());
         if (m_Created_atIsSet) {
             object["created_at"] = JsonValueConverter<std::string>::toJsonValue(getCreatedAt());
         }
@@ -762,9 +760,8 @@ boost::json::object GetUserRssFeedsResponse_data_inner::toJsonObject_internal() 
     return object;
 }
 
-void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::object const& object)
+void GetUserRssFeedsResponseDataInner::fromJsonObject_internal(boost::json::object const& object)
 {
-    m_IdIsSet = false;
     m_Id = {};
     m_Created_atIsSet = false;
     m_Created_at = {};
@@ -806,9 +803,11 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setId(JsonValueConverter<std::int64_t>::fromJsonValue(IdIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'id' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'id' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
+        } else {
+            throw std::invalid_argument("Required field 'id' not found in GetUserRssFeedsResponseDataInner");
         }
     }
     {
@@ -819,7 +818,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setCreatedAt(JsonValueConverter<std::string>::fromJsonValue(Created_atIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'created_at' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'created_at' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -832,7 +831,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setLastChecked(JsonValueConverter<std::string>::fromJsonValue(Last_checkedIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'last_checked' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'last_checked' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -845,7 +844,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setAuthId(JsonValueConverter<std::string>::fromJsonValue(Auth_idIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'auth_id' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'auth_id' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -858,7 +857,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setName(JsonValueConverter<std::string>::fromJsonValue(NameIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'name' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'name' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -871,7 +870,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setUrl(JsonValueConverter<std::string>::fromJsonValue(UrlIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'url' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'url' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -884,7 +883,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setSource(JsonValueConverter<std::string>::fromJsonValue(SourceIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'source' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'source' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -897,7 +896,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setSourceName(JsonValueConverter<std::string>::fromJsonValue(Source_nameIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'source_name' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'source_name' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -910,7 +909,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setDoRegex(JsonValueConverter<std::string>::fromJsonValue(Do_regexIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'do_regex' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'do_regex' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -923,7 +922,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setDontRegex(JsonValueConverter<std::string>::fromJsonValue(Dont_regexIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'dont_regex' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'dont_regex' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -936,7 +935,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setStatus(JsonValueConverter<std::string>::fromJsonValue(StatusIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'status' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'status' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -949,7 +948,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setScanInterval(JsonValueConverter<double>::fromJsonValue(Scan_intervalIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'scan_interval' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'scan_interval' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -962,7 +961,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setDontOlderThan(JsonValueConverter<double>::fromJsonValue(Dont_older_thanIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'dont_older_than' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'dont_older_than' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -975,7 +974,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setStatusMessage(JsonValueConverter<std::string>::fromJsonValue(Status_messageIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'status_message' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'status_message' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -988,7 +987,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setType(JsonValueConverter<std::string>::fromJsonValue(TypeIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'type' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'type' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1001,7 +1000,7 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setState(JsonValueConverter<std::string>::fromJsonValue(StateIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'state' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'state' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1014,212 +1013,211 @@ void GetUserRssFeedsResponse_data_inner::fromJsonObject_internal(boost::json::ob
                 setTorrentSeeding(JsonValueConverter<double>::fromJsonValue(Torrent_seedingIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'torrent_seeding' in GetUserRssFeedsResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'torrent_seeding' in GetUserRssFeedsResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
 }
 
-std::int64_t GetUserRssFeedsResponse_data_inner::getId() const
+std::int64_t GetUserRssFeedsResponseDataInner::getId() const
 {
     return m_Id;
 }
 
-void GetUserRssFeedsResponse_data_inner::setId(std::int64_t value)
+void GetUserRssFeedsResponseDataInner::setId(std::int64_t value)
 {
     
     m_Id = std::move(value);
-    m_IdIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getCreatedAt() const
+std::string GetUserRssFeedsResponseDataInner::getCreatedAt() const
 {
     return m_Created_at;
 }
 
-void GetUserRssFeedsResponse_data_inner::setCreatedAt(std::string value)
+void GetUserRssFeedsResponseDataInner::setCreatedAt(std::string value)
 {
     
     m_Created_at = std::move(value);
     m_Created_atIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getLastChecked() const
+std::string GetUserRssFeedsResponseDataInner::getLastChecked() const
 {
     return m_Last_checked;
 }
 
-void GetUserRssFeedsResponse_data_inner::setLastChecked(std::string value)
+void GetUserRssFeedsResponseDataInner::setLastChecked(std::string value)
 {
     
     m_Last_checked = std::move(value);
     m_Last_checkedIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getAuthId() const
+std::string GetUserRssFeedsResponseDataInner::getAuthId() const
 {
     return m_Auth_id;
 }
 
-void GetUserRssFeedsResponse_data_inner::setAuthId(std::string value)
+void GetUserRssFeedsResponseDataInner::setAuthId(std::string value)
 {
     
     m_Auth_id = std::move(value);
     m_Auth_idIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getName() const
+std::string GetUserRssFeedsResponseDataInner::getName() const
 {
     return m_Name;
 }
 
-void GetUserRssFeedsResponse_data_inner::setName(std::string value)
+void GetUserRssFeedsResponseDataInner::setName(std::string value)
 {
     
     m_Name = std::move(value);
     m_NameIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getUrl() const
+std::string GetUserRssFeedsResponseDataInner::getUrl() const
 {
     return m_Url;
 }
 
-void GetUserRssFeedsResponse_data_inner::setUrl(std::string value)
+void GetUserRssFeedsResponseDataInner::setUrl(std::string value)
 {
     
     m_Url = std::move(value);
     m_UrlIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getSource() const
+std::string GetUserRssFeedsResponseDataInner::getSource() const
 {
     return m_Source;
 }
 
-void GetUserRssFeedsResponse_data_inner::setSource(std::string value)
+void GetUserRssFeedsResponseDataInner::setSource(std::string value)
 {
     
     m_Source = std::move(value);
     m_SourceIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getSourceName() const
+std::string GetUserRssFeedsResponseDataInner::getSourceName() const
 {
     return m_Source_name;
 }
 
-void GetUserRssFeedsResponse_data_inner::setSourceName(std::string value)
+void GetUserRssFeedsResponseDataInner::setSourceName(std::string value)
 {
     
     m_Source_name = std::move(value);
     m_Source_nameIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getDoRegex() const
+std::string GetUserRssFeedsResponseDataInner::getDoRegex() const
 {
     return m_Do_regex;
 }
 
-void GetUserRssFeedsResponse_data_inner::setDoRegex(std::string value)
+void GetUserRssFeedsResponseDataInner::setDoRegex(std::string value)
 {
     
     m_Do_regex = std::move(value);
     m_Do_regexIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getDontRegex() const
+std::string GetUserRssFeedsResponseDataInner::getDontRegex() const
 {
     return m_Dont_regex;
 }
 
-void GetUserRssFeedsResponse_data_inner::setDontRegex(std::string value)
+void GetUserRssFeedsResponseDataInner::setDontRegex(std::string value)
 {
     
     m_Dont_regex = std::move(value);
     m_Dont_regexIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getStatus() const
+std::string GetUserRssFeedsResponseDataInner::getStatus() const
 {
     return m_Status;
 }
 
-void GetUserRssFeedsResponse_data_inner::setStatus(std::string value)
+void GetUserRssFeedsResponseDataInner::setStatus(std::string value)
 {
     
     m_Status = std::move(value);
     m_StatusIsSet = true;
 }
-double GetUserRssFeedsResponse_data_inner::getScanInterval() const
+double GetUserRssFeedsResponseDataInner::getScanInterval() const
 {
     return m_Scan_interval;
 }
 
-void GetUserRssFeedsResponse_data_inner::setScanInterval(double value)
+void GetUserRssFeedsResponseDataInner::setScanInterval(double value)
 {
     
     m_Scan_interval = std::move(value);
     m_Scan_intervalIsSet = true;
 }
-double GetUserRssFeedsResponse_data_inner::getDontOlderThan() const
+double GetUserRssFeedsResponseDataInner::getDontOlderThan() const
 {
     return m_Dont_older_than;
 }
 
-void GetUserRssFeedsResponse_data_inner::setDontOlderThan(double value)
+void GetUserRssFeedsResponseDataInner::setDontOlderThan(double value)
 {
     
     m_Dont_older_than = std::move(value);
     m_Dont_older_thanIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getStatusMessage() const
+std::string GetUserRssFeedsResponseDataInner::getStatusMessage() const
 {
     return m_Status_message;
 }
 
-void GetUserRssFeedsResponse_data_inner::setStatusMessage(std::string value)
+void GetUserRssFeedsResponseDataInner::setStatusMessage(std::string value)
 {
     
     m_Status_message = std::move(value);
     m_Status_messageIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getType() const
+std::string GetUserRssFeedsResponseDataInner::getType() const
 {
     return m_Type;
 }
 
-void GetUserRssFeedsResponse_data_inner::setType(std::string value)
+void GetUserRssFeedsResponseDataInner::setType(std::string value)
 {
     
     m_Type = std::move(value);
     m_TypeIsSet = true;
 }
-std::string GetUserRssFeedsResponse_data_inner::getState() const
+std::string GetUserRssFeedsResponseDataInner::getState() const
 {
     return m_State;
 }
 
-void GetUserRssFeedsResponse_data_inner::setState(std::string value)
+void GetUserRssFeedsResponseDataInner::setState(std::string value)
 {
     
     m_State = std::move(value);
     m_StateIsSet = true;
 }
-double GetUserRssFeedsResponse_data_inner::getTorrentSeeding() const
+double GetUserRssFeedsResponseDataInner::getTorrentSeeding() const
 {
     return m_Torrent_seeding;
 }
 
-void GetUserRssFeedsResponse_data_inner::setTorrentSeeding(double value)
+void GetUserRssFeedsResponseDataInner::setTorrentSeeding(double value)
 {
     
     m_Torrent_seeding = std::move(value);
     m_Torrent_seedingIsSet = true;
 }
 
-std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetUserRssFeedsResponse_data_inner>>& data)
+std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetUserRssFeedsResponseDataInner>>& data)
 {
-    return boost::json::serialize(JsonValueConverter<std::vector<std::shared_ptr<GetUserRssFeedsResponse_data_inner>>>::toJsonValue(data));
+    return boost::json::serialize(JsonValueConverter<std::vector<std::shared_ptr<GetUserRssFeedsResponseDataInner>>>::toJsonValue(data));
 }
 
-void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetUserRssFeedsResponse_data_inner>>& vec, const std::string& json)
+void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetUserRssFeedsResponseDataInner>>& vec, const std::string& json)
 {
     torbox::model::detail::schema_validation::ExactJsonValue exactJson = torbox::model::detail::schema_validation::parseExactJson(json);
     torbox::model::detail::schema_validation::requireModelConvertibleJson(exactJson);
     torbox::model::detail::schema_validation::ExactInstanceScope exactScope(exactJson);
-    vec = JsonValueConverter<std::vector<std::shared_ptr<GetUserRssFeedsResponse_data_inner>>>::fromJsonValue(exactJson.value);
+    vec = JsonValueConverter<std::vector<std::shared_ptr<GetUserRssFeedsResponseDataInner>>>::fromJsonValue(exactJson.value);
 }
 
 }

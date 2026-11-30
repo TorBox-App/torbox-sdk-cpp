@@ -11,13 +11,13 @@
  */
 
 /*
- * GetUserRssFeedsResponse_data_inner.h
+ * GetUserRssFeedsResponseDataInner.h
  *
  * 
  */
 
-#ifndef TORBOX_MODEL_GetUserRssFeedsResponse_data_inner_MODEL_H_
-#define TORBOX_MODEL_GetUserRssFeedsResponse_data_inner_MODEL_H_
+#ifndef TORBOX_MODEL_GetUserRssFeedsResponseDataInner_MODEL_H_
+#define TORBOX_MODEL_GetUserRssFeedsResponseDataInner_MODEL_H_
 
 #include <string>
 #include <vector>
@@ -33,12 +33,12 @@ namespace model {
 /// <summary>
 /// 
 /// </summary>
-class GetUserRssFeedsResponse_data_inner
+class GetUserRssFeedsResponseDataInner
 {
 public:
-    GetUserRssFeedsResponse_data_inner() = default;
-    explicit GetUserRssFeedsResponse_data_inner(boost::json::value const& value);
-    virtual ~GetUserRssFeedsResponse_data_inner() = default;
+    GetUserRssFeedsResponseDataInner() = default;
+    explicit GetUserRssFeedsResponseDataInner(boost::json::value const& value);
+    virtual ~GetUserRssFeedsResponseDataInner() = default;
 
     std::string toJsonString(bool prettyJson = false) const;
     void fromJsonString(std::string const& jsonString);
@@ -46,7 +46,7 @@ public:
     void fromJsonValue(boost::json::value const& value);
 
     /////////////////////////////////////////////
-    /// GetUserRssFeedsResponse_data_inner members
+    /// GetUserRssFeedsResponseDataInner members
 
     /// <summary>
     /// 
@@ -161,7 +161,6 @@ protected:
 
 protected:
     std::int64_t m_Id = 0L;
-    bool m_IdIsSet = false;
     std::string m_Created_at = "";
     bool m_Created_atIsSet = false;
     std::string m_Last_checked = "";
@@ -196,12 +195,12 @@ protected:
     bool m_Torrent_seedingIsSet = false;
 };
 
-std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetUserRssFeedsResponse_data_inner>>& data);
+std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetUserRssFeedsResponseDataInner>>& data);
 
-void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetUserRssFeedsResponse_data_inner>>& vec, const std::string& json);
+void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetUserRssFeedsResponseDataInner>>& vec, const std::string& json);
 
-GetUserRssFeedsResponse_data_inner fromJsonValue_GetUserRssFeedsResponse_data_inner(boost::json::value const& value);
+GetUserRssFeedsResponseDataInner fromJsonValue_GetUserRssFeedsResponseDataInner(boost::json::value const& value);
 
 }
 }
-#endif /* TORBOX_MODEL_GetUserRssFeedsResponse_data_inner_MODEL_H_ */
+#endif /* TORBOX_MODEL_GetUserRssFeedsResponseDataInner_MODEL_H_ */

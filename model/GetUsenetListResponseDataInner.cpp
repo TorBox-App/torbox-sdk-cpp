@@ -51,7 +51,7 @@
 // parse/serialization of valid instances matching the generated types.
 // ============================================================================
 
-#include "GetTorrentListResponse_data_inner.h"
+#include "GetUsenetListResponseDataInner.h"
 
 #include <cstddef>
 #include <cstdint>
@@ -659,12 +659,12 @@ void writePrettyJson(std::ostream& output, boost::json::value const& value, std:
 
 
 
-GetTorrentListResponse_data_inner::GetTorrentListResponse_data_inner(boost::json::value const& value)
+GetUsenetListResponseDataInner::GetUsenetListResponseDataInner(boost::json::value const& value)
 {
     fromJsonValue(value);
 }
 
-std::string GetTorrentListResponse_data_inner::toJsonString(bool prettyJson /* = false */) const
+std::string GetUsenetListResponseDataInner::toJsonString(bool prettyJson /* = false */) const
 {
     const auto value = toJsonValue();
     if (!prettyJson) {
@@ -677,7 +677,7 @@ std::string GetTorrentListResponse_data_inner::toJsonString(bool prettyJson /* =
     return output.str();
 }
 
-void GetTorrentListResponse_data_inner::fromJsonString(std::string const& jsonString)
+void GetUsenetListResponseDataInner::fromJsonString(std::string const& jsonString)
 {
     torbox::model::detail::schema_validation::ExactJsonValue exactJson = torbox::model::detail::schema_validation::parseExactJson(jsonString);
     torbox::model::detail::schema_validation::requireModelConvertibleJson(exactJson);
@@ -685,136 +685,89 @@ void GetTorrentListResponse_data_inner::fromJsonString(std::string const& jsonSt
     fromJsonValue(exactJson.value);
 }
 
-boost::json::value GetTorrentListResponse_data_inner::toJsonValue() const
+boost::json::value GetUsenetListResponseDataInner::toJsonValue() const
 {
     return boost::json::value(toJsonObject_internal());
 }
 
-void GetTorrentListResponse_data_inner::fromJsonValue(boost::json::value const& value)
+void GetUsenetListResponseDataInner::fromJsonValue(boost::json::value const& value)
 {
     if (!value.is_object()) {
-        throw std::invalid_argument("Expected a JSON object for GetTorrentListResponse_data_inner");
+        throw std::invalid_argument("Expected a JSON object for GetUsenetListResponseDataInner");
     }
     fromJsonObject_internal(value.as_object());
 }
 
-GetTorrentListResponse_data_inner fromJsonValue_GetTorrentListResponse_data_inner(boost::json::value const& value)
+GetUsenetListResponseDataInner fromJsonValue_GetUsenetListResponseDataInner(boost::json::value const& value)
 {
-    GetTorrentListResponse_data_inner result;
+    GetUsenetListResponseDataInner result;
     result.fromJsonValue(value);
     return result;
 }
 
-boost::json::object GetTorrentListResponse_data_inner::toJsonObject_internal() const
+boost::json::object GetUsenetListResponseDataInner::toJsonObject_internal() const
 {
     boost::json::object object;
-        if (m_IdIsSet) {
-            object["id"] = JsonValueConverter<std::int64_t>::toJsonValue(getId());
-        }
-        if (m_Auth_idIsSet) {
-            object["auth_id"] = JsonValueConverter<std::string>::toJsonValue(getAuthId());
-        }
-        if (m_ServerIsSet) {
-            object["server"] = JsonValueConverter<double>::toJsonValue(getServer());
-        }
-        if (m_HashIsSet) {
-            object["hash"] = JsonValueConverter<std::string>::toJsonValue(getHash());
-        }
-        if (m_NameIsSet) {
-            object["name"] = JsonValueConverter<std::string>::toJsonValue(getName());
-        }
-        if (m_MagnetIsSet) {
-            object["magnet"] = JsonValueConverter<std::string>::toJsonValue(getMagnet());
-        }
-        if (m_SizeIsSet) {
-            object["size"] = JsonValueConverter<std::int64_t>::toJsonValue(getSize());
-        }
-        if (m_ActiveIsSet) {
-            object["active"] = JsonValueConverter<bool>::toJsonValue(isActive());
-        }
+        object["id"] = JsonValueConverter<std::int64_t>::toJsonValue(getId());
         if (m_Created_atIsSet) {
             object["created_at"] = JsonValueConverter<std::string>::toJsonValue(getCreatedAt());
         }
         if (m_Updated_atIsSet) {
             object["updated_at"] = JsonValueConverter<std::string>::toJsonValue(getUpdatedAt());
         }
+        if (m_Auth_idIsSet) {
+            object["auth_id"] = JsonValueConverter<std::string>::toJsonValue(getAuthId());
+        }
+        if (m_NameIsSet) {
+            object["name"] = JsonValueConverter<std::string>::toJsonValue(getName());
+        }
+        if (m_HashIsSet) {
+            object["hash"] = JsonValueConverter<std::string>::toJsonValue(getHash());
+        }
         if (m_Download_stateIsSet) {
             object["download_state"] = JsonValueConverter<std::string>::toJsonValue(getDownloadState());
-        }
-        if (m_SeedsIsSet) {
-            object["seeds"] = JsonValueConverter<std::int64_t>::toJsonValue(getSeeds());
-        }
-        if (m_PeersIsSet) {
-            object["peers"] = JsonValueConverter<std::int64_t>::toJsonValue(getPeers());
-        }
-        if (m_RatioIsSet) {
-            object["ratio"] = JsonValueConverter<double>::toJsonValue(getRatio());
-        }
-        if (m_ProgressIsSet) {
-            object["progress"] = JsonValueConverter<double>::toJsonValue(getProgress());
         }
         if (m_Download_speedIsSet) {
             object["download_speed"] = JsonValueConverter<double>::toJsonValue(getDownloadSpeed());
         }
-        if (m_Upload_speedIsSet) {
-            object["upload_speed"] = JsonValueConverter<double>::toJsonValue(getUploadSpeed());
+        if (m_Original_urlIsSet) {
+            object["original_url"] = JsonValueConverter<std::string>::toJsonValue(getOriginalUrl());
         }
         if (m_EtaIsSet) {
             object["eta"] = JsonValueConverter<double>::toJsonValue(getEta());
         }
-        if (m_Torrent_fileIsSet) {
-            object["torrent_file"] = JsonValueConverter<bool>::toJsonValue(isTorrentFile());
+        if (m_ProgressIsSet) {
+            object["progress"] = JsonValueConverter<double>::toJsonValue(getProgress());
         }
-        if (m_Expires_atIsSet) {
-            object["expires_at"] = JsonValueConverter<std::string>::toJsonValue(getExpiresAt());
+        if (m_SizeIsSet) {
+            object["size"] = JsonValueConverter<std::int64_t>::toJsonValue(getSize());
         }
-        if (m_Download_presentIsSet) {
-            object["download_present"] = JsonValueConverter<bool>::toJsonValue(isDownloadPresent());
+        if (m_Download_idIsSet) {
+            object["download_id"] = JsonValueConverter<std::string>::toJsonValue(getDownloadId());
         }
         if (m_FilesIsSet) {
-            object["files"] = JsonValueConverter<std::vector<GetTorrentListResponse_data_inner_files_inner>>::toJsonValue(getFiles());
+            object["files"] = JsonValueConverter<std::vector<GetTorrentListResponseDataInner_files_inner>>::toJsonValue(getFiles());
         }
-        if (m_Download_pathIsSet) {
-            object["download_path"] = JsonValueConverter<std::string>::toJsonValue(getDownloadPath());
-        }
-        if (m_AvailabilityIsSet) {
-            object["availability"] = JsonValueConverter<double>::toJsonValue(getAvailability());
-        }
-        if (m_Download_finishedIsSet) {
-            object["download_finished"] = JsonValueConverter<bool>::toJsonValue(isDownloadFinished());
-        }
-        if (m_TrackerIsSet) {
-            object["tracker"] = JsonValueConverter<std::string>::toJsonValue(getTracker());
-        }
-        if (m_Total_uploadedIsSet) {
-            object["total_uploaded"] = JsonValueConverter<std::int64_t>::toJsonValue(getTotalUploaded());
-        }
-        if (m_Total_downloadedIsSet) {
-            object["total_downloaded"] = JsonValueConverter<std::int64_t>::toJsonValue(getTotalDownloaded());
+        if (m_ActiveIsSet) {
+            object["active"] = JsonValueConverter<bool>::toJsonValue(isActive());
         }
         if (m_CachedIsSet) {
             object["cached"] = JsonValueConverter<bool>::toJsonValue(isCached());
         }
-        if (m_OwnerIsSet) {
-            object["owner"] = JsonValueConverter<std::string>::toJsonValue(getOwner());
+        if (m_Download_presentIsSet) {
+            object["download_present"] = JsonValueConverter<bool>::toJsonValue(isDownloadPresent());
         }
-        if (m_Seed_torrentIsSet) {
-            object["seed_torrent"] = JsonValueConverter<bool>::toJsonValue(isSeedTorrent());
+        if (m_Download_finishedIsSet) {
+            object["download_finished"] = JsonValueConverter<bool>::toJsonValue(isDownloadFinished());
         }
-        if (m_Allow_zippedIsSet) {
-            object["allow_zipped"] = JsonValueConverter<bool>::toJsonValue(isAllowZipped());
+        if (m_Expires_atIsSet) {
+            object["expires_at"] = JsonValueConverter<std::string>::toJsonValue(getExpiresAt());
         }
-        if (m_Long_term_seedingIsSet) {
-            object["long_term_seeding"] = JsonValueConverter<bool>::toJsonValue(isLongTermSeeding());
-        }
-        if (m_Tracker_messageIsSet) {
-            object["tracker_message"] = JsonValueConverter<std::string>::toJsonValue(getTrackerMessage());
+        if (m_ServerIsSet) {
+            object["server"] = JsonValueConverter<double>::toJsonValue(getServer());
         }
         if (m_Cached_atIsSet) {
             object["cached_at"] = JsonValueConverter<std::string>::toJsonValue(getCachedAt());
-        }
-        if (m_r_privateIsSet) {
-            object["private"] = JsonValueConverter<bool>::toJsonValue(isRPrivate());
         }
         if (m_Alternative_hashesIsSet) {
             object["alternative_hashes"] = JsonValueConverter<std::vector<std::string>>::toJsonValue(getAlternativeHashes());
@@ -828,80 +781,49 @@ boost::json::object GetTorrentListResponse_data_inner::toJsonObject_internal() c
     return object;
 }
 
-void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::object const& object)
+void GetUsenetListResponseDataInner::fromJsonObject_internal(boost::json::object const& object)
 {
-    m_IdIsSet = false;
     m_Id = {};
-    m_Auth_idIsSet = false;
-    m_Auth_id = {};
-    m_ServerIsSet = false;
-    m_Server = {};
-    m_HashIsSet = false;
-    m_Hash = {};
-    m_NameIsSet = false;
-    m_Name = {};
-    m_MagnetIsSet = false;
-    m_Magnet = {};
-    m_SizeIsSet = false;
-    m_Size = {};
-    m_ActiveIsSet = false;
-    m_Active = {};
     m_Created_atIsSet = false;
     m_Created_at = {};
     m_Updated_atIsSet = false;
     m_Updated_at = {};
+    m_Auth_idIsSet = false;
+    m_Auth_id = {};
+    m_NameIsSet = false;
+    m_Name = {};
+    m_HashIsSet = false;
+    m_Hash = {};
     m_Download_stateIsSet = false;
     m_Download_state = {};
-    m_SeedsIsSet = false;
-    m_Seeds = {};
-    m_PeersIsSet = false;
-    m_Peers = {};
-    m_RatioIsSet = false;
-    m_Ratio = {};
-    m_ProgressIsSet = false;
-    m_Progress = {};
     m_Download_speedIsSet = false;
     m_Download_speed = {};
-    m_Upload_speedIsSet = false;
-    m_Upload_speed = {};
+    m_Original_urlIsSet = false;
+    m_Original_url = {};
     m_EtaIsSet = false;
     m_Eta = {};
-    m_Torrent_fileIsSet = false;
-    m_Torrent_file = {};
-    m_Expires_atIsSet = false;
-    m_Expires_at = {};
-    m_Download_presentIsSet = false;
-    m_Download_present = {};
+    m_ProgressIsSet = false;
+    m_Progress = {};
+    m_SizeIsSet = false;
+    m_Size = {};
+    m_Download_idIsSet = false;
+    m_Download_id = {};
     m_FilesIsSet = false;
     m_Files = {};
-    m_Download_pathIsSet = false;
-    m_Download_path = {};
-    m_AvailabilityIsSet = false;
-    m_Availability = {};
-    m_Download_finishedIsSet = false;
-    m_Download_finished = {};
-    m_TrackerIsSet = false;
-    m_Tracker = {};
-    m_Total_uploadedIsSet = false;
-    m_Total_uploaded = {};
-    m_Total_downloadedIsSet = false;
-    m_Total_downloaded = {};
+    m_ActiveIsSet = false;
+    m_Active = {};
     m_CachedIsSet = false;
     m_Cached = {};
-    m_OwnerIsSet = false;
-    m_Owner = {};
-    m_Seed_torrentIsSet = false;
-    m_Seed_torrent = {};
-    m_Allow_zippedIsSet = false;
-    m_Allow_zipped = {};
-    m_Long_term_seedingIsSet = false;
-    m_Long_term_seeding = {};
-    m_Tracker_messageIsSet = false;
-    m_Tracker_message = {};
+    m_Download_presentIsSet = false;
+    m_Download_present = {};
+    m_Download_finishedIsSet = false;
+    m_Download_finished = {};
+    m_Expires_atIsSet = false;
+    m_Expires_at = {};
+    m_ServerIsSet = false;
+    m_Server = {};
     m_Cached_atIsSet = false;
     m_Cached_at = {};
-    m_r_privateIsSet = false;
-    m_r_private = {};
     m_Alternative_hashesIsSet = false;
     m_Alternative_hashes = {};
     m_TagsIsSet = false;
@@ -916,100 +838,11 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
                 setId(JsonValueConverter<std::int64_t>::fromJsonValue(IdIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'id' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'id' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
-        }
-    }
-    {
-        const auto Auth_idIt = object.find("auth_id");
-        if (Auth_idIt != object.end()) {
-            if (!Auth_idIt->value().is_null()) {
-            try {
-                setAuthId(JsonValueConverter<std::string>::fromJsonValue(Auth_idIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'auth_id' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto ServerIt = object.find("server");
-        if (ServerIt != object.end()) {
-            if (!ServerIt->value().is_null()) {
-            try {
-                setServer(JsonValueConverter<double>::fromJsonValue(ServerIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'server' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto HashIt = object.find("hash");
-        if (HashIt != object.end()) {
-            if (!HashIt->value().is_null()) {
-            try {
-                setHash(JsonValueConverter<std::string>::fromJsonValue(HashIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'hash' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto NameIt = object.find("name");
-        if (NameIt != object.end()) {
-            if (!NameIt->value().is_null()) {
-            try {
-                setName(JsonValueConverter<std::string>::fromJsonValue(NameIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'name' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto MagnetIt = object.find("magnet");
-        if (MagnetIt != object.end()) {
-            if (!MagnetIt->value().is_null()) {
-            try {
-                setMagnet(JsonValueConverter<std::string>::fromJsonValue(MagnetIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'magnet' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto SizeIt = object.find("size");
-        if (SizeIt != object.end()) {
-            if (!SizeIt->value().is_null()) {
-            try {
-                setSize(JsonValueConverter<std::int64_t>::fromJsonValue(SizeIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'size' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto ActiveIt = object.find("active");
-        if (ActiveIt != object.end()) {
-            if (!ActiveIt->value().is_null()) {
-            try {
-                setActive(JsonValueConverter<bool>::fromJsonValue(ActiveIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'active' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
+        } else {
+            throw std::invalid_argument("Required field 'id' not found in GetUsenetListResponseDataInner");
         }
     }
     {
@@ -1020,7 +853,7 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
                 setCreatedAt(JsonValueConverter<std::string>::fromJsonValue(Created_atIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'created_at' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'created_at' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1033,7 +866,46 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
                 setUpdatedAt(JsonValueConverter<std::string>::fromJsonValue(Updated_atIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'updated_at' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'updated_at' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
+            }
+            }
+        }
+    }
+    {
+        const auto Auth_idIt = object.find("auth_id");
+        if (Auth_idIt != object.end()) {
+            if (!Auth_idIt->value().is_null()) {
+            try {
+                setAuthId(JsonValueConverter<std::string>::fromJsonValue(Auth_idIt->value()));
+            } catch (std::exception const& ex) {
+                throw std::invalid_argument(
+                    "Decode failed for 'auth_id' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
+            }
+            }
+        }
+    }
+    {
+        const auto NameIt = object.find("name");
+        if (NameIt != object.end()) {
+            if (!NameIt->value().is_null()) {
+            try {
+                setName(JsonValueConverter<std::string>::fromJsonValue(NameIt->value()));
+            } catch (std::exception const& ex) {
+                throw std::invalid_argument(
+                    "Decode failed for 'name' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
+            }
+            }
+        }
+    }
+    {
+        const auto HashIt = object.find("hash");
+        if (HashIt != object.end()) {
+            if (!HashIt->value().is_null()) {
+            try {
+                setHash(JsonValueConverter<std::string>::fromJsonValue(HashIt->value()));
+            } catch (std::exception const& ex) {
+                throw std::invalid_argument(
+                    "Decode failed for 'hash' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1046,59 +918,7 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
                 setDownloadState(JsonValueConverter<std::string>::fromJsonValue(Download_stateIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'download_state' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto SeedsIt = object.find("seeds");
-        if (SeedsIt != object.end()) {
-            if (!SeedsIt->value().is_null()) {
-            try {
-                setSeeds(JsonValueConverter<std::int64_t>::fromJsonValue(SeedsIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'seeds' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto PeersIt = object.find("peers");
-        if (PeersIt != object.end()) {
-            if (!PeersIt->value().is_null()) {
-            try {
-                setPeers(JsonValueConverter<std::int64_t>::fromJsonValue(PeersIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'peers' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto RatioIt = object.find("ratio");
-        if (RatioIt != object.end()) {
-            if (!RatioIt->value().is_null()) {
-            try {
-                setRatio(JsonValueConverter<double>::fromJsonValue(RatioIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'ratio' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto ProgressIt = object.find("progress");
-        if (ProgressIt != object.end()) {
-            if (!ProgressIt->value().is_null()) {
-            try {
-                setProgress(JsonValueConverter<double>::fromJsonValue(ProgressIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'progress' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'download_state' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1111,20 +931,20 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
                 setDownloadSpeed(JsonValueConverter<double>::fromJsonValue(Download_speedIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'download_speed' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'download_speed' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
     {
-        const auto Upload_speedIt = object.find("upload_speed");
-        if (Upload_speedIt != object.end()) {
-            if (!Upload_speedIt->value().is_null()) {
+        const auto Original_urlIt = object.find("original_url");
+        if (Original_urlIt != object.end()) {
+            if (!Original_urlIt->value().is_null()) {
             try {
-                setUploadSpeed(JsonValueConverter<double>::fromJsonValue(Upload_speedIt->value()));
+                setOriginalUrl(JsonValueConverter<std::string>::fromJsonValue(Original_urlIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'upload_speed' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'original_url' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1137,46 +957,46 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
                 setEta(JsonValueConverter<double>::fromJsonValue(EtaIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'eta' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'eta' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
     {
-        const auto Torrent_fileIt = object.find("torrent_file");
-        if (Torrent_fileIt != object.end()) {
-            if (!Torrent_fileIt->value().is_null()) {
+        const auto ProgressIt = object.find("progress");
+        if (ProgressIt != object.end()) {
+            if (!ProgressIt->value().is_null()) {
             try {
-                setTorrentFile(JsonValueConverter<bool>::fromJsonValue(Torrent_fileIt->value()));
+                setProgress(JsonValueConverter<double>::fromJsonValue(ProgressIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'torrent_file' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'progress' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
     {
-        const auto Expires_atIt = object.find("expires_at");
-        if (Expires_atIt != object.end()) {
-            if (!Expires_atIt->value().is_null()) {
+        const auto SizeIt = object.find("size");
+        if (SizeIt != object.end()) {
+            if (!SizeIt->value().is_null()) {
             try {
-                setExpiresAt(JsonValueConverter<std::string>::fromJsonValue(Expires_atIt->value()));
+                setSize(JsonValueConverter<std::int64_t>::fromJsonValue(SizeIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'expires_at' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'size' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
     {
-        const auto Download_presentIt = object.find("download_present");
-        if (Download_presentIt != object.end()) {
-            if (!Download_presentIt->value().is_null()) {
+        const auto Download_idIt = object.find("download_id");
+        if (Download_idIt != object.end()) {
+            if (!Download_idIt->value().is_null()) {
             try {
-                setDownloadPresent(JsonValueConverter<bool>::fromJsonValue(Download_presentIt->value()));
+                setDownloadId(JsonValueConverter<std::string>::fromJsonValue(Download_idIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'download_present' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'download_id' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1186,88 +1006,23 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
         if (FilesIt != object.end()) {
             if (!FilesIt->value().is_null()) {
             try {
-                setFiles(JsonValueConverter<std::vector<GetTorrentListResponse_data_inner_files_inner>>::fromJsonValue(FilesIt->value()));
+                setFiles(JsonValueConverter<std::vector<GetTorrentListResponseDataInner_files_inner>>::fromJsonValue(FilesIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'files' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'files' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
     {
-        const auto Download_pathIt = object.find("download_path");
-        if (Download_pathIt != object.end()) {
-            if (!Download_pathIt->value().is_null()) {
+        const auto ActiveIt = object.find("active");
+        if (ActiveIt != object.end()) {
+            if (!ActiveIt->value().is_null()) {
             try {
-                setDownloadPath(JsonValueConverter<std::string>::fromJsonValue(Download_pathIt->value()));
+                setActive(JsonValueConverter<bool>::fromJsonValue(ActiveIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'download_path' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto AvailabilityIt = object.find("availability");
-        if (AvailabilityIt != object.end()) {
-            if (!AvailabilityIt->value().is_null()) {
-            try {
-                setAvailability(JsonValueConverter<double>::fromJsonValue(AvailabilityIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'availability' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto Download_finishedIt = object.find("download_finished");
-        if (Download_finishedIt != object.end()) {
-            if (!Download_finishedIt->value().is_null()) {
-            try {
-                setDownloadFinished(JsonValueConverter<bool>::fromJsonValue(Download_finishedIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'download_finished' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto TrackerIt = object.find("tracker");
-        if (TrackerIt != object.end()) {
-            if (!TrackerIt->value().is_null()) {
-            try {
-                setTracker(JsonValueConverter<std::string>::fromJsonValue(TrackerIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'tracker' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto Total_uploadedIt = object.find("total_uploaded");
-        if (Total_uploadedIt != object.end()) {
-            if (!Total_uploadedIt->value().is_null()) {
-            try {
-                setTotalUploaded(JsonValueConverter<std::int64_t>::fromJsonValue(Total_uploadedIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'total_uploaded' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto Total_downloadedIt = object.find("total_downloaded");
-        if (Total_downloadedIt != object.end()) {
-            if (!Total_downloadedIt->value().is_null()) {
-            try {
-                setTotalDownloaded(JsonValueConverter<std::int64_t>::fromJsonValue(Total_downloadedIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'total_downloaded' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'active' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1280,72 +1035,59 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
                 setCached(JsonValueConverter<bool>::fromJsonValue(CachedIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'cached' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'cached' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
     {
-        const auto OwnerIt = object.find("owner");
-        if (OwnerIt != object.end()) {
-            if (!OwnerIt->value().is_null()) {
+        const auto Download_presentIt = object.find("download_present");
+        if (Download_presentIt != object.end()) {
+            if (!Download_presentIt->value().is_null()) {
             try {
-                setOwner(JsonValueConverter<std::string>::fromJsonValue(OwnerIt->value()));
+                setDownloadPresent(JsonValueConverter<bool>::fromJsonValue(Download_presentIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'owner' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'download_present' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
     {
-        const auto Seed_torrentIt = object.find("seed_torrent");
-        if (Seed_torrentIt != object.end()) {
-            if (!Seed_torrentIt->value().is_null()) {
+        const auto Download_finishedIt = object.find("download_finished");
+        if (Download_finishedIt != object.end()) {
+            if (!Download_finishedIt->value().is_null()) {
             try {
-                setSeedTorrent(JsonValueConverter<bool>::fromJsonValue(Seed_torrentIt->value()));
+                setDownloadFinished(JsonValueConverter<bool>::fromJsonValue(Download_finishedIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'seed_torrent' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'download_finished' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
     {
-        const auto Allow_zippedIt = object.find("allow_zipped");
-        if (Allow_zippedIt != object.end()) {
-            if (!Allow_zippedIt->value().is_null()) {
+        const auto Expires_atIt = object.find("expires_at");
+        if (Expires_atIt != object.end()) {
+            if (!Expires_atIt->value().is_null()) {
             try {
-                setAllowZipped(JsonValueConverter<bool>::fromJsonValue(Allow_zippedIt->value()));
+                setExpiresAt(JsonValueConverter<std::string>::fromJsonValue(Expires_atIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'allow_zipped' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'expires_at' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
     {
-        const auto Long_term_seedingIt = object.find("long_term_seeding");
-        if (Long_term_seedingIt != object.end()) {
-            if (!Long_term_seedingIt->value().is_null()) {
+        const auto ServerIt = object.find("server");
+        if (ServerIt != object.end()) {
+            if (!ServerIt->value().is_null()) {
             try {
-                setLongTermSeeding(JsonValueConverter<bool>::fromJsonValue(Long_term_seedingIt->value()));
+                setServer(JsonValueConverter<double>::fromJsonValue(ServerIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'long_term_seeding' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto Tracker_messageIt = object.find("tracker_message");
-        if (Tracker_messageIt != object.end()) {
-            if (!Tracker_messageIt->value().is_null()) {
-            try {
-                setTrackerMessage(JsonValueConverter<std::string>::fromJsonValue(Tracker_messageIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'tracker_message' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'server' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1358,20 +1100,7 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
                 setCachedAt(JsonValueConverter<std::string>::fromJsonValue(Cached_atIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'cached_at' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
-            }
-            }
-        }
-    }
-    {
-        const auto r_privateIt = object.find("private");
-        if (r_privateIt != object.end()) {
-            if (!r_privateIt->value().is_null()) {
-            try {
-                setRPrivate(JsonValueConverter<bool>::fromJsonValue(r_privateIt->value()));
-            } catch (std::exception const& ex) {
-                throw std::invalid_argument(
-                    "Decode failed for 'private' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'cached_at' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1384,7 +1113,7 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
                 setAlternativeHashes(JsonValueConverter<std::vector<std::string>>::fromJsonValue(Alternative_hashesIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'alternative_hashes' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'alternative_hashes' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1397,7 +1126,7 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
                 setTags(JsonValueConverter<std::vector<std::string>>::fromJsonValue(TagsIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'tags' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'tags' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1410,454 +1139,288 @@ void GetTorrentListResponse_data_inner::fromJsonObject_internal(boost::json::obj
                 setAirlocked(JsonValueConverter<bool>::fromJsonValue(AirlockedIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'airlocked' in GetTorrentListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'airlocked' in GetUsenetListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
 }
 
-std::int64_t GetTorrentListResponse_data_inner::getId() const
+std::int64_t GetUsenetListResponseDataInner::getId() const
 {
     return m_Id;
 }
 
-void GetTorrentListResponse_data_inner::setId(std::int64_t value)
+void GetUsenetListResponseDataInner::setId(std::int64_t value)
 {
     
     m_Id = std::move(value);
-    m_IdIsSet = true;
 }
-std::string GetTorrentListResponse_data_inner::getAuthId() const
-{
-    return m_Auth_id;
-}
-
-void GetTorrentListResponse_data_inner::setAuthId(std::string value)
-{
-    
-    m_Auth_id = std::move(value);
-    m_Auth_idIsSet = true;
-}
-double GetTorrentListResponse_data_inner::getServer() const
-{
-    return m_Server;
-}
-
-void GetTorrentListResponse_data_inner::setServer(double value)
-{
-    
-    m_Server = std::move(value);
-    m_ServerIsSet = true;
-}
-std::string GetTorrentListResponse_data_inner::getHash() const
-{
-    return m_Hash;
-}
-
-void GetTorrentListResponse_data_inner::setHash(std::string value)
-{
-    
-    m_Hash = std::move(value);
-    m_HashIsSet = true;
-}
-std::string GetTorrentListResponse_data_inner::getName() const
-{
-    return m_Name;
-}
-
-void GetTorrentListResponse_data_inner::setName(std::string value)
-{
-    
-    m_Name = std::move(value);
-    m_NameIsSet = true;
-}
-std::string GetTorrentListResponse_data_inner::getMagnet() const
-{
-    return m_Magnet;
-}
-
-void GetTorrentListResponse_data_inner::setMagnet(std::string value)
-{
-    
-    m_Magnet = std::move(value);
-    m_MagnetIsSet = true;
-}
-std::int64_t GetTorrentListResponse_data_inner::getSize() const
-{
-    return m_Size;
-}
-
-void GetTorrentListResponse_data_inner::setSize(std::int64_t value)
-{
-    
-    m_Size = std::move(value);
-    m_SizeIsSet = true;
-}
-bool GetTorrentListResponse_data_inner::isActive() const
-{
-    return m_Active;
-}
-
-void GetTorrentListResponse_data_inner::setActive(bool value)
-{
-    
-    m_Active = std::move(value);
-    m_ActiveIsSet = true;
-}
-std::string GetTorrentListResponse_data_inner::getCreatedAt() const
+std::string GetUsenetListResponseDataInner::getCreatedAt() const
 {
     return m_Created_at;
 }
 
-void GetTorrentListResponse_data_inner::setCreatedAt(std::string value)
+void GetUsenetListResponseDataInner::setCreatedAt(std::string value)
 {
     
     m_Created_at = std::move(value);
     m_Created_atIsSet = true;
 }
-std::string GetTorrentListResponse_data_inner::getUpdatedAt() const
+std::string GetUsenetListResponseDataInner::getUpdatedAt() const
 {
     return m_Updated_at;
 }
 
-void GetTorrentListResponse_data_inner::setUpdatedAt(std::string value)
+void GetUsenetListResponseDataInner::setUpdatedAt(std::string value)
 {
     
     m_Updated_at = std::move(value);
     m_Updated_atIsSet = true;
 }
-std::string GetTorrentListResponse_data_inner::getDownloadState() const
+std::string GetUsenetListResponseDataInner::getAuthId() const
+{
+    return m_Auth_id;
+}
+
+void GetUsenetListResponseDataInner::setAuthId(std::string value)
+{
+    
+    m_Auth_id = std::move(value);
+    m_Auth_idIsSet = true;
+}
+std::string GetUsenetListResponseDataInner::getName() const
+{
+    return m_Name;
+}
+
+void GetUsenetListResponseDataInner::setName(std::string value)
+{
+    
+    m_Name = std::move(value);
+    m_NameIsSet = true;
+}
+std::string GetUsenetListResponseDataInner::getHash() const
+{
+    return m_Hash;
+}
+
+void GetUsenetListResponseDataInner::setHash(std::string value)
+{
+    
+    m_Hash = std::move(value);
+    m_HashIsSet = true;
+}
+std::string GetUsenetListResponseDataInner::getDownloadState() const
 {
     return m_Download_state;
 }
 
-void GetTorrentListResponse_data_inner::setDownloadState(std::string value)
+void GetUsenetListResponseDataInner::setDownloadState(std::string value)
 {
     
     m_Download_state = std::move(value);
     m_Download_stateIsSet = true;
 }
-std::int64_t GetTorrentListResponse_data_inner::getSeeds() const
-{
-    return m_Seeds;
-}
-
-void GetTorrentListResponse_data_inner::setSeeds(std::int64_t value)
-{
-    
-    m_Seeds = std::move(value);
-    m_SeedsIsSet = true;
-}
-std::int64_t GetTorrentListResponse_data_inner::getPeers() const
-{
-    return m_Peers;
-}
-
-void GetTorrentListResponse_data_inner::setPeers(std::int64_t value)
-{
-    
-    m_Peers = std::move(value);
-    m_PeersIsSet = true;
-}
-double GetTorrentListResponse_data_inner::getRatio() const
-{
-    return m_Ratio;
-}
-
-void GetTorrentListResponse_data_inner::setRatio(double value)
-{
-    
-    m_Ratio = std::move(value);
-    m_RatioIsSet = true;
-}
-double GetTorrentListResponse_data_inner::getProgress() const
-{
-    return m_Progress;
-}
-
-void GetTorrentListResponse_data_inner::setProgress(double value)
-{
-    
-    m_Progress = std::move(value);
-    m_ProgressIsSet = true;
-}
-double GetTorrentListResponse_data_inner::getDownloadSpeed() const
+double GetUsenetListResponseDataInner::getDownloadSpeed() const
 {
     return m_Download_speed;
 }
 
-void GetTorrentListResponse_data_inner::setDownloadSpeed(double value)
+void GetUsenetListResponseDataInner::setDownloadSpeed(double value)
 {
     
     m_Download_speed = std::move(value);
     m_Download_speedIsSet = true;
 }
-double GetTorrentListResponse_data_inner::getUploadSpeed() const
+std::string GetUsenetListResponseDataInner::getOriginalUrl() const
 {
-    return m_Upload_speed;
+    return m_Original_url;
 }
 
-void GetTorrentListResponse_data_inner::setUploadSpeed(double value)
+void GetUsenetListResponseDataInner::setOriginalUrl(std::string value)
 {
     
-    m_Upload_speed = std::move(value);
-    m_Upload_speedIsSet = true;
+    m_Original_url = std::move(value);
+    m_Original_urlIsSet = true;
 }
-double GetTorrentListResponse_data_inner::getEta() const
+double GetUsenetListResponseDataInner::getEta() const
 {
     return m_Eta;
 }
 
-void GetTorrentListResponse_data_inner::setEta(double value)
+void GetUsenetListResponseDataInner::setEta(double value)
 {
     
     m_Eta = std::move(value);
     m_EtaIsSet = true;
 }
-bool GetTorrentListResponse_data_inner::isTorrentFile() const
+double GetUsenetListResponseDataInner::getProgress() const
 {
-    return m_Torrent_file;
+    return m_Progress;
 }
 
-void GetTorrentListResponse_data_inner::setTorrentFile(bool value)
+void GetUsenetListResponseDataInner::setProgress(double value)
 {
     
-    m_Torrent_file = std::move(value);
-    m_Torrent_fileIsSet = true;
+    m_Progress = std::move(value);
+    m_ProgressIsSet = true;
 }
-std::string GetTorrentListResponse_data_inner::getExpiresAt() const
+std::int64_t GetUsenetListResponseDataInner::getSize() const
 {
-    return m_Expires_at;
+    return m_Size;
 }
 
-void GetTorrentListResponse_data_inner::setExpiresAt(std::string value)
+void GetUsenetListResponseDataInner::setSize(std::int64_t value)
 {
     
-    m_Expires_at = std::move(value);
-    m_Expires_atIsSet = true;
+    m_Size = std::move(value);
+    m_SizeIsSet = true;
 }
-bool GetTorrentListResponse_data_inner::isDownloadPresent() const
+std::string GetUsenetListResponseDataInner::getDownloadId() const
 {
-    return m_Download_present;
+    return m_Download_id;
 }
 
-void GetTorrentListResponse_data_inner::setDownloadPresent(bool value)
+void GetUsenetListResponseDataInner::setDownloadId(std::string value)
 {
     
-    m_Download_present = std::move(value);
-    m_Download_presentIsSet = true;
+    m_Download_id = std::move(value);
+    m_Download_idIsSet = true;
 }
-std::vector<GetTorrentListResponse_data_inner_files_inner> GetTorrentListResponse_data_inner::getFiles() const
+std::vector<GetTorrentListResponseDataInner_files_inner> GetUsenetListResponseDataInner::getFiles() const
 {
     return m_Files;
 }
 
-void GetTorrentListResponse_data_inner::setFiles(std::vector<GetTorrentListResponse_data_inner_files_inner> value)
+void GetUsenetListResponseDataInner::setFiles(std::vector<GetTorrentListResponseDataInner_files_inner> value)
 {
     
     m_Files = std::move(value);
     m_FilesIsSet = true;
 }
-std::string GetTorrentListResponse_data_inner::getDownloadPath() const
+bool GetUsenetListResponseDataInner::isActive() const
 {
-    return m_Download_path;
+    return m_Active;
 }
 
-void GetTorrentListResponse_data_inner::setDownloadPath(std::string value)
+void GetUsenetListResponseDataInner::setActive(bool value)
 {
     
-    m_Download_path = std::move(value);
-    m_Download_pathIsSet = true;
+    m_Active = std::move(value);
+    m_ActiveIsSet = true;
 }
-double GetTorrentListResponse_data_inner::getAvailability() const
-{
-    return m_Availability;
-}
-
-void GetTorrentListResponse_data_inner::setAvailability(double value)
-{
-    
-    m_Availability = std::move(value);
-    m_AvailabilityIsSet = true;
-}
-bool GetTorrentListResponse_data_inner::isDownloadFinished() const
-{
-    return m_Download_finished;
-}
-
-void GetTorrentListResponse_data_inner::setDownloadFinished(bool value)
-{
-    
-    m_Download_finished = std::move(value);
-    m_Download_finishedIsSet = true;
-}
-std::string GetTorrentListResponse_data_inner::getTracker() const
-{
-    return m_Tracker;
-}
-
-void GetTorrentListResponse_data_inner::setTracker(std::string value)
-{
-    
-    m_Tracker = std::move(value);
-    m_TrackerIsSet = true;
-}
-std::int64_t GetTorrentListResponse_data_inner::getTotalUploaded() const
-{
-    return m_Total_uploaded;
-}
-
-void GetTorrentListResponse_data_inner::setTotalUploaded(std::int64_t value)
-{
-    
-    m_Total_uploaded = std::move(value);
-    m_Total_uploadedIsSet = true;
-}
-std::int64_t GetTorrentListResponse_data_inner::getTotalDownloaded() const
-{
-    return m_Total_downloaded;
-}
-
-void GetTorrentListResponse_data_inner::setTotalDownloaded(std::int64_t value)
-{
-    
-    m_Total_downloaded = std::move(value);
-    m_Total_downloadedIsSet = true;
-}
-bool GetTorrentListResponse_data_inner::isCached() const
+bool GetUsenetListResponseDataInner::isCached() const
 {
     return m_Cached;
 }
 
-void GetTorrentListResponse_data_inner::setCached(bool value)
+void GetUsenetListResponseDataInner::setCached(bool value)
 {
     
     m_Cached = std::move(value);
     m_CachedIsSet = true;
 }
-std::string GetTorrentListResponse_data_inner::getOwner() const
+bool GetUsenetListResponseDataInner::isDownloadPresent() const
 {
-    return m_Owner;
+    return m_Download_present;
 }
 
-void GetTorrentListResponse_data_inner::setOwner(std::string value)
+void GetUsenetListResponseDataInner::setDownloadPresent(bool value)
 {
     
-    m_Owner = std::move(value);
-    m_OwnerIsSet = true;
+    m_Download_present = std::move(value);
+    m_Download_presentIsSet = true;
 }
-bool GetTorrentListResponse_data_inner::isSeedTorrent() const
+bool GetUsenetListResponseDataInner::isDownloadFinished() const
 {
-    return m_Seed_torrent;
+    return m_Download_finished;
 }
 
-void GetTorrentListResponse_data_inner::setSeedTorrent(bool value)
+void GetUsenetListResponseDataInner::setDownloadFinished(bool value)
 {
     
-    m_Seed_torrent = std::move(value);
-    m_Seed_torrentIsSet = true;
+    m_Download_finished = std::move(value);
+    m_Download_finishedIsSet = true;
 }
-bool GetTorrentListResponse_data_inner::isAllowZipped() const
+std::string GetUsenetListResponseDataInner::getExpiresAt() const
 {
-    return m_Allow_zipped;
+    return m_Expires_at;
 }
 
-void GetTorrentListResponse_data_inner::setAllowZipped(bool value)
+void GetUsenetListResponseDataInner::setExpiresAt(std::string value)
 {
     
-    m_Allow_zipped = std::move(value);
-    m_Allow_zippedIsSet = true;
+    m_Expires_at = std::move(value);
+    m_Expires_atIsSet = true;
 }
-bool GetTorrentListResponse_data_inner::isLongTermSeeding() const
+double GetUsenetListResponseDataInner::getServer() const
 {
-    return m_Long_term_seeding;
+    return m_Server;
 }
 
-void GetTorrentListResponse_data_inner::setLongTermSeeding(bool value)
+void GetUsenetListResponseDataInner::setServer(double value)
 {
     
-    m_Long_term_seeding = std::move(value);
-    m_Long_term_seedingIsSet = true;
+    m_Server = std::move(value);
+    m_ServerIsSet = true;
 }
-std::string GetTorrentListResponse_data_inner::getTrackerMessage() const
-{
-    return m_Tracker_message;
-}
-
-void GetTorrentListResponse_data_inner::setTrackerMessage(std::string value)
-{
-    
-    m_Tracker_message = std::move(value);
-    m_Tracker_messageIsSet = true;
-}
-std::string GetTorrentListResponse_data_inner::getCachedAt() const
+std::string GetUsenetListResponseDataInner::getCachedAt() const
 {
     return m_Cached_at;
 }
 
-void GetTorrentListResponse_data_inner::setCachedAt(std::string value)
+void GetUsenetListResponseDataInner::setCachedAt(std::string value)
 {
     
     m_Cached_at = std::move(value);
     m_Cached_atIsSet = true;
 }
-bool GetTorrentListResponse_data_inner::isRPrivate() const
-{
-    return m_r_private;
-}
-
-void GetTorrentListResponse_data_inner::setRPrivate(bool value)
-{
-    
-    m_r_private = std::move(value);
-    m_r_privateIsSet = true;
-}
-std::vector<std::string> GetTorrentListResponse_data_inner::getAlternativeHashes() const
+std::vector<std::string> GetUsenetListResponseDataInner::getAlternativeHashes() const
 {
     return m_Alternative_hashes;
 }
 
-void GetTorrentListResponse_data_inner::setAlternativeHashes(std::vector<std::string> value)
+void GetUsenetListResponseDataInner::setAlternativeHashes(std::vector<std::string> value)
 {
     
     m_Alternative_hashes = std::move(value);
     m_Alternative_hashesIsSet = true;
 }
-std::vector<std::string> GetTorrentListResponse_data_inner::getTags() const
+std::vector<std::string> GetUsenetListResponseDataInner::getTags() const
 {
     return m_Tags;
 }
 
-void GetTorrentListResponse_data_inner::setTags(std::vector<std::string> value)
+void GetUsenetListResponseDataInner::setTags(std::vector<std::string> value)
 {
     
     m_Tags = std::move(value);
     m_TagsIsSet = true;
 }
-bool GetTorrentListResponse_data_inner::isAirlocked() const
+bool GetUsenetListResponseDataInner::isAirlocked() const
 {
     return m_Airlocked;
 }
 
-void GetTorrentListResponse_data_inner::setAirlocked(bool value)
+void GetUsenetListResponseDataInner::setAirlocked(bool value)
 {
     
     m_Airlocked = std::move(value);
     m_AirlockedIsSet = true;
 }
 
-std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetTorrentListResponse_data_inner>>& data)
+std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetUsenetListResponseDataInner>>& data)
 {
-    return boost::json::serialize(JsonValueConverter<std::vector<std::shared_ptr<GetTorrentListResponse_data_inner>>>::toJsonValue(data));
+    return boost::json::serialize(JsonValueConverter<std::vector<std::shared_ptr<GetUsenetListResponseDataInner>>>::toJsonValue(data));
 }
 
-void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetTorrentListResponse_data_inner>>& vec, const std::string& json)
+void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetUsenetListResponseDataInner>>& vec, const std::string& json)
 {
     torbox::model::detail::schema_validation::ExactJsonValue exactJson = torbox::model::detail::schema_validation::parseExactJson(json);
     torbox::model::detail::schema_validation::requireModelConvertibleJson(exactJson);
     torbox::model::detail::schema_validation::ExactInstanceScope exactScope(exactJson);
-    vec = JsonValueConverter<std::vector<std::shared_ptr<GetTorrentListResponse_data_inner>>>::fromJsonValue(exactJson.value);
+    vec = JsonValueConverter<std::vector<std::shared_ptr<GetUsenetListResponseDataInner>>>::fromJsonValue(exactJson.value);
 }
 
 }

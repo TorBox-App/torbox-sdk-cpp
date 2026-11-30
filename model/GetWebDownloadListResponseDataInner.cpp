@@ -51,7 +51,7 @@
 // parse/serialization of valid instances matching the generated types.
 // ============================================================================
 
-#include "GetUsenetListResponse_data_inner.h"
+#include "GetWebDownloadListResponseDataInner.h"
 
 #include <cstddef>
 #include <cstdint>
@@ -659,12 +659,12 @@ void writePrettyJson(std::ostream& output, boost::json::value const& value, std:
 
 
 
-GetUsenetListResponse_data_inner::GetUsenetListResponse_data_inner(boost::json::value const& value)
+GetWebDownloadListResponseDataInner::GetWebDownloadListResponseDataInner(boost::json::value const& value)
 {
     fromJsonValue(value);
 }
 
-std::string GetUsenetListResponse_data_inner::toJsonString(bool prettyJson /* = false */) const
+std::string GetWebDownloadListResponseDataInner::toJsonString(bool prettyJson /* = false */) const
 {
     const auto value = toJsonValue();
     if (!prettyJson) {
@@ -677,7 +677,7 @@ std::string GetUsenetListResponse_data_inner::toJsonString(bool prettyJson /* = 
     return output.str();
 }
 
-void GetUsenetListResponse_data_inner::fromJsonString(std::string const& jsonString)
+void GetWebDownloadListResponseDataInner::fromJsonString(std::string const& jsonString)
 {
     torbox::model::detail::schema_validation::ExactJsonValue exactJson = torbox::model::detail::schema_validation::parseExactJson(jsonString);
     torbox::model::detail::schema_validation::requireModelConvertibleJson(exactJson);
@@ -685,32 +685,30 @@ void GetUsenetListResponse_data_inner::fromJsonString(std::string const& jsonStr
     fromJsonValue(exactJson.value);
 }
 
-boost::json::value GetUsenetListResponse_data_inner::toJsonValue() const
+boost::json::value GetWebDownloadListResponseDataInner::toJsonValue() const
 {
     return boost::json::value(toJsonObject_internal());
 }
 
-void GetUsenetListResponse_data_inner::fromJsonValue(boost::json::value const& value)
+void GetWebDownloadListResponseDataInner::fromJsonValue(boost::json::value const& value)
 {
     if (!value.is_object()) {
-        throw std::invalid_argument("Expected a JSON object for GetUsenetListResponse_data_inner");
+        throw std::invalid_argument("Expected a JSON object for GetWebDownloadListResponseDataInner");
     }
     fromJsonObject_internal(value.as_object());
 }
 
-GetUsenetListResponse_data_inner fromJsonValue_GetUsenetListResponse_data_inner(boost::json::value const& value)
+GetWebDownloadListResponseDataInner fromJsonValue_GetWebDownloadListResponseDataInner(boost::json::value const& value)
 {
-    GetUsenetListResponse_data_inner result;
+    GetWebDownloadListResponseDataInner result;
     result.fromJsonValue(value);
     return result;
 }
 
-boost::json::object GetUsenetListResponse_data_inner::toJsonObject_internal() const
+boost::json::object GetWebDownloadListResponseDataInner::toJsonObject_internal() const
 {
     boost::json::object object;
-        if (m_IdIsSet) {
-            object["id"] = JsonValueConverter<std::int64_t>::toJsonValue(getId());
-        }
+        object["id"] = JsonValueConverter<std::int64_t>::toJsonValue(getId());
         if (m_Created_atIsSet) {
             object["created_at"] = JsonValueConverter<std::string>::toJsonValue(getCreatedAt());
         }
@@ -745,10 +743,10 @@ boost::json::object GetUsenetListResponse_data_inner::toJsonObject_internal() co
             object["size"] = JsonValueConverter<std::int64_t>::toJsonValue(getSize());
         }
         if (m_Download_idIsSet) {
-            object["download_id"] = JsonValueConverter<std::string>::toJsonValue(getDownloadId());
+            object["download_id"] = JsonValueConverter<std::int64_t>::toJsonValue(getDownloadId());
         }
         if (m_FilesIsSet) {
-            object["files"] = JsonValueConverter<std::vector<GetTorrentListResponse_data_inner_files_inner>>::toJsonValue(getFiles());
+            object["files"] = JsonValueConverter<std::vector<GetTorrentListResponseDataInner_files_inner>>::toJsonValue(getFiles());
         }
         if (m_ActiveIsSet) {
             object["active"] = JsonValueConverter<bool>::toJsonValue(isActive());
@@ -765,11 +763,14 @@ boost::json::object GetUsenetListResponse_data_inner::toJsonObject_internal() co
         if (m_Expires_atIsSet) {
             object["expires_at"] = JsonValueConverter<std::string>::toJsonValue(getExpiresAt());
         }
-        if (m_ServerIsSet) {
-            object["server"] = JsonValueConverter<double>::toJsonValue(getServer());
+        if (m_ErrorIsSet) {
+            object["error"] = JsonValueConverter<std::string>::toJsonValue(getError());
         }
         if (m_Cached_atIsSet) {
             object["cached_at"] = JsonValueConverter<std::string>::toJsonValue(getCachedAt());
+        }
+        if (m_ServerIsSet) {
+            object["server"] = JsonValueConverter<double>::toJsonValue(getServer());
         }
         if (m_Alternative_hashesIsSet) {
             object["alternative_hashes"] = JsonValueConverter<std::vector<std::string>>::toJsonValue(getAlternativeHashes());
@@ -783,9 +784,8 @@ boost::json::object GetUsenetListResponse_data_inner::toJsonObject_internal() co
     return object;
 }
 
-void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::object const& object)
+void GetWebDownloadListResponseDataInner::fromJsonObject_internal(boost::json::object const& object)
 {
-    m_IdIsSet = false;
     m_Id = {};
     m_Created_atIsSet = false;
     m_Created_at = {};
@@ -823,10 +823,12 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
     m_Download_finished = {};
     m_Expires_atIsSet = false;
     m_Expires_at = {};
-    m_ServerIsSet = false;
-    m_Server = {};
+    m_ErrorIsSet = false;
+    m_Error = {};
     m_Cached_atIsSet = false;
     m_Cached_at = {};
+    m_ServerIsSet = false;
+    m_Server = {};
     m_Alternative_hashesIsSet = false;
     m_Alternative_hashes = {};
     m_TagsIsSet = false;
@@ -841,9 +843,11 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setId(JsonValueConverter<std::int64_t>::fromJsonValue(IdIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'id' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'id' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
+        } else {
+            throw std::invalid_argument("Required field 'id' not found in GetWebDownloadListResponseDataInner");
         }
     }
     {
@@ -854,7 +858,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setCreatedAt(JsonValueConverter<std::string>::fromJsonValue(Created_atIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'created_at' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'created_at' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -867,7 +871,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setUpdatedAt(JsonValueConverter<std::string>::fromJsonValue(Updated_atIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'updated_at' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'updated_at' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -880,7 +884,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setAuthId(JsonValueConverter<std::string>::fromJsonValue(Auth_idIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'auth_id' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'auth_id' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -893,7 +897,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setName(JsonValueConverter<std::string>::fromJsonValue(NameIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'name' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'name' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -906,7 +910,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setHash(JsonValueConverter<std::string>::fromJsonValue(HashIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'hash' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'hash' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -919,7 +923,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setDownloadState(JsonValueConverter<std::string>::fromJsonValue(Download_stateIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'download_state' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'download_state' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -932,7 +936,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setDownloadSpeed(JsonValueConverter<double>::fromJsonValue(Download_speedIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'download_speed' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'download_speed' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -945,7 +949,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setOriginalUrl(JsonValueConverter<std::string>::fromJsonValue(Original_urlIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'original_url' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'original_url' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -958,7 +962,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setEta(JsonValueConverter<double>::fromJsonValue(EtaIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'eta' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'eta' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -971,7 +975,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setProgress(JsonValueConverter<double>::fromJsonValue(ProgressIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'progress' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'progress' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -984,7 +988,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setSize(JsonValueConverter<std::int64_t>::fromJsonValue(SizeIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'size' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'size' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -994,10 +998,10 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
         if (Download_idIt != object.end()) {
             if (!Download_idIt->value().is_null()) {
             try {
-                setDownloadId(JsonValueConverter<std::string>::fromJsonValue(Download_idIt->value()));
+                setDownloadId(JsonValueConverter<std::int64_t>::fromJsonValue(Download_idIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'download_id' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'download_id' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1007,10 +1011,10 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
         if (FilesIt != object.end()) {
             if (!FilesIt->value().is_null()) {
             try {
-                setFiles(JsonValueConverter<std::vector<GetTorrentListResponse_data_inner_files_inner>>::fromJsonValue(FilesIt->value()));
+                setFiles(JsonValueConverter<std::vector<GetTorrentListResponseDataInner_files_inner>>::fromJsonValue(FilesIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'files' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'files' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1023,7 +1027,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setActive(JsonValueConverter<bool>::fromJsonValue(ActiveIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'active' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'active' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1036,7 +1040,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setCached(JsonValueConverter<bool>::fromJsonValue(CachedIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'cached' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'cached' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1049,7 +1053,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setDownloadPresent(JsonValueConverter<bool>::fromJsonValue(Download_presentIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'download_present' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'download_present' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1062,7 +1066,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setDownloadFinished(JsonValueConverter<bool>::fromJsonValue(Download_finishedIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'download_finished' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'download_finished' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1075,20 +1079,20 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setExpiresAt(JsonValueConverter<std::string>::fromJsonValue(Expires_atIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'expires_at' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'expires_at' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
     {
-        const auto ServerIt = object.find("server");
-        if (ServerIt != object.end()) {
-            if (!ServerIt->value().is_null()) {
+        const auto ErrorIt = object.find("error");
+        if (ErrorIt != object.end()) {
+            if (!ErrorIt->value().is_null()) {
             try {
-                setServer(JsonValueConverter<double>::fromJsonValue(ServerIt->value()));
+                setError(JsonValueConverter<std::string>::fromJsonValue(ErrorIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'server' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'error' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1101,7 +1105,20 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setCachedAt(JsonValueConverter<std::string>::fromJsonValue(Cached_atIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'cached_at' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'cached_at' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
+            }
+            }
+        }
+    }
+    {
+        const auto ServerIt = object.find("server");
+        if (ServerIt != object.end()) {
+            if (!ServerIt->value().is_null()) {
+            try {
+                setServer(JsonValueConverter<double>::fromJsonValue(ServerIt->value()));
+            } catch (std::exception const& ex) {
+                throw std::invalid_argument(
+                    "Decode failed for 'server' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1114,7 +1131,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setAlternativeHashes(JsonValueConverter<std::vector<std::string>>::fromJsonValue(Alternative_hashesIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'alternative_hashes' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'alternative_hashes' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1127,7 +1144,7 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setTags(JsonValueConverter<std::vector<std::string>>::fromJsonValue(TagsIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'tags' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'tags' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
@@ -1140,289 +1157,299 @@ void GetUsenetListResponse_data_inner::fromJsonObject_internal(boost::json::obje
                 setAirlocked(JsonValueConverter<bool>::fromJsonValue(AirlockedIt->value()));
             } catch (std::exception const& ex) {
                 throw std::invalid_argument(
-                    "Decode failed for 'airlocked' in GetUsenetListResponse_data_inner: " + std::string(ex.what()));
+                    "Decode failed for 'airlocked' in GetWebDownloadListResponseDataInner: " + std::string(ex.what()));
             }
             }
         }
     }
 }
 
-std::int64_t GetUsenetListResponse_data_inner::getId() const
+std::int64_t GetWebDownloadListResponseDataInner::getId() const
 {
     return m_Id;
 }
 
-void GetUsenetListResponse_data_inner::setId(std::int64_t value)
+void GetWebDownloadListResponseDataInner::setId(std::int64_t value)
 {
     
     m_Id = std::move(value);
-    m_IdIsSet = true;
 }
-std::string GetUsenetListResponse_data_inner::getCreatedAt() const
+std::string GetWebDownloadListResponseDataInner::getCreatedAt() const
 {
     return m_Created_at;
 }
 
-void GetUsenetListResponse_data_inner::setCreatedAt(std::string value)
+void GetWebDownloadListResponseDataInner::setCreatedAt(std::string value)
 {
     
     m_Created_at = std::move(value);
     m_Created_atIsSet = true;
 }
-std::string GetUsenetListResponse_data_inner::getUpdatedAt() const
+std::string GetWebDownloadListResponseDataInner::getUpdatedAt() const
 {
     return m_Updated_at;
 }
 
-void GetUsenetListResponse_data_inner::setUpdatedAt(std::string value)
+void GetWebDownloadListResponseDataInner::setUpdatedAt(std::string value)
 {
     
     m_Updated_at = std::move(value);
     m_Updated_atIsSet = true;
 }
-std::string GetUsenetListResponse_data_inner::getAuthId() const
+std::string GetWebDownloadListResponseDataInner::getAuthId() const
 {
     return m_Auth_id;
 }
 
-void GetUsenetListResponse_data_inner::setAuthId(std::string value)
+void GetWebDownloadListResponseDataInner::setAuthId(std::string value)
 {
     
     m_Auth_id = std::move(value);
     m_Auth_idIsSet = true;
 }
-std::string GetUsenetListResponse_data_inner::getName() const
+std::string GetWebDownloadListResponseDataInner::getName() const
 {
     return m_Name;
 }
 
-void GetUsenetListResponse_data_inner::setName(std::string value)
+void GetWebDownloadListResponseDataInner::setName(std::string value)
 {
     
     m_Name = std::move(value);
     m_NameIsSet = true;
 }
-std::string GetUsenetListResponse_data_inner::getHash() const
+std::string GetWebDownloadListResponseDataInner::getHash() const
 {
     return m_Hash;
 }
 
-void GetUsenetListResponse_data_inner::setHash(std::string value)
+void GetWebDownloadListResponseDataInner::setHash(std::string value)
 {
     
     m_Hash = std::move(value);
     m_HashIsSet = true;
 }
-std::string GetUsenetListResponse_data_inner::getDownloadState() const
+std::string GetWebDownloadListResponseDataInner::getDownloadState() const
 {
     return m_Download_state;
 }
 
-void GetUsenetListResponse_data_inner::setDownloadState(std::string value)
+void GetWebDownloadListResponseDataInner::setDownloadState(std::string value)
 {
     
     m_Download_state = std::move(value);
     m_Download_stateIsSet = true;
 }
-double GetUsenetListResponse_data_inner::getDownloadSpeed() const
+double GetWebDownloadListResponseDataInner::getDownloadSpeed() const
 {
     return m_Download_speed;
 }
 
-void GetUsenetListResponse_data_inner::setDownloadSpeed(double value)
+void GetWebDownloadListResponseDataInner::setDownloadSpeed(double value)
 {
     
     m_Download_speed = std::move(value);
     m_Download_speedIsSet = true;
 }
-std::string GetUsenetListResponse_data_inner::getOriginalUrl() const
+std::string GetWebDownloadListResponseDataInner::getOriginalUrl() const
 {
     return m_Original_url;
 }
 
-void GetUsenetListResponse_data_inner::setOriginalUrl(std::string value)
+void GetWebDownloadListResponseDataInner::setOriginalUrl(std::string value)
 {
     
     m_Original_url = std::move(value);
     m_Original_urlIsSet = true;
 }
-double GetUsenetListResponse_data_inner::getEta() const
+double GetWebDownloadListResponseDataInner::getEta() const
 {
     return m_Eta;
 }
 
-void GetUsenetListResponse_data_inner::setEta(double value)
+void GetWebDownloadListResponseDataInner::setEta(double value)
 {
     
     m_Eta = std::move(value);
     m_EtaIsSet = true;
 }
-double GetUsenetListResponse_data_inner::getProgress() const
+double GetWebDownloadListResponseDataInner::getProgress() const
 {
     return m_Progress;
 }
 
-void GetUsenetListResponse_data_inner::setProgress(double value)
+void GetWebDownloadListResponseDataInner::setProgress(double value)
 {
     
     m_Progress = std::move(value);
     m_ProgressIsSet = true;
 }
-std::int64_t GetUsenetListResponse_data_inner::getSize() const
+std::int64_t GetWebDownloadListResponseDataInner::getSize() const
 {
     return m_Size;
 }
 
-void GetUsenetListResponse_data_inner::setSize(std::int64_t value)
+void GetWebDownloadListResponseDataInner::setSize(std::int64_t value)
 {
     
     m_Size = std::move(value);
     m_SizeIsSet = true;
 }
-std::string GetUsenetListResponse_data_inner::getDownloadId() const
+std::int64_t GetWebDownloadListResponseDataInner::getDownloadId() const
 {
     return m_Download_id;
 }
 
-void GetUsenetListResponse_data_inner::setDownloadId(std::string value)
+void GetWebDownloadListResponseDataInner::setDownloadId(std::int64_t value)
 {
     
     m_Download_id = std::move(value);
     m_Download_idIsSet = true;
 }
-std::vector<GetTorrentListResponse_data_inner_files_inner> GetUsenetListResponse_data_inner::getFiles() const
+std::vector<GetTorrentListResponseDataInner_files_inner> GetWebDownloadListResponseDataInner::getFiles() const
 {
     return m_Files;
 }
 
-void GetUsenetListResponse_data_inner::setFiles(std::vector<GetTorrentListResponse_data_inner_files_inner> value)
+void GetWebDownloadListResponseDataInner::setFiles(std::vector<GetTorrentListResponseDataInner_files_inner> value)
 {
     
     m_Files = std::move(value);
     m_FilesIsSet = true;
 }
-bool GetUsenetListResponse_data_inner::isActive() const
+bool GetWebDownloadListResponseDataInner::isActive() const
 {
     return m_Active;
 }
 
-void GetUsenetListResponse_data_inner::setActive(bool value)
+void GetWebDownloadListResponseDataInner::setActive(bool value)
 {
     
     m_Active = std::move(value);
     m_ActiveIsSet = true;
 }
-bool GetUsenetListResponse_data_inner::isCached() const
+bool GetWebDownloadListResponseDataInner::isCached() const
 {
     return m_Cached;
 }
 
-void GetUsenetListResponse_data_inner::setCached(bool value)
+void GetWebDownloadListResponseDataInner::setCached(bool value)
 {
     
     m_Cached = std::move(value);
     m_CachedIsSet = true;
 }
-bool GetUsenetListResponse_data_inner::isDownloadPresent() const
+bool GetWebDownloadListResponseDataInner::isDownloadPresent() const
 {
     return m_Download_present;
 }
 
-void GetUsenetListResponse_data_inner::setDownloadPresent(bool value)
+void GetWebDownloadListResponseDataInner::setDownloadPresent(bool value)
 {
     
     m_Download_present = std::move(value);
     m_Download_presentIsSet = true;
 }
-bool GetUsenetListResponse_data_inner::isDownloadFinished() const
+bool GetWebDownloadListResponseDataInner::isDownloadFinished() const
 {
     return m_Download_finished;
 }
 
-void GetUsenetListResponse_data_inner::setDownloadFinished(bool value)
+void GetWebDownloadListResponseDataInner::setDownloadFinished(bool value)
 {
     
     m_Download_finished = std::move(value);
     m_Download_finishedIsSet = true;
 }
-std::string GetUsenetListResponse_data_inner::getExpiresAt() const
+std::string GetWebDownloadListResponseDataInner::getExpiresAt() const
 {
     return m_Expires_at;
 }
 
-void GetUsenetListResponse_data_inner::setExpiresAt(std::string value)
+void GetWebDownloadListResponseDataInner::setExpiresAt(std::string value)
 {
     
     m_Expires_at = std::move(value);
     m_Expires_atIsSet = true;
 }
-double GetUsenetListResponse_data_inner::getServer() const
+std::string GetWebDownloadListResponseDataInner::getError() const
 {
-    return m_Server;
+    return m_Error;
 }
 
-void GetUsenetListResponse_data_inner::setServer(double value)
+void GetWebDownloadListResponseDataInner::setError(std::string value)
 {
     
-    m_Server = std::move(value);
-    m_ServerIsSet = true;
+    m_Error = std::move(value);
+    m_ErrorIsSet = true;
 }
-std::string GetUsenetListResponse_data_inner::getCachedAt() const
+std::string GetWebDownloadListResponseDataInner::getCachedAt() const
 {
     return m_Cached_at;
 }
 
-void GetUsenetListResponse_data_inner::setCachedAt(std::string value)
+void GetWebDownloadListResponseDataInner::setCachedAt(std::string value)
 {
     
     m_Cached_at = std::move(value);
     m_Cached_atIsSet = true;
 }
-std::vector<std::string> GetUsenetListResponse_data_inner::getAlternativeHashes() const
+double GetWebDownloadListResponseDataInner::getServer() const
+{
+    return m_Server;
+}
+
+void GetWebDownloadListResponseDataInner::setServer(double value)
+{
+    
+    m_Server = std::move(value);
+    m_ServerIsSet = true;
+}
+std::vector<std::string> GetWebDownloadListResponseDataInner::getAlternativeHashes() const
 {
     return m_Alternative_hashes;
 }
 
-void GetUsenetListResponse_data_inner::setAlternativeHashes(std::vector<std::string> value)
+void GetWebDownloadListResponseDataInner::setAlternativeHashes(std::vector<std::string> value)
 {
     
     m_Alternative_hashes = std::move(value);
     m_Alternative_hashesIsSet = true;
 }
-std::vector<std::string> GetUsenetListResponse_data_inner::getTags() const
+std::vector<std::string> GetWebDownloadListResponseDataInner::getTags() const
 {
     return m_Tags;
 }
 
-void GetUsenetListResponse_data_inner::setTags(std::vector<std::string> value)
+void GetWebDownloadListResponseDataInner::setTags(std::vector<std::string> value)
 {
     
     m_Tags = std::move(value);
     m_TagsIsSet = true;
 }
-bool GetUsenetListResponse_data_inner::isAirlocked() const
+bool GetWebDownloadListResponseDataInner::isAirlocked() const
 {
     return m_Airlocked;
 }
 
-void GetUsenetListResponse_data_inner::setAirlocked(bool value)
+void GetWebDownloadListResponseDataInner::setAirlocked(bool value)
 {
     
     m_Airlocked = std::move(value);
     m_AirlockedIsSet = true;
 }
 
-std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetUsenetListResponse_data_inner>>& data)
+std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<GetWebDownloadListResponseDataInner>>& data)
 {
-    return boost::json::serialize(JsonValueConverter<std::vector<std::shared_ptr<GetUsenetListResponse_data_inner>>>::toJsonValue(data));
+    return boost::json::serialize(JsonValueConverter<std::vector<std::shared_ptr<GetWebDownloadListResponseDataInner>>>::toJsonValue(data));
 }
 
-void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetUsenetListResponse_data_inner>>& vec, const std::string& json)
+void createModelVectorFromJsonString(std::vector<std::shared_ptr<GetWebDownloadListResponseDataInner>>& vec, const std::string& json)
 {
     torbox::model::detail::schema_validation::ExactJsonValue exactJson = torbox::model::detail::schema_validation::parseExactJson(json);
     torbox::model::detail::schema_validation::requireModelConvertibleJson(exactJson);
     torbox::model::detail::schema_validation::ExactInstanceScope exactScope(exactJson);
-    vec = JsonValueConverter<std::vector<std::shared_ptr<GetUsenetListResponse_data_inner>>>::fromJsonValue(exactJson.value);
+    vec = JsonValueConverter<std::vector<std::shared_ptr<GetWebDownloadListResponseDataInner>>>::fromJsonValue(exactJson.value);
 }
 
 }
