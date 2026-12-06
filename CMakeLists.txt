@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(torbox-sdk VERSION 9.3.2026113002 LANGUAGES CXX)
+project(torbox-sdk VERSION 9.3.2026120601 LANGUAGES CXX)
 
 include(GNUInstallDirs)
 
@@ -361,8 +361,6 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/GetWebDownloadListResponse.h
     model/GetWebDownloadListResponseDataInner.cpp
     model/GetWebDownloadListResponseDataInner.h
-    model/HTTPValidationError.cpp
-    model/HTTPValidationError.h
     model/LinkDiscordRolesResponse.cpp
     model/LinkDiscordRolesResponse.h
     model/LinkedRolesData.cpp
@@ -455,8 +453,6 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/UploadToOnedriveResponse.h
     model/UploadToPixeldrainResponse.cpp
     model/UploadToPixeldrainResponse.h
-    model/ValidationError.cpp
-    model/ValidationError.h
 # apis
     api/AssistantApi.cpp
     api/AssistantApi.h

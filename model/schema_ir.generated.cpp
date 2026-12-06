@@ -22,7 +22,7 @@ namespace {
 
 SchemaResourceRegistry buildRegistry() {
     SchemaResourceRegistry reg;
-    reg.nodes.reserve(2554);
+    reg.nodes.reserve(2544);
     SchemaResource res;
     res.baseUri = "urn:openapi-generator:cpp-boost-beast:schema";
     res.dialect = "https://spec.openapis.org/oas/3.1/dialect/2024-11-10";

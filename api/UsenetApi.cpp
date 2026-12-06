@@ -1911,6 +1911,9 @@ UsenetApi::getNewsServerConnectionInformation(
     if (statusCode == boost::beast::http::status(429)) {
         throw UsenetApiException(statusCode, "Too Many Requests", responseBody);
     }
+    if (statusCode == boost::beast::http::status(500)) {
+        throw UsenetApiException(statusCode, "Internal Server Error", responseBody);
+    }
     throw UsenetApiException(statusCode, "Unexpected HTTP status code", responseBody);
 }
 

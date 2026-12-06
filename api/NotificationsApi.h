@@ -38,7 +38,6 @@
 #include "../model/ClearAllNotificationsResponse.h"
 #include "../model/ClearSingleNotificationResponse.h"
 #include "../model/GetNotificationFeedResponse.h"
-#include "../model/HTTPValidationError.h"
 #include "../model/SendTestNotificationResponse.h"
 #include <string>
 

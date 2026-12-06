@@ -68,7 +68,7 @@ public:
     void setDetail(std::string value);
 
     /// <summary>
-    /// Extra data for some errors, usually null.
+    /// Extra data for some errors, usually null. For &#x60;VALIDATION_ERROR&#x60; it is the list of problems, each with &#x60;loc&#x60;, &#x60;msg&#x60; and &#x60;type&#x60;.
     /// </summary>
     boost::json::value getData() const;
     void setData(boost::json::value value);

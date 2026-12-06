@@ -48,7 +48,6 @@
 #include "../model/GetTransactionsResponse.h"
 #include "../model/GetUserDataResponse.h"
 #include "../model/GetUserStatsResponse.h"
-#include "../model/HTTPValidationError.h"
 #include "../model/RefreshApiTokenResponse.h"
 #include "../model/RefreshTokenSchema.h"
 #include "../model/StartDeviceCodeAuthorizationProcessResponse.h"
