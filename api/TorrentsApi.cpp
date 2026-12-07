@@ -1536,9 +1536,6 @@ TorrentsApi::controlQueuedTorrents(
         handleUncaughtException();
     }
 
-    if (statusCode == boost::beast::http::status(401)) {
-        throw TorrentsApiException(statusCode, "Unauthorized", responseBody);
-    }
     if (statusCode == boost::beast::http::status(404)) {
         throw TorrentsApiException(statusCode, "Not Found", responseBody);
     }
@@ -1547,9 +1544,6 @@ TorrentsApi::controlQueuedTorrents(
     }
     if (statusCode == boost::beast::http::status(429)) {
         throw TorrentsApiException(statusCode, "Too Many Requests", responseBody);
-    }
-    if (statusCode == boost::beast::http::status(500)) {
-        throw TorrentsApiException(statusCode, "Internal Server Error", responseBody);
     }
     throw TorrentsApiException(statusCode, "Unexpected HTTP status code", responseBody);
 }
@@ -1985,9 +1979,6 @@ TorrentsApi::getQueuedTorrents(
         handleUncaughtException();
     }
 
-    if (statusCode == boost::beast::http::status(401)) {
-        throw TorrentsApiException(statusCode, "Unauthorized", responseBody);
-    }
     if (statusCode == boost::beast::http::status(404)) {
         throw TorrentsApiException(statusCode, "Not Found", responseBody);
     }
@@ -1996,9 +1987,6 @@ TorrentsApi::getQueuedTorrents(
     }
     if (statusCode == boost::beast::http::status(429)) {
         throw TorrentsApiException(statusCode, "Too Many Requests", responseBody);
-    }
-    if (statusCode == boost::beast::http::status(500)) {
-        throw TorrentsApiException(statusCode, "Internal Server Error", responseBody);
     }
     throw TorrentsApiException(statusCode, "Unexpected HTTP status code", responseBody);
 }

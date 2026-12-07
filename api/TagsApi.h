@@ -40,6 +40,7 @@
 #include "../model/EditTag.h"
 #include "../model/EditTagResponse.h"
 #include "../model/GetTagsResponse.h"
+#include "../model/HTTPValidationError.h"
 
 namespace torbox {
 namespace api {

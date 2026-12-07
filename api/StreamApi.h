@@ -37,6 +37,7 @@
 #include "../model/ApiError.h"
 #include "../model/CreateStreamResponse.h"
 #include "../model/GetStreamDataResponse.h"
+#include "../model/HTTPValidationError.h"
 #include <string>
 
 namespace torbox {

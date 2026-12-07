@@ -1459,9 +1459,6 @@ WebDownloadsApi::asyncCreateWebDownload(
             false);
         return deserializedResponse;
     }
-    if (statusCode == boost::beast::http::status(400)) {
-        throw WebDownloadsApiException(statusCode, "Bad Request", responseBody);
-    }
     if (statusCode == boost::beast::http::status(401)) {
         throw WebDownloadsApiException(statusCode, "Unauthorized", responseBody);
     }
@@ -1817,9 +1814,6 @@ WebDownloadsApi::getHosterList(
     }
     if (statusCode == boost::beast::http::status(429)) {
         throw WebDownloadsApiException(statusCode, "Too Many Requests", responseBody);
-    }
-    if (statusCode == boost::beast::http::status(500)) {
-        throw WebDownloadsApiException(statusCode, "Internal Server Error", responseBody);
     }
     if (statusCode == boost::beast::http::status(503)) {
         throw WebDownloadsApiException(statusCode, "Service Unavailable", responseBody);

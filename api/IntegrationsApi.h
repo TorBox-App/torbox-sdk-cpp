@@ -46,6 +46,7 @@
 #include "../model/GetAllJobsResponse.h"
 #include "../model/GetOauthIntegrationsResponse.h"
 #include "../model/GetSpecificJobResponse.h"
+#include "../model/HTTPValidationError.h"
 #include "../model/LinkDiscordRolesResponse.h"
 #include "../model/LinkedRolesData.h"
 #include "../model/OAuthRegisterRequest.h"

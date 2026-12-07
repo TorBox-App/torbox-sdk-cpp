@@ -17,7 +17,7 @@ namespace {
 
 void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
 
-    { // node 1527
+    { // node 1533
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -28,7 +28,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1528
+    { // node 1534
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -38,7 +38,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1529
+    { // node 1535
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -48,7 +48,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1530
+    { // node 1536
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -58,7 +58,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1531
+    { // node 1537
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -68,33 +68,33 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1532
+    { // node 1538
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2481);
+        n.children.push_back(2489);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "active"; b.node = 2083; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "borrowed"; b.node = 2084; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "cached"; b.node = 2085; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "download_ready"; b.node = 2086; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "downloading"; b.node = 2087; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "inactive"; b.node = 2088; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "private"; b.node = 2089; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "processing"; b.node = 2090; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "queued"; b.node = 2091; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "torrents"; b.node = 2092; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "uncached"; b.node = 2093; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "uploading"; b.node = 2094; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "usenet_downloads"; b.node = 2095; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "web_downloads"; b.node = 2096; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "active"; b.node = 2091; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "borrowed"; b.node = 2092; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached"; b.node = 2093; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_ready"; b.node = 2094; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "downloading"; b.node = 2095; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "inactive"; b.node = 2096; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "private"; b.node = 2097; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "processing"; b.node = 2098; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "queued"; b.node = 2099; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "torrents"; b.node = 2100; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "uncached"; b.node = 2101; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "uploading"; b.node = 2102; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "usenet_downloads"; b.node = 2103; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "web_downloads"; b.node = 2104; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetUserDataResponse_data_component_prop16_prop4";
         n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/dashboard_filter";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/dashboard_filter";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1533
+    { // node 1539
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -104,7 +104,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1534
+    { // node 1540
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -114,7 +114,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1535
+    { // node 1541
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -124,7 +124,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1536
+    { // node 1542
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -134,7 +134,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1537
+    { // node 1543
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -144,7 +144,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1538
+    { // node 1544
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -154,7 +154,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1539
+    { // node 1545
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -164,7 +164,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1540
+    { // node 1546
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -174,7 +174,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1541
+    { // node 1547
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -184,7 +184,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1542
+    { // node 1548
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -194,7 +194,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1543
+    { // node 1549
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -204,7 +204,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1544
+    { // node 1550
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -214,7 +214,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1545
+    { // node 1551
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -224,7 +224,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1546
+    { // node 1552
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -234,7 +234,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1547
+    { // node 1553
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -244,7 +244,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1548
+    { // node 1554
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -254,7 +254,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1549
+    { // node 1555
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -264,7 +264,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1550
+    { // node 1556
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -274,7 +274,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1551
+    { // node 1557
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -284,7 +284,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1552
+    { // node 1558
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -294,7 +294,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1553
+    { // node 1559
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -304,7 +304,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1554
+    { // node 1560
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -314,7 +314,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1555
+    { // node 1561
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -324,18 +324,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1556
+    { // node 1562
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2097;
+        n.items = 2105;
         n.sourceName = "GetUserDataResponse_data_component_prop16_prop28";
         n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_cache";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_cache";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1557
+    { // node 1563
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -345,7 +345,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1558
+    { // node 1564
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -355,7 +355,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1559
+    { // node 1565
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -365,18 +365,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1560
+    { // node 1566
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2098;
+        n.items = 2106;
         n.sourceName = "GetUserDataResponse_data_component_prop16_prop32";
         n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_language";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_language";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1561
+    { // node 1567
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -386,7 +386,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1562
+    { // node 1568
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -397,7 +397,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1563
+    { // node 1569
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -408,7 +408,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1564
+    { // node 1570
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -418,29 +418,29 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1565
+    { // node 1571
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2099;
+        n.items = 2107;
         n.sourceName = "GetUserDataResponse_data_component_prop16_prop37";
         n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_quality";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_quality";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1566
+    { // node 1572
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2100;
+        n.items = 2108;
         n.sourceName = "GetUserDataResponse_data_component_prop16_prop38";
         n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_resolution";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_resolution";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1567
+    { // node 1573
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -450,7 +450,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1568
+    { // node 1574
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -460,7 +460,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1569
+    { // node 1575
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -471,7 +471,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1570
+    { // node 1576
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -482,7 +482,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1571
+    { // node 1577
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -492,7 +492,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1572
+    { // node 1578
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -502,7 +502,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1573
+    { // node 1579
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -512,7 +512,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1574
+    { // node 1580
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -522,7 +522,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1575
+    { // node 1581
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -532,18 +532,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1576
+    { // node 1582
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2101;
+        n.items = 2109;
         n.sourceName = "GetUserDataResponse_data_component_prop16_prop48";
         n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/subscribed_email_segments";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/subscribed_email_segments";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1577
+    { // node 1583
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -553,7 +553,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1578
+    { // node 1584
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -563,7 +563,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1579
+    { // node 1585
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -573,7 +573,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1580
+    { // node 1586
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -583,7 +583,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1581
+    { // node 1587
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -593,7 +593,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1582
+    { // node 1588
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -603,7 +603,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1583
+    { // node 1589
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -613,7 +613,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1584
+    { // node 1590
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -623,7 +623,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1585
+    { // node 1591
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -633,7 +633,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1586
+    { // node 1592
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -643,7 +643,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1587
+    { // node 1593
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -653,7 +653,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1588
+    { // node 1594
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -663,7 +663,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1589
+    { // node 1595
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -673,7 +673,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1590
+    { // node 1596
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -683,7 +683,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1591
+    { // node 1597
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -693,7 +693,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1592
+    { // node 1598
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -703,7 +703,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1593
+    { // node 1599
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -713,7 +713,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1594
+    { // node 1600
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -723,7 +723,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1595
+    { // node 1601
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -733,7 +733,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1596
+    { // node 1602
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -743,7 +743,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1597
+    { // node 1603
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -753,7 +753,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1598
+    { // node 1604
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -763,7 +763,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1599
+    { // node 1605
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -773,7 +773,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1600
+    { // node 1606
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -783,7 +783,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1601
+    { // node 1607
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -793,7 +793,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1602
+    { // node 1608
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -803,7 +803,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1603
+    { // node 1609
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -813,7 +813,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1604
+    { // node 1610
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -823,7 +823,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1605
+    { // node 1611
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -833,7 +833,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1606
+    { // node 1612
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -843,7 +843,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1607
+    { // node 1613
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -853,7 +853,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1608
+    { // node 1614
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -863,7 +863,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1609
+    { // node 1615
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -873,7 +873,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1610
+    { // node 1616
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -883,50 +883,50 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1611
+    { // node 1617
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2102;
+        n.items = 2110;
         n.sourceName = "GetUserStatsResponse_component_prop1_prop1";
         n.schemaPath = "#/components/schemas/GetUserStatsResponse/properties/data/properties/bandwidth";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse/properties/data/properties/bandwidth";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1612
+    { // node 1618
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2487);
+        n.children.push_back(2495);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "airlock_storage_limit"; b.node = 2103; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "airlocked_downloads"; b.node = 2104; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "ratio"; b.node = 2105; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_downloaded"; b.node = 2106; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_items_downloaded"; b.node = 2107; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_uploaded"; b.node = 2108; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "airlock_storage_limit"; b.node = 2111; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "airlocked_downloads"; b.node = 2112; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "ratio"; b.node = 2113; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_downloaded"; b.node = 2114; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_items_downloaded"; b.node = 2115; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_uploaded"; b.node = 2116; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetUserStatsResponse_component_prop1_prop2";
         n.schemaPath = "#/components/schemas/GetUserStatsResponse/properties/data/properties/general";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse/properties/data/properties/general";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1613
+    { // node 1619
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2486);
+        n.children.push_back(2494);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "bytes_downloaded"; b.node = 2109; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "date"; b.node = 2110; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "bytes_downloaded"; b.node = 2117; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "date"; b.node = 2118; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetUserStatsResponse_data_component_prop1_items1";
         n.schemaPath = "#/components/schemas/GetUserStatsResponse_data/properties/bandwidth/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse_data/properties/bandwidth/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1614
+    { // node 1620
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -937,7 +937,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1615
+    { // node 1621
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -947,7 +947,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1616
+    { // node 1622
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -957,7 +957,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1617
+    { // node 1623
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -968,7 +968,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1618
+    { // node 1624
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -979,7 +979,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1619
+    { // node 1625
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -990,7 +990,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1620
+    { // node 1626
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1000,7 +1000,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1621
+    { // node 1627
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -1010,7 +1010,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1622
+    { // node 1628
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -1020,7 +1020,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1623
+    { // node 1629
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1030,7 +1030,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1624
+    { // node 1630
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -1040,7 +1040,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1625
+    { // node 1631
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1050,7 +1050,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1626
+    { // node 1632
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1061,7 +1061,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1627
+    { // node 1633
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1071,7 +1071,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1628
+    { // node 1634
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -1081,7 +1081,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1629
+    { // node 1635
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1091,7 +1091,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1630
+    { // node 1636
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1102,7 +1102,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1631
+    { // node 1637
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1112,7 +1112,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1632
+    { // node 1638
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1122,7 +1122,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1633
+    { // node 1639
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1132,7 +1132,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1634
+    { // node 1640
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1142,7 +1142,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1635
+    { // node 1641
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1153,7 +1153,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1636
+    { // node 1642
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1163,7 +1163,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1637
+    { // node 1643
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1173,7 +1173,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1638
+    { // node 1644
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1183,7 +1183,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1639
+    { // node 1645
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1193,7 +1193,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1640
+    { // node 1646
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1203,7 +1203,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1641
+    { // node 1647
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1213,7 +1213,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1642
+    { // node 1648
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1224,7 +1224,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1643
+    { // node 1649
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1234,7 +1234,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1644
+    { // node 1650
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1245,7 +1245,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1645
+    { // node 1651
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -1255,7 +1255,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1646
+    { // node 1652
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -1265,7 +1265,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1647
+    { // node 1653
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -1275,7 +1275,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1648
+    { // node 1654
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -1285,7 +1285,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1649
+    { // node 1655
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1296,7 +1296,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1650
+    { // node 1656
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1306,7 +1306,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1651
+    { // node 1657
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -1316,7 +1316,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1652
+    { // node 1658
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -1326,7 +1326,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1653
+    { // node 1659
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1337,7 +1337,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1654
+    { // node 1660
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1348,7 +1348,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1655
+    { // node 1661
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1359,7 +1359,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1656
+    { // node 1662
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1369,7 +1369,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1657
+    { // node 1663
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -1379,7 +1379,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1658
+    { // node 1664
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1389,7 +1389,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1659
+    { // node 1665
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1400,7 +1400,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1660
+    { // node 1666
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -1410,44 +1410,44 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1661
+    { // node 1667
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2493);
+        n.children.push_back(2501);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "additional_concurrent_slots"; b.node = 2111; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "auth_id"; b.node = 2112; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "base_email"; b.node = 2113; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "cooldown_until"; b.node = 2114; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "created_at"; b.node = 2115; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "customer"; b.node = 2116; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "daily_bandwidth_usage"; b.node = 2117; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "email"; b.node = 2118; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "id"; b.node = 2119; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "is_subscribed"; b.node = 2120; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "is_vendor"; b.node = 2121; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "long_term_seeding"; b.node = 2122; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "long_term_storage"; b.node = 2123; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "plan"; b.node = 2124; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "premium_expires_at"; b.node = 2125; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "purchases_referred"; b.node = 2126; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "torrents_downloaded"; b.node = 2127; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_bytes_downloaded"; b.node = 2128; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_bytes_uploaded"; b.node = 2129; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_downloaded"; b.node = 2130; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "updated_at"; b.node = 2131; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "usenet_downloads_downloaded"; b.node = 2132; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "user_referral"; b.node = 2133; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "vendor_id"; b.node = 2134; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "web_downloads_downloaded"; b.node = 2135; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "additional_concurrent_slots"; b.node = 2119; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "auth_id"; b.node = 2120; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "base_email"; b.node = 2121; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cooldown_until"; b.node = 2122; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2123; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "customer"; b.node = 2124; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "daily_bandwidth_usage"; b.node = 2125; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "email"; b.node = 2126; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2127; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "is_subscribed"; b.node = 2128; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "is_vendor"; b.node = 2129; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "long_term_seeding"; b.node = 2130; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "long_term_storage"; b.node = 2131; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "plan"; b.node = 2132; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "premium_expires_at"; b.node = 2133; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "purchases_referred"; b.node = 2134; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "torrents_downloaded"; b.node = 2135; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_bytes_downloaded"; b.node = 2136; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_bytes_uploaded"; b.node = 2137; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_downloaded"; b.node = 2138; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "updated_at"; b.node = 2139; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "usenet_downloads_downloaded"; b.node = 2140; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "user_referral"; b.node = 2141; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "vendor_id"; b.node = 2142; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "web_downloads_downloaded"; b.node = 2143; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetVendorUsersResponse_component_prop1_items1";
         n.schemaPath = "#/components/schemas/GetVendorUsersResponse/properties/data/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUsersResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1662
+    { // node 1668
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1457,31 +1457,31 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1663
+    { // node 1669
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2470);
+        n.children.push_back(2478);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "absolute_path"; b.node = 2136; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "hash"; b.node = 2137; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "id"; b.node = 2138; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "infected"; b.node = 2139; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "md5"; b.node = 2140; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "mimetype"; b.node = 2141; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "name"; b.node = 2142; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2143; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "s3_path"; b.node = 2144; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "short_name"; b.node = 2145; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2146; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "zipped"; b.node = 2147; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "absolute_path"; b.node = 2144; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2145; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2146; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "infected"; b.node = 2147; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "md5"; b.node = 2148; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "mimetype"; b.node = 2149; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2150; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2151; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "s3_path"; b.node = 2152; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "short_name"; b.node = 2153; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2154; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "zipped"; b.node = 2155; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetWebDownloadListResponseDataInner_component_prop16_items1";
         n.schemaPath = "#/components/schemas/GetWebDownloadListResponseDataInner/properties/files/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetWebDownloadListResponseDataInner/properties/files/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1664
+    { // node 1670
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1491,25 +1491,36 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1665
+    { // node 1671
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2501);
+        n.children.push_back(2553);
+        n.sourceName = "HTTPValidationError_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/HTTPValidationError/properties/detail/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/HTTPValidationError/properties/detail/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1672
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2510);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "created_at"; b.node = 2148; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "id"; b.node = 2149; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "messages"; b.node = 2150; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "support"; b.node = 2151; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2152; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "updated_at"; b.node = 2153; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2156; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2157; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "messages"; b.node = 2158; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "support"; b.node = 2159; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2160; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "updated_at"; b.node = 2161; n.properties.push_back(std::move(b)); }
         n.sourceName = "ListAssistantConversationsResponse_component_prop1_items1";
         n.schemaPath = "#/components/schemas/ListAssistantConversationsResponse/properties/data/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ListAssistantConversationsResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1666
+    { // node 1673
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1519,7 +1530,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1667
+    { // node 1674
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1529,7 +1540,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1668
+    { // node 1675
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -1539,7 +1550,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1669
+    { // node 1676
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1549,18 +1560,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1670
+    { // node 1677
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2154;
+        n.items = 2162;
         n.sourceName = "ReadAssistantConversationResponse_component_prop1_prop3";
         n.schemaPath = "#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/messages";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/messages";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1671
+    { // node 1678
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -1570,7 +1581,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1672
+    { // node 1679
         SchemaNode n;
         n.resourceIdentity = 0;
         n.sourceName = "ReadAssistantConversationResponse_component_prop1_prop5";
@@ -1579,7 +1590,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1673
+    { // node 1680
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1589,7 +1600,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1674
+    { // node 1681
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -1599,23 +1610,23 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1675
+    { // node 1682
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2509);
+        n.children.push_back(2518);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "at"; b.node = 2155; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "id"; b.node = 2156; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "role"; b.node = 2157; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "text"; b.node = 2158; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "at"; b.node = 2163; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2164; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "role"; b.node = 2165; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "text"; b.node = 2166; n.properties.push_back(std::move(b)); }
         n.sourceName = "ReadAssistantConversationResponse_data_component_prop3_items1";
         n.schemaPath = "#/components/schemas/ReadAssistantConversationResponse_data/properties/messages/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ReadAssistantConversationResponse_data/properties/messages/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1676
+    { // node 1683
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1626,7 +1637,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1677
+    { // node 1684
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1636,7 +1647,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1678
+    { // node 1685
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1646,7 +1657,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1679
+    { // node 1686
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1656,7 +1667,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1680
+    { // node 1687
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1666,7 +1677,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1681
+    { // node 1688
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1676,7 +1687,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1682
+    { // node 1689
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1686,7 +1697,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1683
+    { // node 1690
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1696,7 +1707,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1684
+    { // node 1691
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1706,7 +1717,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1685
+    { // node 1692
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1716,7 +1727,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1686
+    { // node 1693
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1727,7 +1738,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1687
+    { // node 1694
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1738,103 +1749,103 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1688
+    { // node 1695
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
+        n.children.push_back(2531);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2159; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2160; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2161; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2162; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "error"; b.node = 2167; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_id"; b.node = 2168; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "success"; b.node = 2169; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "url"; b.node = 2170; n.properties.push_back(std::move(b)); }
         n.sourceName = "RequestTorrentDownloadLinksGetResponse_component_prop1_items1";
         n.schemaPath = "#/components/schemas/RequestTorrentDownloadLinksGetResponse/properties/data/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestTorrentDownloadLinksGetResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1689
+    { // node 1696
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
+        n.children.push_back(2531);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2163; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2164; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2165; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2166; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "error"; b.node = 2171; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_id"; b.node = 2172; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "success"; b.node = 2173; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "url"; b.node = 2174; n.properties.push_back(std::move(b)); }
         n.sourceName = "RequestTorrentDownloadLinksPostResponse_component_prop1_items1";
         n.schemaPath = "#/components/schemas/RequestTorrentDownloadLinksPostResponse/properties/data/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestTorrentDownloadLinksPostResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1690
+    { // node 1697
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
+        n.children.push_back(2531);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2167; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2168; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2169; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2170; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "error"; b.node = 2175; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_id"; b.node = 2176; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "success"; b.node = 2177; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "url"; b.node = 2178; n.properties.push_back(std::move(b)); }
         n.sourceName = "RequestUsenetDownloadLinksGetResponse_component_prop1_items1";
         n.schemaPath = "#/components/schemas/RequestUsenetDownloadLinksGetResponse/properties/data/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestUsenetDownloadLinksGetResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1691
+    { // node 1698
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
+        n.children.push_back(2531);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2171; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2172; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2173; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2174; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "error"; b.node = 2179; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_id"; b.node = 2180; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "success"; b.node = 2181; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "url"; b.node = 2182; n.properties.push_back(std::move(b)); }
         n.sourceName = "RequestUsenetDownloadLinksPostResponse_component_prop1_items1";
         n.schemaPath = "#/components/schemas/RequestUsenetDownloadLinksPostResponse/properties/data/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestUsenetDownloadLinksPostResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1692
+    { // node 1699
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
+        n.children.push_back(2531);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2175; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2176; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2177; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2178; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "error"; b.node = 2183; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_id"; b.node = 2184; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "success"; b.node = 2185; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "url"; b.node = 2186; n.properties.push_back(std::move(b)); }
         n.sourceName = "RequestWebDownloadLinksGetResponse_component_prop1_items1";
         n.schemaPath = "#/components/schemas/RequestWebDownloadLinksGetResponse/properties/data/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksGetResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1693
+    { // node 1700
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
+        n.children.push_back(2531);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2179; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2180; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2181; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2182; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "error"; b.node = 2187; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_id"; b.node = 2188; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "success"; b.node = 2189; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "url"; b.node = 2190; n.properties.push_back(std::move(b)); }
         n.sourceName = "RequestWebDownloadLinksPostResponse_component_prop1_items1";
         n.schemaPath = "#/components/schemas/RequestWebDownloadLinksPostResponse/properties/data/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksPostResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1694
+    { // node 1701
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -1844,7 +1855,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1695
+    { // node 1702
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1854,7 +1865,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1696
+    { // node 1703
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1864,7 +1875,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1697
+    { // node 1704
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -1875,7 +1886,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1698
+    { // node 1705
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -1885,7 +1896,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1699
+    { // node 1706
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1895,42 +1906,42 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1700
+    { // node 1707
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2532);
+        n.children.push_back(2541);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "active"; b.node = 2183; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "airlocked"; b.node = 2184; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "cached"; b.node = 2185; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "cached_at"; b.node = 2186; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "created_at"; b.node = 2187; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "download_speed"; b.node = 2188; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "download_state"; b.node = 2189; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "download_type"; b.node = 2190; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "eta"; b.node = 2191; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "hash"; b.node = 2192; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "id"; b.node = 2193; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "magnet"; b.node = 2194; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "name"; b.node = 2195; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "peers"; b.node = 2196; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "private"; b.node = 2197; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "progress"; b.node = 2198; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "ratio"; b.node = 2199; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "seed_torrent"; b.node = 2200; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "seeds"; b.node = 2201; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2202; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "tags"; b.node = 2203; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "updated_at"; b.node = 2204; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "upload_speed"; b.node = 2205; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "active"; b.node = 2191; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "airlocked"; b.node = 2192; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached"; b.node = 2193; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached_at"; b.node = 2194; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2195; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_speed"; b.node = 2196; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_state"; b.node = 2197; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_type"; b.node = 2198; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "eta"; b.node = 2199; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2200; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2201; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "magnet"; b.node = 2202; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2203; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "peers"; b.node = 2204; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "private"; b.node = 2205; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "progress"; b.node = 2206; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "ratio"; b.node = 2207; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "seed_torrent"; b.node = 2208; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "seeds"; b.node = 2209; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2210; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "tags"; b.node = 2211; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "updated_at"; b.node = 2212; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "upload_speed"; b.node = 2213; n.properties.push_back(std::move(b)); }
         n.sourceName = "SearchDownloadsResponse_component_prop1_items1";
         n.schemaPath = "#/components/schemas/SearchDownloadsResponse/properties/data/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1701
+    { // node 1708
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1940,7 +1951,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1702
+    { // node 1709
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1950,7 +1961,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1703
+    { // node 1710
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1960,7 +1971,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1704
+    { // node 1711
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1970,7 +1981,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1705
+    { // node 1712
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -1980,7 +1991,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1706
+    { // node 1713
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -1990,7 +2001,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1707
+    { // node 1714
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -2000,7 +2011,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1708
+    { // node 1715
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2010,7 +2021,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1709
+    { // node 1716
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2020,7 +2031,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1710
+    { // node 1717
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2030,7 +2041,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1711
+    { // node 1718
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -2040,7 +2051,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1712
+    { // node 1719
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -2050,7 +2061,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1713
+    { // node 1720
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2060,7 +2071,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1714
+    { // node 1721
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -2070,7 +2081,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1715
+    { // node 1722
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2080,7 +2091,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1716
+    { // node 1723
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2091,7 +2102,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1717
+    { // node 1724
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2101,7 +2112,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1718
+    { // node 1725
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -2111,7 +2122,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1719
+    { // node 1726
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2121,7 +2132,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1720
+    { // node 1727
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2132,7 +2143,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1721
+    { // node 1728
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2142,7 +2153,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1722
+    { // node 1729
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2152,7 +2163,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1723
+    { // node 1730
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2162,7 +2173,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1724
+    { // node 1731
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2172,7 +2183,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1725
+    { // node 1732
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2183,7 +2194,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1726
+    { // node 1733
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2194,7 +2205,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1727
+    { // node 1734
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2205,7 +2216,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1728
+    { // node 1735
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2216,7 +2227,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1729
+    { // node 1736
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2227,7 +2238,16 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1730
+    { // node 1737
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.sourceName = "ValidationError_component_prop3_items1";
+        n.schemaPath = "#/components/schemas/ValidationError/properties/loc/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ValidationError/properties/loc/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1738
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -2237,7 +2257,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1731
+    { // node 1739
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -2247,7 +2267,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1732
+    { // node 1740
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2257,18 +2277,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1733
+    { // node 1741
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2206;
+        n.items = 2214;
         n.sourceName = "CreateStreamResponse_component_prop1_prop11_prop1";
         n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/audios";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/audios";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1734
+    { // node 1742
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2278,18 +2298,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1735
+    { // node 1743
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2207;
+        n.items = 2215;
         n.sourceName = "CreateStreamResponse_component_prop1_prop11_prop3";
         n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/subtitles";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/subtitles";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1736
+    { // node 1744
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2299,45 +2319,45 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1737
+    { // node 1745
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2391);
+        n.children.push_back(2399);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "bitrate"; b.node = 2208; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec"; b.node = 2209; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec_type"; b.node = 2210; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "duration"; b.node = 2211; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_name"; b.node = 2212; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "frame_rate"; b.node = 2213; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "height"; b.node = 2214; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "index"; b.node = 2215; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2216; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "pixel_format"; b.node = 2217; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2218; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2219; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title_data"; b.node = 2220; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_chunks"; b.node = 2221; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "width"; b.node = 2222; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "bitrate"; b.node = 2216; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec"; b.node = 2217; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec_type"; b.node = 2218; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "duration"; b.node = 2219; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_name"; b.node = 2220; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "frame_rate"; b.node = 2221; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "height"; b.node = 2222; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "index"; b.node = 2223; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2224; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "pixel_format"; b.node = 2225; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2226; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2227; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title_data"; b.node = 2228; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_chunks"; b.node = 2229; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "width"; b.node = 2230; n.properties.push_back(std::move(b)); }
         n.sourceName = "CreateStreamResponse_component_prop1_prop11_prop5";
         n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/video";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/video";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1738
+    { // node 1746
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2223;
+        n.items = 2231;
         n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop1";
         n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/actors";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/actors";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1739
+    { // node 1747
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2347,18 +2367,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1740
+    { // node 1748
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2224;
+        n.items = 2232;
         n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop3";
         n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/characters";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/characters";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1741
+    { // node 1749
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2368,7 +2388,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1742
+    { // node 1750
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2378,7 +2398,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1743
+    { // node 1751
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2389,18 +2409,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1744
+    { // node 1752
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2225;
+        n.items = 2233;
         n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop7";
         n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/genres";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/genres";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1745
+    { // node 1753
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2410,7 +2430,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1746
+    { // node 1754
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2420,7 +2440,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1747
+    { // node 1755
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2430,7 +2450,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1748
+    { // node 1756
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -2440,29 +2460,29 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1749
+    { // node 1757
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2226;
+        n.items = 2234;
         n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop12";
         n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/keywords";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/keywords";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1750
+    { // node 1758
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2227;
+        n.items = 2235;
         n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop13";
         n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/languages";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/languages";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1751
+    { // node 1759
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2472,7 +2492,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1752
+    { // node 1760
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2482,7 +2502,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1753
+    { // node 1761
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -2492,7 +2512,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1754
+    { // node 1762
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2502,7 +2522,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1755
+    { // node 1763
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2512,7 +2532,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1756
+    { // node 1764
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2522,7 +2542,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1757
+    { // node 1765
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2532,29 +2552,29 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1758
+    { // node 1766
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2228;
+        n.items = 2236;
         n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop21";
         n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/titles";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/titles";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1759
+    { // node 1767
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2229;
+        n.items = 2237;
         n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop22";
         n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/titles_full";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/titles_full";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1760
+    { // node 1768
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 32u;
@@ -2564,7 +2584,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1761
+    { // node 1769
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2574,29 +2594,29 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1762
+    { // node 1770
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2390);
+        n.children.push_back(2398);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "channel_layout"; b.node = 2230; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "channels"; b.node = 2231; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec"; b.node = 2232; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec_type"; b.node = 2233; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "default"; b.node = 2234; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "index"; b.node = 2235; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "language"; b.node = 2236; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "language_full"; b.node = 2237; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "sample_rate"; b.node = 2238; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2239; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "channel_layout"; b.node = 2238; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "channels"; b.node = 2239; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec"; b.node = 2240; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec_type"; b.node = 2241; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "default"; b.node = 2242; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "index"; b.node = 2243; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "language"; b.node = 2244; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "language_full"; b.node = 2245; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "sample_rate"; b.node = 2246; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2247; n.properties.push_back(std::move(b)); }
         n.sourceName = "CreateStreamResponse_data_component_prop11_prop1_items1";
         n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/audios/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/audios/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1763
+    { // node 1771
         SchemaNode n;
         n.resourceIdentity = 0;
         n.sourceName = "CreateStreamResponse_data_component_prop11_prop3_items1";
@@ -2605,7 +2625,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1764
+    { // node 1772
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2615,7 +2635,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1765
+    { // node 1773
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2625,7 +2645,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1766
+    { // node 1774
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2635,7 +2655,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1767
+    { // node 1775
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2645,7 +2665,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1768
+    { // node 1776
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2655,7 +2675,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1769
+    { // node 1777
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2665,7 +2685,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1770
+    { // node 1778
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -2675,7 +2695,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1771
+    { // node 1779
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2686,7 +2706,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1772
+    { // node 1780
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2696,7 +2716,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1773
+    { // node 1781
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2706,7 +2726,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1774
+    { // node 1782
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2717,7 +2737,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1775
+    { // node 1783
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2727,7 +2747,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1776
+    { // node 1784
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 32u;
@@ -2737,7 +2757,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1777
+    { // node 1785
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2748,7 +2768,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1778
+    { // node 1786
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2759,7 +2779,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1779
+    { // node 1787
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2769,7 +2789,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1780
+    { // node 1788
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2779,7 +2799,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1781
+    { // node 1789
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2789,7 +2809,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1782
+    { // node 1790
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2799,7 +2819,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1783
+    { // node 1791
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2809,7 +2829,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1784
+    { // node 1792
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2819,21 +2839,21 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1785
+    { // node 1793
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2393);
+        n.children.push_back(2401);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "language"; b.node = 2240; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2241; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "language"; b.node = 2248; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2249; n.properties.push_back(std::move(b)); }
         n.sourceName = "CreateStreamResponse_data_component_prop21_prop22_items1";
         n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/titles_full/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/titles_full/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1786
+    { // node 1794
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2843,7 +2863,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1787
+    { // node 1795
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -2853,7 +2873,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1788
+    { // node 1796
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2863,7 +2883,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1789
+    { // node 1797
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2873,7 +2893,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1790
+    { // node 1798
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -2883,7 +2903,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1791
+    { // node 1799
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -2894,7 +2914,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1792
+    { // node 1800
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2904,7 +2924,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1793
+    { // node 1801
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2914,7 +2934,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1794
+    { // node 1802
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2924,7 +2944,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1795
+    { // node 1803
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2934,7 +2954,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1796
+    { // node 1804
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2944,7 +2964,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1797
+    { // node 1805
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2954,7 +2974,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1798
+    { // node 1806
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2964,7 +2984,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1799
+    { // node 1807
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -2974,7 +2994,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1800
+    { // node 1808
         SchemaNode n;
         n.resourceIdentity = 0;
         n.sourceName = "Get30DayStatsResponse_component_prop1_items1_prop2";
@@ -2983,7 +3003,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1801
+    { // node 1809
         SchemaNode n;
         n.resourceIdentity = 0;
         n.sourceName = "Get30DayStatsResponse_component_prop1_items1_prop3";
@@ -2992,7 +3012,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1802
+    { // node 1810
         SchemaNode n;
         n.resourceIdentity = 0;
         n.sourceName = "Get30DayStatsResponse_component_prop1_items1_prop4";
@@ -3001,7 +3021,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1803
+    { // node 1811
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3012,7 +3032,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1804
+    { // node 1812
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3023,7 +3043,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1805
+    { // node 1813
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3034,7 +3054,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1806
+    { // node 1814
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3044,7 +3064,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1807
+    { // node 1815
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3054,7 +3074,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1808
+    { // node 1816
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3064,7 +3084,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1809
+    { // node 1817
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3074,7 +3094,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1810
+    { // node 1818
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3085,7 +3105,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1811
+    { // node 1819
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3095,7 +3115,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1812
+    { // node 1820
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3105,7 +3125,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1813
+    { // node 1821
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3116,7 +3136,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1814
+    { // node 1822
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3126,7 +3146,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1815
+    { // node 1823
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -3136,7 +3156,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1816
+    { // node 1824
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3146,7 +3166,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1817
+    { // node 1825
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3156,7 +3176,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1818
+    { // node 1826
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3166,7 +3186,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1819
+    { // node 1827
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3176,7 +3196,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1820
+    { // node 1828
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -3186,7 +3206,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1821
+    { // node 1829
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3196,7 +3216,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1822
+    { // node 1830
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3206,7 +3226,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1823
+    { // node 1831
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3216,7 +3236,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1824
+    { // node 1832
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3226,7 +3246,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1825
+    { // node 1833
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3237,7 +3257,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1826
+    { // node 1834
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3247,7 +3267,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1827
+    { // node 1835
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3257,7 +3277,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1828
+    { // node 1836
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3268,7 +3288,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1829
+    { // node 1837
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3278,7 +3298,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1830
+    { // node 1838
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -3288,7 +3308,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1831
+    { // node 1839
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3298,7 +3318,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1832
+    { // node 1840
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3308,7 +3328,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1833
+    { // node 1841
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3318,7 +3338,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1834
+    { // node 1842
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3328,7 +3348,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1835
+    { // node 1843
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -3338,18 +3358,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1836
+    { // node 1844
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2242;
+        n.items = 2250;
         n.sourceName = "GetChangelogsJsonResponse_component_prop1_items1_prop1";
         n.schemaPath = "#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/categories";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/categories";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1837
+    { // node 1845
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3359,7 +3379,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1838
+    { // node 1846
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3369,7 +3389,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1839
+    { // node 1847
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3380,7 +3400,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1840
+    { // node 1848
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3390,7 +3410,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1841
+    { // node 1849
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3400,7 +3420,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1842
+    { // node 1850
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3410,7 +3430,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1843
+    { // node 1851
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3420,7 +3440,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1844
+    { // node 1852
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -3430,7 +3450,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1845
+    { // node 1853
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -3440,7 +3460,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1846
+    { // node 1854
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -3450,7 +3470,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1847
+    { // node 1855
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3461,7 +3481,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1848
+    { // node 1856
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3471,7 +3491,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1849
+    { // node 1857
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -3481,7 +3501,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1850
+    { // node 1858
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3491,7 +3511,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1851
+    { // node 1859
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3501,7 +3521,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1852
+    { // node 1860
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -3511,7 +3531,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1853
+    { // node 1861
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3521,7 +3541,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1854
+    { // node 1862
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3532,7 +3552,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1855
+    { // node 1863
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3542,7 +3562,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1856
+    { // node 1864
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3552,7 +3572,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1857
+    { // node 1865
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3562,7 +3582,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1858
+    { // node 1866
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3573,7 +3593,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1859
+    { // node 1867
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -3583,7 +3603,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1860
+    { // node 1868
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -3593,7 +3613,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1861
+    { // node 1869
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -3603,7 +3623,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1862
+    { // node 1870
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -3613,7 +3633,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1863
+    { // node 1871
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3624,7 +3644,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1864
+    { // node 1872
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3635,18 +3655,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1865
+    { // node 1873
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2243;
+        n.items = 2251;
         n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop22";
         n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/tags";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/tags";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1866
+    { // node 1874
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3656,7 +3676,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1867
+    { // node 1875
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -3666,7 +3686,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1868
+    { // node 1876
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3677,7 +3697,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1869
+    { // node 1877
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3688,7 +3708,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1870
+    { // node 1878
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3699,7 +3719,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1871
+    { // node 1879
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -3709,18 +3729,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1872
+    { // node 1880
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2244;
+        n.items = 2252;
         n.sourceName = "GetHosterListResponse_component_prop1_items1_prop5";
         n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/domains";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/domains";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1873
+    { // node 1881
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3730,7 +3750,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1874
+    { // node 1882
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3741,7 +3761,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1875
+    { // node 1883
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3751,7 +3771,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1876
+    { // node 1884
         SchemaNode n;
         n.resourceIdentity = 0;
         n.sourceName = "GetHosterListResponse_component_prop1_items1_prop9";
@@ -3760,7 +3780,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1877
+    { // node 1885
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -3770,7 +3790,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1878
+    { // node 1886
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3781,7 +3801,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1879
+    { // node 1887
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3791,7 +3811,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1880
+    { // node 1888
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -3801,7 +3821,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1881
+    { // node 1889
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3811,7 +3831,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1882
+    { // node 1890
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3821,7 +3841,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1883
+    { // node 1891
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3832,7 +3852,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1884
+    { // node 1892
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3843,7 +3863,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1885
+    { // node 1893
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3854,7 +3874,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1886
+    { // node 1894
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3864,7 +3884,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1887
+    { // node 1895
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3874,7 +3894,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1888
+    { // node 1896
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3885,7 +3905,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1889
+    { // node 1897
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3895,7 +3915,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1890
+    { // node 1898
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3905,7 +3925,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1891
+    { // node 1899
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3915,7 +3935,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1892
+    { // node 1900
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -3925,7 +3945,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1893
+    { // node 1901
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -3936,7 +3956,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1894
+    { // node 1902
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -3946,7 +3966,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1895
+    { // node 1903
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3956,7 +3976,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1896
+    { // node 1904
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3966,7 +3986,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1897
+    { // node 1905
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3976,7 +3996,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1898
+    { // node 1906
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -3986,7 +4006,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1899
+    { // node 1907
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -3996,7 +4016,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1900
+    { // node 1908
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4006,7 +4026,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1901
+    { // node 1909
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4016,7 +4036,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1902
+    { // node 1910
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4026,7 +4046,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1903
+    { // node 1911
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -4036,21 +4056,21 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1904
+    { // node 1912
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2449);
+        n.children.push_back(2457);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "lat"; b.node = 2245; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "lng"; b.node = 2246; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "lat"; b.node = 2253; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "lng"; b.node = 2254; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetSpeedtestFilesResponse_component_prop1_items1_prop2";
         n.schemaPath = "#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/coordinates";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/coordinates";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1905
+    { // node 1913
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4060,7 +4080,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1906
+    { // node 1914
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4070,7 +4090,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1907
+    { // node 1915
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4080,7 +4100,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1908
+    { // node 1916
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4090,7 +4110,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1909
+    { // node 1917
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4100,18 +4120,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1910
+    { // node 1918
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2247;
+        n.items = 2255;
         n.sourceName = "GetStreamDataResponse_component_prop1_prop6_prop1";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/audios";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/audios";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1911
+    { // node 1919
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4121,18 +4141,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1912
+    { // node 1920
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2248;
+        n.items = 2256;
         n.sourceName = "GetStreamDataResponse_component_prop1_prop6_prop3";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/subtitles";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/subtitles";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1913
+    { // node 1921
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4142,45 +4162,45 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1914
+    { // node 1922
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2391);
+        n.children.push_back(2399);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "bitrate"; b.node = 2249; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec"; b.node = 2250; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec_type"; b.node = 2251; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "duration"; b.node = 2252; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_name"; b.node = 2253; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "frame_rate"; b.node = 2254; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "height"; b.node = 2255; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "index"; b.node = 2256; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2257; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "pixel_format"; b.node = 2258; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2259; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2260; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title_data"; b.node = 2261; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_chunks"; b.node = 2262; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "width"; b.node = 2263; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "bitrate"; b.node = 2257; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec"; b.node = 2258; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec_type"; b.node = 2259; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "duration"; b.node = 2260; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_name"; b.node = 2261; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "frame_rate"; b.node = 2262; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "height"; b.node = 2263; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "index"; b.node = 2264; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2265; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "pixel_format"; b.node = 2266; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2267; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2268; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title_data"; b.node = 2269; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_chunks"; b.node = 2270; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "width"; b.node = 2271; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetStreamDataResponse_component_prop1_prop6_prop5";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/video";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/video";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1915
+    { // node 1923
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2264;
+        n.items = 2272;
         n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop1";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/actors";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/actors";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1916
+    { // node 1924
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4190,18 +4210,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1917
+    { // node 1925
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2265;
+        n.items = 2273;
         n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop3";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/characters";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/characters";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1918
+    { // node 1926
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4211,7 +4231,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1919
+    { // node 1927
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4221,7 +4241,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1920
+    { // node 1928
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4232,18 +4252,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1921
+    { // node 1929
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2266;
+        n.items = 2274;
         n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop7";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/genres";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/genres";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1922
+    { // node 1930
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4253,7 +4273,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1923
+    { // node 1931
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4263,7 +4283,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1924
+    { // node 1932
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4273,7 +4293,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1925
+    { // node 1933
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -4283,29 +4303,29 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1926
+    { // node 1934
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2267;
+        n.items = 2275;
         n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop12";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/keywords";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/keywords";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1927
+    { // node 1935
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2268;
+        n.items = 2276;
         n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop13";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/languages";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/languages";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1928
+    { // node 1936
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4315,7 +4335,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1929
+    { // node 1937
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4325,7 +4345,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1930
+    { // node 1938
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -4335,7 +4355,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1931
+    { // node 1939
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4345,7 +4365,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1932
+    { // node 1940
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4355,7 +4375,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1933
+    { // node 1941
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4365,7 +4385,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1934
+    { // node 1942
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4375,29 +4395,29 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1935
+    { // node 1943
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2269;
+        n.items = 2277;
         n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop21";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/titles";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/titles";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1936
+    { // node 1944
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2270;
+        n.items = 2278;
         n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop22";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/titles_full";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/titles_full";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1937
+    { // node 1945
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 32u;
@@ -4407,7 +4427,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1938
+    { // node 1946
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4417,29 +4437,29 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1939
+    { // node 1947
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2390);
+        n.children.push_back(2398);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "channel_layout"; b.node = 2271; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "channels"; b.node = 2272; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec"; b.node = 2273; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec_type"; b.node = 2274; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "default"; b.node = 2275; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "index"; b.node = 2276; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "language"; b.node = 2277; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "language_full"; b.node = 2278; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "sample_rate"; b.node = 2279; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2280; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "channel_layout"; b.node = 2279; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "channels"; b.node = 2280; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec"; b.node = 2281; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec_type"; b.node = 2282; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "default"; b.node = 2283; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "index"; b.node = 2284; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "language"; b.node = 2285; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "language_full"; b.node = 2286; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "sample_rate"; b.node = 2287; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2288; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetStreamDataResponse_data_component_prop6_prop1_items1";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/audios/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/audios/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1940
+    { // node 1948
         SchemaNode n;
         n.resourceIdentity = 0;
         n.sourceName = "GetStreamDataResponse_data_component_prop6_prop3_items1";
@@ -4448,7 +4468,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1941
+    { // node 1949
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4458,7 +4478,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1942
+    { // node 1950
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4468,7 +4488,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1943
+    { // node 1951
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4478,7 +4498,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1944
+    { // node 1952
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4488,7 +4508,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1945
+    { // node 1953
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4498,7 +4518,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1946
+    { // node 1954
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4508,7 +4528,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1947
+    { // node 1955
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -4518,7 +4538,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1948
+    { // node 1956
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4529,7 +4549,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1949
+    { // node 1957
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4539,7 +4559,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1950
+    { // node 1958
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4549,7 +4569,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1951
+    { // node 1959
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4560,7 +4580,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1952
+    { // node 1960
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4570,7 +4590,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1953
+    { // node 1961
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 32u;
@@ -4580,7 +4600,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1954
+    { // node 1962
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4591,7 +4611,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1955
+    { // node 1963
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4602,7 +4622,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1956
+    { // node 1964
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4612,7 +4632,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1957
+    { // node 1965
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4622,7 +4642,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1958
+    { // node 1966
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4632,7 +4652,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1959
+    { // node 1967
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4642,7 +4662,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1960
+    { // node 1968
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4652,7 +4672,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1961
+    { // node 1969
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4662,21 +4682,21 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1962
+    { // node 1970
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2393);
+        n.children.push_back(2401);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "language"; b.node = 2281; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2282; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "language"; b.node = 2289; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2290; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetStreamDataResponse_data_component_prop10_prop22_items1";
         n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/titles_full/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/titles_full/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1963
+    { // node 1971
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4686,7 +4706,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1964
+    { // node 1972
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4696,7 +4716,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1965
+    { // node 1973
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4706,7 +4726,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1966
+    { // node 1974
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4716,7 +4736,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1967
+    { // node 1975
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4726,7 +4746,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1968
+    { // node 1976
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4736,7 +4756,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1969
+    { // node 1977
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4746,7 +4766,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1970
+    { // node 1978
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4756,7 +4776,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1971
+    { // node 1979
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4766,7 +4786,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1972
+    { // node 1980
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4776,7 +4796,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1973
+    { // node 1981
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4787,7 +4807,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1974
+    { // node 1982
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -4797,18 +4817,18 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1975
+    { // node 1983
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2283;
+        n.items = 2291;
         n.sourceName = "GetTagsResponse_component_prop1_prop1_prop4";
         n.schemaPath = "#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/torrent_ids";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/torrent_ids";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1976
+    { // node 1984
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4819,29 +4839,29 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1977
+    { // node 1985
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2284;
+        n.items = 2292;
         n.sourceName = "GetTagsResponse_component_prop1_prop1_prop6";
         n.schemaPath = "#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/usenet_ids";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/usenet_ids";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1978
+    { // node 1986
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2285;
+        n.items = 2293;
         n.sourceName = "GetTagsResponse_component_prop1_prop1_prop7";
         n.schemaPath = "#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/web_ids";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/web_ids";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1979
+    { // node 1987
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4852,7 +4872,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1980
+    { // node 1988
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4863,7 +4883,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1981
+    { // node 1989
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4874,22 +4894,22 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1982
+    { // node 1990
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2467);
+        n.children.push_back(2475);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "id"; b.node = 2286; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "name"; b.node = 2287; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2288; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2294; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2295; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2296; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetTorrentInfoFromFileResponse_component_prop1_prop1_items1";
         n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/files/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/files/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1983
+    { // node 1991
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4899,7 +4919,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1984
+    { // node 1992
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4910,7 +4930,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1985
+    { // node 1993
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4920,7 +4940,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1986
+    { // node 1994
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4931,22 +4951,22 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1987
+    { // node 1995
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2467);
+        n.children.push_back(2475);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "id"; b.node = 2289; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "name"; b.node = 2290; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2291; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2297; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2298; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2299; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetTorrentInfoResponse_component_prop1_prop1_items1";
         n.schemaPath = "#/components/schemas/GetTorrentInfoResponse/properties/data/properties/files/items";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse/properties/data/properties/files/items";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1988
+    { // node 1996
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4956,7 +4976,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1989
+    { // node 1997
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4967,7 +4987,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1990
+    { // node 1998
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4977,7 +4997,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1991
+    { // node 1999
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -4988,7 +5008,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1992
+    { // node 2000
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -4998,7 +5018,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1993
+    { // node 2001
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5008,7 +5028,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1994
+    { // node 2002
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -5019,7 +5039,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1995
+    { // node 2003
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -5029,7 +5049,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1996
+    { // node 2004
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5040,7 +5060,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1997
+    { // node 2005
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5050,7 +5070,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1998
+    { // node 2006
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5060,7 +5080,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 1999
+    { // node 2007
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5071,7 +5091,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2000
+    { // node 2008
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5081,7 +5101,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2001
+    { // node 2009
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5091,7 +5111,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2002
+    { // node 2010
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -5102,7 +5122,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2003
+    { // node 2011
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -5112,7 +5132,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2004
+    { // node 2012
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
@@ -5122,7 +5142,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2005
+    { // node 2013
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5132,7 +5152,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2006
+    { // node 2014
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5142,7 +5162,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2007
+    { // node 2015
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5152,7 +5172,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2008
+    { // node 2016
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5162,7 +5182,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2009
+    { // node 2017
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5172,7 +5192,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2010
+    { // node 2018
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -5183,7 +5203,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2011
+    { // node 2019
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -5193,7 +5213,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2012
+    { // node 2020
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5204,7 +5224,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2013
+    { // node 2021
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5214,7 +5234,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2014
+    { // node 2022
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5224,7 +5244,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2015
+    { // node 2023
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5235,7 +5255,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2016
+    { // node 2024
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5245,7 +5265,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2017
+    { // node 2025
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5255,7 +5275,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2018
+    { // node 2026
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
@@ -5266,7 +5286,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2019
+    { // node 2027
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -5276,7 +5296,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2020
+    { // node 2028
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -5286,7 +5306,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2021
+    { // node 2029
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -5296,7 +5316,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2022
+    { // node 2030
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5306,33 +5326,33 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2023
+    { // node 2031
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2481);
+        n.children.push_back(2489);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "active"; b.node = 2292; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "borrowed"; b.node = 2293; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "cached"; b.node = 2294; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "download_ready"; b.node = 2295; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "downloading"; b.node = 2296; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "inactive"; b.node = 2297; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "private"; b.node = 2298; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "processing"; b.node = 2299; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "queued"; b.node = 2300; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "torrents"; b.node = 2301; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "uncached"; b.node = 2302; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "uploading"; b.node = 2303; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "usenet_downloads"; b.node = 2304; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "web_downloads"; b.node = 2305; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "active"; b.node = 2300; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "borrowed"; b.node = 2301; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached"; b.node = 2302; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_ready"; b.node = 2303; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "downloading"; b.node = 2304; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "inactive"; b.node = 2305; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "private"; b.node = 2306; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "processing"; b.node = 2307; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "queued"; b.node = 2308; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "torrents"; b.node = 2309; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "uncached"; b.node = 2310; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "uploading"; b.node = 2311; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "usenet_downloads"; b.node = 2312; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "web_downloads"; b.node = 2313; n.properties.push_back(std::move(b)); }
         n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop4";
         n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/dashboard_filter";
         n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/dashboard_filter";
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2024
+    { // node 2032
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5342,7 +5362,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2025
+    { // node 2033
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -5352,7 +5372,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2026
+    { // node 2034
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5362,7 +5382,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2027
+    { // node 2035
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -5372,7 +5392,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2028
+    { // node 2036
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -5382,7 +5402,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2029
+    { // node 2037
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -5392,7 +5412,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2030
+    { // node 2038
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5402,7 +5422,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2031
+    { // node 2039
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5412,7 +5432,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2032
+    { // node 2040
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5422,7 +5442,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2033
+    { // node 2041
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
@@ -5432,7 +5452,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2034
+    { // node 2042
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5442,7 +5462,7 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         reg.nodes.push_back(std::move(n));
     }
 
-    { // node 2035
+    { // node 2043
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
@@ -5454,515 +5474,517 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
 }
 
 SchemaIndex schemaNodeForChunk3(std::string const& id) {
-    if (id == "GetUserDataResponse_component_prop1_prop24") return 1527;
-    if (id == "GetUserDataResponse_component_prop1_prop25") return 1528;
-    if (id == "GetUserDataResponse_data_component_prop16_prop1") return 1529;
-    if (id == "GetUserDataResponse_data_component_prop16_prop2") return 1530;
-    if (id == "GetUserDataResponse_data_component_prop16_prop3") return 1531;
-    if (id == "GetUserDataResponse_data_component_prop16_prop4") return 1532;
-    if (id == "GetUserDataResponse_data_component_prop16_prop5") return 1533;
-    if (id == "GetUserDataResponse_data_component_prop16_prop6") return 1534;
-    if (id == "GetUserDataResponse_data_component_prop16_prop7") return 1535;
-    if (id == "GetUserDataResponse_data_component_prop16_prop8") return 1536;
-    if (id == "GetUserDataResponse_data_component_prop16_prop9") return 1537;
-    if (id == "GetUserDataResponse_data_component_prop16_prop10") return 1538;
-    if (id == "GetUserDataResponse_data_component_prop16_prop11") return 1539;
-    if (id == "GetUserDataResponse_data_component_prop16_prop12") return 1540;
-    if (id == "GetUserDataResponse_data_component_prop16_prop13") return 1541;
-    if (id == "GetUserDataResponse_data_component_prop16_prop14") return 1542;
-    if (id == "GetUserDataResponse_data_component_prop16_prop15") return 1543;
-    if (id == "GetUserDataResponse_data_component_prop16_prop16") return 1544;
-    if (id == "GetUserDataResponse_data_component_prop16_prop17") return 1545;
-    if (id == "GetUserDataResponse_data_component_prop16_prop18") return 1546;
-    if (id == "GetUserDataResponse_data_component_prop16_prop19") return 1547;
-    if (id == "GetUserDataResponse_data_component_prop16_prop20") return 1548;
-    if (id == "GetUserDataResponse_data_component_prop16_prop21") return 1549;
-    if (id == "GetUserDataResponse_data_component_prop16_prop22") return 1550;
-    if (id == "GetUserDataResponse_data_component_prop16_prop23") return 1551;
-    if (id == "GetUserDataResponse_data_component_prop16_prop24") return 1552;
-    if (id == "GetUserDataResponse_data_component_prop16_prop25") return 1553;
-    if (id == "GetUserDataResponse_data_component_prop16_prop26") return 1554;
-    if (id == "GetUserDataResponse_data_component_prop16_prop27") return 1555;
-    if (id == "GetUserDataResponse_data_component_prop16_prop28") return 1556;
-    if (id == "GetUserDataResponse_data_component_prop16_prop29") return 1557;
-    if (id == "GetUserDataResponse_data_component_prop16_prop30") return 1558;
-    if (id == "GetUserDataResponse_data_component_prop16_prop31") return 1559;
-    if (id == "GetUserDataResponse_data_component_prop16_prop32") return 1560;
-    if (id == "GetUserDataResponse_data_component_prop16_prop33") return 1561;
-    if (id == "GetUserDataResponse_data_component_prop16_prop34") return 1562;
-    if (id == "GetUserDataResponse_data_component_prop16_prop35") return 1563;
-    if (id == "GetUserDataResponse_data_component_prop16_prop36") return 1564;
-    if (id == "GetUserDataResponse_data_component_prop16_prop37") return 1565;
-    if (id == "GetUserDataResponse_data_component_prop16_prop38") return 1566;
-    if (id == "GetUserDataResponse_data_component_prop16_prop39") return 1567;
-    if (id == "GetUserDataResponse_data_component_prop16_prop40") return 1568;
-    if (id == "GetUserDataResponse_data_component_prop16_prop41") return 1569;
-    if (id == "GetUserDataResponse_data_component_prop16_prop42") return 1570;
-    if (id == "GetUserDataResponse_data_component_prop16_prop43") return 1571;
-    if (id == "GetUserDataResponse_data_component_prop16_prop44") return 1572;
-    if (id == "GetUserDataResponse_data_component_prop16_prop45") return 1573;
-    if (id == "GetUserDataResponse_data_component_prop16_prop46") return 1574;
-    if (id == "GetUserDataResponse_data_component_prop16_prop47") return 1575;
-    if (id == "GetUserDataResponse_data_component_prop16_prop48") return 1576;
-    if (id == "GetUserDataResponse_data_component_prop16_prop49") return 1577;
-    if (id == "GetUserDataResponse_data_component_prop16_prop50") return 1578;
-    if (id == "GetUserDataResponse_data_component_prop16_prop51") return 1579;
-    if (id == "GetUserDataResponse_data_component_prop16_prop52") return 1580;
-    if (id == "GetUserDataResponse_data_component_prop16_prop53") return 1581;
-    if (id == "GetUserDataResponse_data_component_prop16_prop54") return 1582;
-    if (id == "GetUserDataResponse_data_component_prop16_prop55") return 1583;
-    if (id == "GetUserDataResponse_data_component_prop16_prop56") return 1584;
-    if (id == "GetUserDataResponse_data_component_prop16_prop57") return 1585;
-    if (id == "GetUserDataResponse_data_component_prop16_prop58") return 1586;
-    if (id == "GetUserDataResponse_data_component_prop16_prop59") return 1587;
-    if (id == "GetUserDataResponse_data_component_prop16_prop60") return 1588;
-    if (id == "GetUserDataResponse_data_component_prop16_prop61") return 1589;
-    if (id == "GetUserDataResponse_data_component_prop16_prop62") return 1590;
-    if (id == "GetUserDataResponse_data_component_prop16_prop63") return 1591;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop1") return 1592;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop2") return 1593;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop3") return 1594;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop4") return 1595;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop5") return 1596;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop6") return 1597;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop7") return 1598;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop8") return 1599;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop9") return 1600;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop10") return 1601;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop11") return 1602;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop12") return 1603;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop13") return 1604;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop14") return 1605;
-    if (id == "GetUserDataResponse_data_settings_component_prop28_items1") return 1606;
-    if (id == "GetUserDataResponse_data_settings_component_prop32_items1") return 1607;
-    if (id == "GetUserDataResponse_data_settings_component_prop37_items1") return 1608;
-    if (id == "GetUserDataResponse_data_settings_component_prop38_items1") return 1609;
-    if (id == "GetUserDataResponse_data_settings_component_prop48_items1") return 1610;
-    if (id == "GetUserStatsResponse_component_prop1_prop1") return 1611;
-    if (id == "GetUserStatsResponse_component_prop1_prop2") return 1612;
-    if (id == "GetUserStatsResponse_data_component_prop1_items1") return 1613;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop1") return 1614;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop2") return 1615;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop3") return 1616;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop4") return 1617;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop5") return 1618;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop6") return 1619;
-    if (id == "GetVendorAccountResponse_component_prop1_prop1") return 1620;
-    if (id == "GetVendorAccountResponse_component_prop1_prop2") return 1621;
-    if (id == "GetVendorAccountResponse_component_prop1_prop3") return 1622;
-    if (id == "GetVendorAccountResponse_component_prop1_prop4") return 1623;
-    if (id == "GetVendorAccountResponse_component_prop1_prop5") return 1624;
-    if (id == "GetVendorAccountResponse_component_prop1_prop6") return 1625;
-    if (id == "GetVendorAccountResponse_component_prop1_prop7") return 1626;
-    if (id == "GetVendorAccountResponse_component_prop1_prop8") return 1627;
-    if (id == "GetVendorAccountResponse_component_prop1_prop9") return 1628;
-    if (id == "GetVendorAccountResponse_component_prop1_prop10") return 1629;
-    if (id == "GetVendorAccountResponse_component_prop1_prop11") return 1630;
-    if (id == "GetVendorAccountResponse_component_prop1_prop12") return 1631;
-    if (id == "GetVendorAccountResponse_component_prop1_prop13") return 1632;
-    if (id == "GetVendorAccountResponse_component_prop1_prop14") return 1633;
-    if (id == "GetVendorAccountResponse_component_prop1_prop15") return 1634;
-    if (id == "GetVendorUserResponse_component_prop1_prop1") return 1635;
-    if (id == "GetVendorUserResponse_component_prop1_prop2") return 1636;
-    if (id == "GetVendorUserResponse_component_prop1_prop3") return 1637;
-    if (id == "GetVendorUserResponse_component_prop1_prop4") return 1638;
-    if (id == "GetVendorUserResponse_component_prop1_prop5") return 1639;
-    if (id == "GetVendorUserResponse_component_prop1_prop6") return 1640;
-    if (id == "GetVendorUserResponse_component_prop1_prop7") return 1641;
-    if (id == "GetVendorUserResponse_component_prop1_prop8") return 1642;
-    if (id == "GetVendorUserResponse_component_prop1_prop9") return 1643;
-    if (id == "GetVendorUserResponse_component_prop1_prop10") return 1644;
-    if (id == "GetVendorUserResponse_component_prop1_prop11") return 1645;
-    if (id == "GetVendorUserResponse_component_prop1_prop12") return 1646;
-    if (id == "GetVendorUserResponse_component_prop1_prop13") return 1647;
-    if (id == "GetVendorUserResponse_component_prop1_prop14") return 1648;
-    if (id == "GetVendorUserResponse_component_prop1_prop15") return 1649;
-    if (id == "GetVendorUserResponse_component_prop1_prop16") return 1650;
-    if (id == "GetVendorUserResponse_component_prop1_prop17") return 1651;
-    if (id == "GetVendorUserResponse_component_prop1_prop18") return 1652;
-    if (id == "GetVendorUserResponse_component_prop1_prop19") return 1653;
-    if (id == "GetVendorUserResponse_component_prop1_prop20") return 1654;
-    if (id == "GetVendorUserResponse_component_prop1_prop21") return 1655;
-    if (id == "GetVendorUserResponse_component_prop1_prop22") return 1656;
-    if (id == "GetVendorUserResponse_component_prop1_prop23") return 1657;
-    if (id == "GetVendorUserResponse_component_prop1_prop24") return 1658;
-    if (id == "GetVendorUserResponse_component_prop1_prop25") return 1659;
-    if (id == "GetVendorUserResponse_component_prop1_prop26") return 1660;
-    if (id == "GetVendorUsersResponse_component_prop1_items1") return 1661;
-    if (id == "GetWebDownloadListResponseDataInner_component_prop3_items1") return 1662;
-    if (id == "GetWebDownloadListResponseDataInner_component_prop16_items1") return 1663;
-    if (id == "GetWebDownloadListResponseDataInner_component_prop24_items1") return 1664;
-    if (id == "ListAssistantConversationsResponse_component_prop1_items1") return 1665;
-    if (id == "ListAssistantConversationsResponse_data_inner_component_prop4_prop1") return 1666;
-    if (id == "ListAssistantConversationsResponse_data_inner_component_prop4_prop2") return 1667;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop1") return 1668;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop2") return 1669;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop3") return 1670;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop4") return 1671;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop5") return 1672;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop6") return 1673;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop7") return 1674;
-    if (id == "ReadAssistantConversationResponse_data_component_prop3_items1") return 1675;
-    if (id == "RegisterVendorResponse_component_prop1_prop1") return 1676;
-    if (id == "RegisterVendorResponse_component_prop1_prop2") return 1677;
-    if (id == "RegisterVendorResponse_component_prop1_prop3") return 1678;
-    if (id == "RegisterVendorResponse_component_prop1_prop4") return 1679;
-    if (id == "RegisterVendorResponse_component_prop1_prop5") return 1680;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop1") return 1681;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop2") return 1682;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop3") return 1683;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop4") return 1684;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop5") return 1685;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop6") return 1686;
-    if (id == "RequestDownloadBatch_component_prop1_items1") return 1687;
-    if (id == "RequestTorrentDownloadLinksGetResponse_component_prop1_items1") return 1688;
-    if (id == "RequestTorrentDownloadLinksPostResponse_component_prop1_items1") return 1689;
-    if (id == "RequestUsenetDownloadLinksGetResponse_component_prop1_items1") return 1690;
-    if (id == "RequestUsenetDownloadLinksPostResponse_component_prop1_items1") return 1691;
-    if (id == "RequestWebDownloadLinksGetResponse_component_prop1_items1") return 1692;
-    if (id == "RequestWebDownloadLinksPostResponse_component_prop1_items1") return 1693;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop1") return 1694;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop2") return 1695;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop3") return 1696;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop4") return 1697;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop5") return 1698;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop6") return 1699;
-    if (id == "SearchDownloadsResponse_component_prop1_items1") return 1700;
-    if (id == "SearchDownloadsResponse_data_inner_component_prop21_items1") return 1701;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop1") return 1702;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop2") return 1703;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop3") return 1704;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop4") return 1705;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop5") return 1706;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop6") return 1707;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop7") return 1708;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop8") return 1709;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop1") return 1710;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop2") return 1711;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop3") return 1712;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop4") return 1713;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop5") return 1714;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop6") return 1715;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop7") return 1716;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop8") return 1717;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop9") return 1718;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop10") return 1719;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop11") return 1720;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop12") return 1721;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop13") return 1722;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop14") return 1723;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop15") return 1724;
-    if (id == "UploadTo1fichierResponse_component_prop1_prop1") return 1725;
-    if (id == "UploadToGofileResponse_component_prop1_prop1") return 1726;
-    if (id == "UploadToGoogleDriveResponse_component_prop1_prop1") return 1727;
-    if (id == "UploadToOnedriveResponse_component_prop1_prop1") return 1728;
-    if (id == "UploadToPixeldrainResponse_component_prop1_prop1") return 1729;
-    if (id == "CreateStreamResponse_component_prop1_prop9_prop1") return 1730;
-    if (id == "CreateStreamResponse_component_prop1_prop9_prop2") return 1731;
-    if (id == "CreateStreamResponse_component_prop1_prop9_prop3") return 1732;
-    if (id == "CreateStreamResponse_component_prop1_prop11_prop1") return 1733;
-    if (id == "CreateStreamResponse_component_prop1_prop11_prop2") return 1734;
-    if (id == "CreateStreamResponse_component_prop1_prop11_prop3") return 1735;
-    if (id == "CreateStreamResponse_component_prop1_prop11_prop4") return 1736;
-    if (id == "CreateStreamResponse_component_prop1_prop11_prop5") return 1737;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop1") return 1738;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop2") return 1739;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop3") return 1740;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop4") return 1741;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop5") return 1742;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop6") return 1743;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop7") return 1744;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop8") return 1745;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop9") return 1746;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop10") return 1747;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop11") return 1748;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop12") return 1749;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop13") return 1750;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop14") return 1751;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop15") return 1752;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop16") return 1753;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop17") return 1754;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop18") return 1755;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop19") return 1756;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop20") return 1757;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop21") return 1758;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop22") return 1759;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop23") return 1760;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop24") return 1761;
-    if (id == "CreateStreamResponse_data_component_prop11_prop1_items1") return 1762;
-    if (id == "CreateStreamResponse_data_component_prop11_prop3_items1") return 1763;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop1") return 1764;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop2") return 1765;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop3") return 1766;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop4") return 1767;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop5") return 1768;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop6") return 1769;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop7") return 1770;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop8") return 1771;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop9") return 1772;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop10") return 1773;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop11") return 1774;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop12") return 1775;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop13") return 1776;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop14") return 1777;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop15") return 1778;
-    if (id == "CreateStreamResponse_data_component_prop21_prop1_items1") return 1779;
-    if (id == "CreateStreamResponse_data_component_prop21_prop3_items1") return 1780;
-    if (id == "CreateStreamResponse_data_component_prop21_prop7_items1") return 1781;
-    if (id == "CreateStreamResponse_data_component_prop21_prop12_items1") return 1782;
-    if (id == "CreateStreamResponse_data_component_prop21_prop13_items1") return 1783;
-    if (id == "CreateStreamResponse_data_component_prop21_prop21_items1") return 1784;
-    if (id == "CreateStreamResponse_data_component_prop21_prop22_items1") return 1785;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop1") return 1786;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop2") return 1787;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop3") return 1788;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop4") return 1789;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop5") return 1790;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop6") return 1791;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop7") return 1792;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop8") return 1793;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop9") return 1794;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop10") return 1795;
-    if (id == "CreateStreamResponse_data_search_metadata_component_prop22_items1_prop1") return 1796;
-    if (id == "CreateStreamResponse_data_search_metadata_component_prop22_items1_prop2") return 1797;
-    if (id == "CreateWebDownloadResponse_component_prop1_prop4_items1") return 1798;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop1") return 1799;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop2") return 1800;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop3") return 1801;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop4") return 1802;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop5") return 1803;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop6") return 1804;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop7") return 1805;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop1") return 1806;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop2") return 1807;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop3") return 1808;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop4") return 1809;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop5") return 1810;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop6") return 1811;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop7") return 1812;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop8") return 1813;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop9") return 1814;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop10") return 1815;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop11") return 1816;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop12") return 1817;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop13") return 1818;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop14") return 1819;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop15") return 1820;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop1") return 1821;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop2") return 1822;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop3") return 1823;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop4") return 1824;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop5") return 1825;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop6") return 1826;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop7") return 1827;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop8") return 1828;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop9") return 1829;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop10") return 1830;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop11") return 1831;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop12") return 1832;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop13") return 1833;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop14") return 1834;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop15") return 1835;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop1") return 1836;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop2") return 1837;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop3") return 1838;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop4") return 1839;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop5") return 1840;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop6") return 1841;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop7") return 1842;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop8") return 1843;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop1") return 1844;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop2") return 1845;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop3") return 1846;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop4") return 1847;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop5") return 1848;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop6") return 1849;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop7") return 1850;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop8") return 1851;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop9") return 1852;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop10") return 1853;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop11") return 1854;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop12") return 1855;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop13") return 1856;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop14") return 1857;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop15") return 1858;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop16") return 1859;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop17") return 1860;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop18") return 1861;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop19") return 1862;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop20") return 1863;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop21") return 1864;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop22") return 1865;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop23") return 1866;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop24") return 1867;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop1") return 1868;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop2") return 1869;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop3") return 1870;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop4") return 1871;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop5") return 1872;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop6") return 1873;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop7") return 1874;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop8") return 1875;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop9") return 1876;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop10") return 1877;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop11") return 1878;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop12") return 1879;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop13") return 1880;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop14") return 1881;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop15") return 1882;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop1") return 1883;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop2") return 1884;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop3") return 1885;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop4") return 1886;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop5") return 1887;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop6") return 1888;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop7") return 1889;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop8") return 1890;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop1") return 1891;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop2") return 1892;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop3") return 1893;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop4") return 1894;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop5") return 1895;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop6") return 1896;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop7") return 1897;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop8") return 1898;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop9") return 1899;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop10") return 1900;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop11") return 1901;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop12") return 1902;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop1") return 1903;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop2") return 1904;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop3") return 1905;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop4") return 1906;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop5") return 1907;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop6") return 1908;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop7") return 1909;
-    if (id == "GetStreamDataResponse_component_prop1_prop6_prop1") return 1910;
-    if (id == "GetStreamDataResponse_component_prop1_prop6_prop2") return 1911;
-    if (id == "GetStreamDataResponse_component_prop1_prop6_prop3") return 1912;
-    if (id == "GetStreamDataResponse_component_prop1_prop6_prop4") return 1913;
-    if (id == "GetStreamDataResponse_component_prop1_prop6_prop5") return 1914;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop1") return 1915;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop2") return 1916;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop3") return 1917;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop4") return 1918;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop5") return 1919;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop6") return 1920;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop7") return 1921;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop8") return 1922;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop9") return 1923;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop10") return 1924;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop11") return 1925;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop12") return 1926;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop13") return 1927;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop14") return 1928;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop15") return 1929;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop16") return 1930;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop17") return 1931;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop18") return 1932;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop19") return 1933;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop20") return 1934;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop21") return 1935;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop22") return 1936;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop23") return 1937;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop24") return 1938;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop1_items1") return 1939;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop3_items1") return 1940;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop1") return 1941;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop2") return 1942;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop3") return 1943;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop4") return 1944;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop5") return 1945;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop6") return 1946;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop7") return 1947;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop8") return 1948;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop9") return 1949;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop10") return 1950;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop11") return 1951;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop12") return 1952;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop13") return 1953;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop14") return 1954;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop15") return 1955;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop1_items1") return 1956;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop3_items1") return 1957;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop7_items1") return 1958;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop12_items1") return 1959;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop13_items1") return 1960;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop21_items1") return 1961;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop22_items1") return 1962;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop1") return 1963;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop2") return 1964;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop3") return 1965;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop4") return 1966;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop5") return 1967;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop6") return 1968;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop7") return 1969;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop8") return 1970;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop9") return 1971;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop1") return 1972;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop2") return 1973;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop3") return 1974;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop4") return 1975;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop5") return 1976;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop6") return 1977;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop7") return 1978;
-    if (id == "GetTagsResponse_data_component_prop1_prop4_items1") return 1979;
-    if (id == "GetTagsResponse_data_component_prop1_prop6_items1") return 1980;
-    if (id == "GetTagsResponse_data_component_prop1_prop7_items1") return 1981;
-    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop1_items1") return 1982;
-    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop7_items1") return 1983;
-    if (id == "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop1") return 1984;
-    if (id == "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop2") return 1985;
-    if (id == "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop3") return 1986;
-    if (id == "GetTorrentInfoResponse_component_prop1_prop1_items1") return 1987;
-    if (id == "GetTorrentInfoResponse_component_prop1_prop7_items1") return 1988;
-    if (id == "GetTorrentInfoResponse_data_component_prop1_items1_prop1") return 1989;
-    if (id == "GetTorrentInfoResponse_data_component_prop1_items1_prop2") return 1990;
-    if (id == "GetTorrentInfoResponse_data_component_prop1_items1_prop3") return 1991;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop1") return 1992;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop2") return 1993;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop3") return 1994;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop4") return 1995;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop5") return 1996;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop6") return 1997;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop7") return 1998;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop8") return 1999;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop9") return 2000;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop10") return 2001;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop11") return 2002;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop12") return 2003;
-    if (id == "GetTransactionsResponse_component_prop1_items1_prop1") return 2004;
-    if (id == "GetTransactionsResponse_component_prop1_items1_prop2") return 2005;
-    if (id == "GetTransactionsResponse_component_prop1_items1_prop3") return 2006;
-    if (id == "GetTransactionsResponse_component_prop1_items1_prop4") return 2007;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop1") return 2008;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop2") return 2009;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop3") return 2010;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop4") return 2011;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop5") return 2012;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop6") return 2013;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop7") return 2014;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop8") return 2015;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop9") return 2016;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop10") return 2017;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop11") return 2018;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop12") return 2019;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop1") return 2020;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop2") return 2021;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop3") return 2022;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop4") return 2023;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop5") return 2024;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop6") return 2025;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop7") return 2026;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop8") return 2027;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop9") return 2028;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop10") return 2029;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop11") return 2030;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop12") return 2031;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop13") return 2032;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop14") return 2033;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop15") return 2034;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop16") return 2035;
+    if (id == "GetUserDataResponse_component_prop1_prop24") return 1533;
+    if (id == "GetUserDataResponse_component_prop1_prop25") return 1534;
+    if (id == "GetUserDataResponse_data_component_prop16_prop1") return 1535;
+    if (id == "GetUserDataResponse_data_component_prop16_prop2") return 1536;
+    if (id == "GetUserDataResponse_data_component_prop16_prop3") return 1537;
+    if (id == "GetUserDataResponse_data_component_prop16_prop4") return 1538;
+    if (id == "GetUserDataResponse_data_component_prop16_prop5") return 1539;
+    if (id == "GetUserDataResponse_data_component_prop16_prop6") return 1540;
+    if (id == "GetUserDataResponse_data_component_prop16_prop7") return 1541;
+    if (id == "GetUserDataResponse_data_component_prop16_prop8") return 1542;
+    if (id == "GetUserDataResponse_data_component_prop16_prop9") return 1543;
+    if (id == "GetUserDataResponse_data_component_prop16_prop10") return 1544;
+    if (id == "GetUserDataResponse_data_component_prop16_prop11") return 1545;
+    if (id == "GetUserDataResponse_data_component_prop16_prop12") return 1546;
+    if (id == "GetUserDataResponse_data_component_prop16_prop13") return 1547;
+    if (id == "GetUserDataResponse_data_component_prop16_prop14") return 1548;
+    if (id == "GetUserDataResponse_data_component_prop16_prop15") return 1549;
+    if (id == "GetUserDataResponse_data_component_prop16_prop16") return 1550;
+    if (id == "GetUserDataResponse_data_component_prop16_prop17") return 1551;
+    if (id == "GetUserDataResponse_data_component_prop16_prop18") return 1552;
+    if (id == "GetUserDataResponse_data_component_prop16_prop19") return 1553;
+    if (id == "GetUserDataResponse_data_component_prop16_prop20") return 1554;
+    if (id == "GetUserDataResponse_data_component_prop16_prop21") return 1555;
+    if (id == "GetUserDataResponse_data_component_prop16_prop22") return 1556;
+    if (id == "GetUserDataResponse_data_component_prop16_prop23") return 1557;
+    if (id == "GetUserDataResponse_data_component_prop16_prop24") return 1558;
+    if (id == "GetUserDataResponse_data_component_prop16_prop25") return 1559;
+    if (id == "GetUserDataResponse_data_component_prop16_prop26") return 1560;
+    if (id == "GetUserDataResponse_data_component_prop16_prop27") return 1561;
+    if (id == "GetUserDataResponse_data_component_prop16_prop28") return 1562;
+    if (id == "GetUserDataResponse_data_component_prop16_prop29") return 1563;
+    if (id == "GetUserDataResponse_data_component_prop16_prop30") return 1564;
+    if (id == "GetUserDataResponse_data_component_prop16_prop31") return 1565;
+    if (id == "GetUserDataResponse_data_component_prop16_prop32") return 1566;
+    if (id == "GetUserDataResponse_data_component_prop16_prop33") return 1567;
+    if (id == "GetUserDataResponse_data_component_prop16_prop34") return 1568;
+    if (id == "GetUserDataResponse_data_component_prop16_prop35") return 1569;
+    if (id == "GetUserDataResponse_data_component_prop16_prop36") return 1570;
+    if (id == "GetUserDataResponse_data_component_prop16_prop37") return 1571;
+    if (id == "GetUserDataResponse_data_component_prop16_prop38") return 1572;
+    if (id == "GetUserDataResponse_data_component_prop16_prop39") return 1573;
+    if (id == "GetUserDataResponse_data_component_prop16_prop40") return 1574;
+    if (id == "GetUserDataResponse_data_component_prop16_prop41") return 1575;
+    if (id == "GetUserDataResponse_data_component_prop16_prop42") return 1576;
+    if (id == "GetUserDataResponse_data_component_prop16_prop43") return 1577;
+    if (id == "GetUserDataResponse_data_component_prop16_prop44") return 1578;
+    if (id == "GetUserDataResponse_data_component_prop16_prop45") return 1579;
+    if (id == "GetUserDataResponse_data_component_prop16_prop46") return 1580;
+    if (id == "GetUserDataResponse_data_component_prop16_prop47") return 1581;
+    if (id == "GetUserDataResponse_data_component_prop16_prop48") return 1582;
+    if (id == "GetUserDataResponse_data_component_prop16_prop49") return 1583;
+    if (id == "GetUserDataResponse_data_component_prop16_prop50") return 1584;
+    if (id == "GetUserDataResponse_data_component_prop16_prop51") return 1585;
+    if (id == "GetUserDataResponse_data_component_prop16_prop52") return 1586;
+    if (id == "GetUserDataResponse_data_component_prop16_prop53") return 1587;
+    if (id == "GetUserDataResponse_data_component_prop16_prop54") return 1588;
+    if (id == "GetUserDataResponse_data_component_prop16_prop55") return 1589;
+    if (id == "GetUserDataResponse_data_component_prop16_prop56") return 1590;
+    if (id == "GetUserDataResponse_data_component_prop16_prop57") return 1591;
+    if (id == "GetUserDataResponse_data_component_prop16_prop58") return 1592;
+    if (id == "GetUserDataResponse_data_component_prop16_prop59") return 1593;
+    if (id == "GetUserDataResponse_data_component_prop16_prop60") return 1594;
+    if (id == "GetUserDataResponse_data_component_prop16_prop61") return 1595;
+    if (id == "GetUserDataResponse_data_component_prop16_prop62") return 1596;
+    if (id == "GetUserDataResponse_data_component_prop16_prop63") return 1597;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop1") return 1598;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop2") return 1599;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop3") return 1600;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop4") return 1601;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop5") return 1602;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop6") return 1603;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop7") return 1604;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop8") return 1605;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop9") return 1606;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop10") return 1607;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop11") return 1608;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop12") return 1609;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop13") return 1610;
+    if (id == "GetUserDataResponse_data_settings_component_prop4_prop14") return 1611;
+    if (id == "GetUserDataResponse_data_settings_component_prop28_items1") return 1612;
+    if (id == "GetUserDataResponse_data_settings_component_prop32_items1") return 1613;
+    if (id == "GetUserDataResponse_data_settings_component_prop37_items1") return 1614;
+    if (id == "GetUserDataResponse_data_settings_component_prop38_items1") return 1615;
+    if (id == "GetUserDataResponse_data_settings_component_prop48_items1") return 1616;
+    if (id == "GetUserStatsResponse_component_prop1_prop1") return 1617;
+    if (id == "GetUserStatsResponse_component_prop1_prop2") return 1618;
+    if (id == "GetUserStatsResponse_data_component_prop1_items1") return 1619;
+    if (id == "GetUserStatsResponse_data_component_prop2_prop1") return 1620;
+    if (id == "GetUserStatsResponse_data_component_prop2_prop2") return 1621;
+    if (id == "GetUserStatsResponse_data_component_prop2_prop3") return 1622;
+    if (id == "GetUserStatsResponse_data_component_prop2_prop4") return 1623;
+    if (id == "GetUserStatsResponse_data_component_prop2_prop5") return 1624;
+    if (id == "GetUserStatsResponse_data_component_prop2_prop6") return 1625;
+    if (id == "GetVendorAccountResponse_component_prop1_prop1") return 1626;
+    if (id == "GetVendorAccountResponse_component_prop1_prop2") return 1627;
+    if (id == "GetVendorAccountResponse_component_prop1_prop3") return 1628;
+    if (id == "GetVendorAccountResponse_component_prop1_prop4") return 1629;
+    if (id == "GetVendorAccountResponse_component_prop1_prop5") return 1630;
+    if (id == "GetVendorAccountResponse_component_prop1_prop6") return 1631;
+    if (id == "GetVendorAccountResponse_component_prop1_prop7") return 1632;
+    if (id == "GetVendorAccountResponse_component_prop1_prop8") return 1633;
+    if (id == "GetVendorAccountResponse_component_prop1_prop9") return 1634;
+    if (id == "GetVendorAccountResponse_component_prop1_prop10") return 1635;
+    if (id == "GetVendorAccountResponse_component_prop1_prop11") return 1636;
+    if (id == "GetVendorAccountResponse_component_prop1_prop12") return 1637;
+    if (id == "GetVendorAccountResponse_component_prop1_prop13") return 1638;
+    if (id == "GetVendorAccountResponse_component_prop1_prop14") return 1639;
+    if (id == "GetVendorAccountResponse_component_prop1_prop15") return 1640;
+    if (id == "GetVendorUserResponse_component_prop1_prop1") return 1641;
+    if (id == "GetVendorUserResponse_component_prop1_prop2") return 1642;
+    if (id == "GetVendorUserResponse_component_prop1_prop3") return 1643;
+    if (id == "GetVendorUserResponse_component_prop1_prop4") return 1644;
+    if (id == "GetVendorUserResponse_component_prop1_prop5") return 1645;
+    if (id == "GetVendorUserResponse_component_prop1_prop6") return 1646;
+    if (id == "GetVendorUserResponse_component_prop1_prop7") return 1647;
+    if (id == "GetVendorUserResponse_component_prop1_prop8") return 1648;
+    if (id == "GetVendorUserResponse_component_prop1_prop9") return 1649;
+    if (id == "GetVendorUserResponse_component_prop1_prop10") return 1650;
+    if (id == "GetVendorUserResponse_component_prop1_prop11") return 1651;
+    if (id == "GetVendorUserResponse_component_prop1_prop12") return 1652;
+    if (id == "GetVendorUserResponse_component_prop1_prop13") return 1653;
+    if (id == "GetVendorUserResponse_component_prop1_prop14") return 1654;
+    if (id == "GetVendorUserResponse_component_prop1_prop15") return 1655;
+    if (id == "GetVendorUserResponse_component_prop1_prop16") return 1656;
+    if (id == "GetVendorUserResponse_component_prop1_prop17") return 1657;
+    if (id == "GetVendorUserResponse_component_prop1_prop18") return 1658;
+    if (id == "GetVendorUserResponse_component_prop1_prop19") return 1659;
+    if (id == "GetVendorUserResponse_component_prop1_prop20") return 1660;
+    if (id == "GetVendorUserResponse_component_prop1_prop21") return 1661;
+    if (id == "GetVendorUserResponse_component_prop1_prop22") return 1662;
+    if (id == "GetVendorUserResponse_component_prop1_prop23") return 1663;
+    if (id == "GetVendorUserResponse_component_prop1_prop24") return 1664;
+    if (id == "GetVendorUserResponse_component_prop1_prop25") return 1665;
+    if (id == "GetVendorUserResponse_component_prop1_prop26") return 1666;
+    if (id == "GetVendorUsersResponse_component_prop1_items1") return 1667;
+    if (id == "GetWebDownloadListResponseDataInner_component_prop3_items1") return 1668;
+    if (id == "GetWebDownloadListResponseDataInner_component_prop16_items1") return 1669;
+    if (id == "GetWebDownloadListResponseDataInner_component_prop24_items1") return 1670;
+    if (id == "HTTPValidationError_component_prop1_items1") return 1671;
+    if (id == "ListAssistantConversationsResponse_component_prop1_items1") return 1672;
+    if (id == "ListAssistantConversationsResponse_data_inner_component_prop4_prop1") return 1673;
+    if (id == "ListAssistantConversationsResponse_data_inner_component_prop4_prop2") return 1674;
+    if (id == "ReadAssistantConversationResponse_component_prop1_prop1") return 1675;
+    if (id == "ReadAssistantConversationResponse_component_prop1_prop2") return 1676;
+    if (id == "ReadAssistantConversationResponse_component_prop1_prop3") return 1677;
+    if (id == "ReadAssistantConversationResponse_component_prop1_prop4") return 1678;
+    if (id == "ReadAssistantConversationResponse_component_prop1_prop5") return 1679;
+    if (id == "ReadAssistantConversationResponse_component_prop1_prop6") return 1680;
+    if (id == "ReadAssistantConversationResponse_component_prop1_prop7") return 1681;
+    if (id == "ReadAssistantConversationResponse_data_component_prop3_items1") return 1682;
+    if (id == "RegisterVendorResponse_component_prop1_prop1") return 1683;
+    if (id == "RegisterVendorResponse_component_prop1_prop2") return 1684;
+    if (id == "RegisterVendorResponse_component_prop1_prop3") return 1685;
+    if (id == "RegisterVendorResponse_component_prop1_prop4") return 1686;
+    if (id == "RegisterVendorResponse_component_prop1_prop5") return 1687;
+    if (id == "RegisterVendorUserResponse_component_prop1_prop1") return 1688;
+    if (id == "RegisterVendorUserResponse_component_prop1_prop2") return 1689;
+    if (id == "RegisterVendorUserResponse_component_prop1_prop3") return 1690;
+    if (id == "RegisterVendorUserResponse_component_prop1_prop4") return 1691;
+    if (id == "RegisterVendorUserResponse_component_prop1_prop5") return 1692;
+    if (id == "RegisterVendorUserResponse_component_prop1_prop6") return 1693;
+    if (id == "RequestDownloadBatch_component_prop1_items1") return 1694;
+    if (id == "RequestTorrentDownloadLinksGetResponse_component_prop1_items1") return 1695;
+    if (id == "RequestTorrentDownloadLinksPostResponse_component_prop1_items1") return 1696;
+    if (id == "RequestUsenetDownloadLinksGetResponse_component_prop1_items1") return 1697;
+    if (id == "RequestUsenetDownloadLinksPostResponse_component_prop1_items1") return 1698;
+    if (id == "RequestWebDownloadLinksGetResponse_component_prop1_items1") return 1699;
+    if (id == "RequestWebDownloadLinksPostResponse_component_prop1_items1") return 1700;
+    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop1") return 1701;
+    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop2") return 1702;
+    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop3") return 1703;
+    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop4") return 1704;
+    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop5") return 1705;
+    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop6") return 1706;
+    if (id == "SearchDownloadsResponse_component_prop1_items1") return 1707;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop21_items1") return 1708;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop1") return 1709;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop2") return 1710;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop3") return 1711;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop4") return 1712;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop5") return 1713;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop6") return 1714;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop7") return 1715;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop8") return 1716;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop1") return 1717;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop2") return 1718;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop3") return 1719;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop4") return 1720;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop5") return 1721;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop6") return 1722;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop7") return 1723;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop8") return 1724;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop9") return 1725;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop10") return 1726;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop11") return 1727;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop12") return 1728;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop13") return 1729;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop14") return 1730;
+    if (id == "UpdateVendorAccountResponse_component_prop1_prop15") return 1731;
+    if (id == "UploadTo1fichierResponse_component_prop1_prop1") return 1732;
+    if (id == "UploadToGofileResponse_component_prop1_prop1") return 1733;
+    if (id == "UploadToGoogleDriveResponse_component_prop1_prop1") return 1734;
+    if (id == "UploadToOnedriveResponse_component_prop1_prop1") return 1735;
+    if (id == "UploadToPixeldrainResponse_component_prop1_prop1") return 1736;
+    if (id == "ValidationError_component_prop3_items1") return 1737;
+    if (id == "CreateStreamResponse_component_prop1_prop9_prop1") return 1738;
+    if (id == "CreateStreamResponse_component_prop1_prop9_prop2") return 1739;
+    if (id == "CreateStreamResponse_component_prop1_prop9_prop3") return 1740;
+    if (id == "CreateStreamResponse_component_prop1_prop11_prop1") return 1741;
+    if (id == "CreateStreamResponse_component_prop1_prop11_prop2") return 1742;
+    if (id == "CreateStreamResponse_component_prop1_prop11_prop3") return 1743;
+    if (id == "CreateStreamResponse_component_prop1_prop11_prop4") return 1744;
+    if (id == "CreateStreamResponse_component_prop1_prop11_prop5") return 1745;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop1") return 1746;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop2") return 1747;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop3") return 1748;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop4") return 1749;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop5") return 1750;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop6") return 1751;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop7") return 1752;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop8") return 1753;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop9") return 1754;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop10") return 1755;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop11") return 1756;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop12") return 1757;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop13") return 1758;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop14") return 1759;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop15") return 1760;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop16") return 1761;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop17") return 1762;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop18") return 1763;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop19") return 1764;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop20") return 1765;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop21") return 1766;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop22") return 1767;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop23") return 1768;
+    if (id == "CreateStreamResponse_component_prop1_prop21_prop24") return 1769;
+    if (id == "CreateStreamResponse_data_component_prop11_prop1_items1") return 1770;
+    if (id == "CreateStreamResponse_data_component_prop11_prop3_items1") return 1771;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop1") return 1772;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop2") return 1773;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop3") return 1774;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop4") return 1775;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop5") return 1776;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop6") return 1777;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop7") return 1778;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop8") return 1779;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop9") return 1780;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop10") return 1781;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop11") return 1782;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop12") return 1783;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop13") return 1784;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop14") return 1785;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop15") return 1786;
+    if (id == "CreateStreamResponse_data_component_prop21_prop1_items1") return 1787;
+    if (id == "CreateStreamResponse_data_component_prop21_prop3_items1") return 1788;
+    if (id == "CreateStreamResponse_data_component_prop21_prop7_items1") return 1789;
+    if (id == "CreateStreamResponse_data_component_prop21_prop12_items1") return 1790;
+    if (id == "CreateStreamResponse_data_component_prop21_prop13_items1") return 1791;
+    if (id == "CreateStreamResponse_data_component_prop21_prop21_items1") return 1792;
+    if (id == "CreateStreamResponse_data_component_prop21_prop22_items1") return 1793;
+    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop1") return 1794;
+    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop2") return 1795;
+    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop3") return 1796;
+    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop4") return 1797;
+    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop5") return 1798;
+    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop6") return 1799;
+    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop7") return 1800;
+    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop8") return 1801;
+    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop9") return 1802;
+    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop10") return 1803;
+    if (id == "CreateStreamResponse_data_search_metadata_component_prop22_items1_prop1") return 1804;
+    if (id == "CreateStreamResponse_data_search_metadata_component_prop22_items1_prop2") return 1805;
+    if (id == "CreateWebDownloadResponse_component_prop1_prop4_items1") return 1806;
+    if (id == "Get30DayStatsResponse_component_prop1_items1_prop1") return 1807;
+    if (id == "Get30DayStatsResponse_component_prop1_items1_prop2") return 1808;
+    if (id == "Get30DayStatsResponse_component_prop1_items1_prop3") return 1809;
+    if (id == "Get30DayStatsResponse_component_prop1_items1_prop4") return 1810;
+    if (id == "Get30DayStatsResponse_component_prop1_items1_prop5") return 1811;
+    if (id == "Get30DayStatsResponse_component_prop1_items1_prop6") return 1812;
+    if (id == "Get30DayStatsResponse_component_prop1_items1_prop7") return 1813;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop1") return 1814;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop2") return 1815;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop3") return 1816;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop4") return 1817;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop5") return 1818;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop6") return 1819;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop7") return 1820;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop8") return 1821;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop9") return 1822;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop10") return 1823;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop11") return 1824;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop12") return 1825;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop13") return 1826;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop14") return 1827;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop15") return 1828;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop1") return 1829;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop2") return 1830;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop3") return 1831;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop4") return 1832;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop5") return 1833;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop6") return 1834;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop7") return 1835;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop8") return 1836;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop9") return 1837;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop10") return 1838;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop11") return 1839;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop12") return 1840;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop13") return 1841;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop14") return 1842;
+    if (id == "GetAllJobsResponse_component_prop1_items1_prop15") return 1843;
+    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop1") return 1844;
+    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop2") return 1845;
+    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop3") return 1846;
+    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop4") return 1847;
+    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop5") return 1848;
+    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop6") return 1849;
+    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop7") return 1850;
+    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop8") return 1851;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop1") return 1852;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop2") return 1853;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop3") return 1854;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop4") return 1855;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop5") return 1856;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop6") return 1857;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop7") return 1858;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop8") return 1859;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop9") return 1860;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop10") return 1861;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop11") return 1862;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop12") return 1863;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop13") return 1864;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop14") return 1865;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop15") return 1866;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop16") return 1867;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop17") return 1868;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop18") return 1869;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop19") return 1870;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop20") return 1871;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop21") return 1872;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop22") return 1873;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop23") return 1874;
+    if (id == "GetDownloadListResponse_component_prop1_items1_prop24") return 1875;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop1") return 1876;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop2") return 1877;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop3") return 1878;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop4") return 1879;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop5") return 1880;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop6") return 1881;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop7") return 1882;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop8") return 1883;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop9") return 1884;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop10") return 1885;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop11") return 1886;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop12") return 1887;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop13") return 1888;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop14") return 1889;
+    if (id == "GetHosterListResponse_component_prop1_items1_prop15") return 1890;
+    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop1") return 1891;
+    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop2") return 1892;
+    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop3") return 1893;
+    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop4") return 1894;
+    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop5") return 1895;
+    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop6") return 1896;
+    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop7") return 1897;
+    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop8") return 1898;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop1") return 1899;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop2") return 1900;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop3") return 1901;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop4") return 1902;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop5") return 1903;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop6") return 1904;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop7") return 1905;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop8") return 1906;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop9") return 1907;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop10") return 1908;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop11") return 1909;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop12") return 1910;
+    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop1") return 1911;
+    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop2") return 1912;
+    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop3") return 1913;
+    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop4") return 1914;
+    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop5") return 1915;
+    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop6") return 1916;
+    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop7") return 1917;
+    if (id == "GetStreamDataResponse_component_prop1_prop6_prop1") return 1918;
+    if (id == "GetStreamDataResponse_component_prop1_prop6_prop2") return 1919;
+    if (id == "GetStreamDataResponse_component_prop1_prop6_prop3") return 1920;
+    if (id == "GetStreamDataResponse_component_prop1_prop6_prop4") return 1921;
+    if (id == "GetStreamDataResponse_component_prop1_prop6_prop5") return 1922;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop1") return 1923;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop2") return 1924;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop3") return 1925;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop4") return 1926;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop5") return 1927;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop6") return 1928;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop7") return 1929;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop8") return 1930;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop9") return 1931;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop10") return 1932;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop11") return 1933;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop12") return 1934;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop13") return 1935;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop14") return 1936;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop15") return 1937;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop16") return 1938;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop17") return 1939;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop18") return 1940;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop19") return 1941;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop20") return 1942;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop21") return 1943;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop22") return 1944;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop23") return 1945;
+    if (id == "GetStreamDataResponse_component_prop1_prop10_prop24") return 1946;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop1_items1") return 1947;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop3_items1") return 1948;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop1") return 1949;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop2") return 1950;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop3") return 1951;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop4") return 1952;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop5") return 1953;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop6") return 1954;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop7") return 1955;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop8") return 1956;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop9") return 1957;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop10") return 1958;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop11") return 1959;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop12") return 1960;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop13") return 1961;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop14") return 1962;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop15") return 1963;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop1_items1") return 1964;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop3_items1") return 1965;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop7_items1") return 1966;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop12_items1") return 1967;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop13_items1") return 1968;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop21_items1") return 1969;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop22_items1") return 1970;
+    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop1") return 1971;
+    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop2") return 1972;
+    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop3") return 1973;
+    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop4") return 1974;
+    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop5") return 1975;
+    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop6") return 1976;
+    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop7") return 1977;
+    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop8") return 1978;
+    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop9") return 1979;
+    if (id == "GetTagsResponse_component_prop1_prop1_prop1") return 1980;
+    if (id == "GetTagsResponse_component_prop1_prop1_prop2") return 1981;
+    if (id == "GetTagsResponse_component_prop1_prop1_prop3") return 1982;
+    if (id == "GetTagsResponse_component_prop1_prop1_prop4") return 1983;
+    if (id == "GetTagsResponse_component_prop1_prop1_prop5") return 1984;
+    if (id == "GetTagsResponse_component_prop1_prop1_prop6") return 1985;
+    if (id == "GetTagsResponse_component_prop1_prop1_prop7") return 1986;
+    if (id == "GetTagsResponse_data_component_prop1_prop4_items1") return 1987;
+    if (id == "GetTagsResponse_data_component_prop1_prop6_items1") return 1988;
+    if (id == "GetTagsResponse_data_component_prop1_prop7_items1") return 1989;
+    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop1_items1") return 1990;
+    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop7_items1") return 1991;
+    if (id == "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop1") return 1992;
+    if (id == "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop2") return 1993;
+    if (id == "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop3") return 1994;
+    if (id == "GetTorrentInfoResponse_component_prop1_prop1_items1") return 1995;
+    if (id == "GetTorrentInfoResponse_component_prop1_prop7_items1") return 1996;
+    if (id == "GetTorrentInfoResponse_data_component_prop1_items1_prop1") return 1997;
+    if (id == "GetTorrentInfoResponse_data_component_prop1_items1_prop2") return 1998;
+    if (id == "GetTorrentInfoResponse_data_component_prop1_items1_prop3") return 1999;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop1") return 2000;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop2") return 2001;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop3") return 2002;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop4") return 2003;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop5") return 2004;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop6") return 2005;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop7") return 2006;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop8") return 2007;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop9") return 2008;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop10") return 2009;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop11") return 2010;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop12") return 2011;
+    if (id == "GetTransactionsResponse_component_prop1_items1_prop1") return 2012;
+    if (id == "GetTransactionsResponse_component_prop1_items1_prop2") return 2013;
+    if (id == "GetTransactionsResponse_component_prop1_items1_prop3") return 2014;
+    if (id == "GetTransactionsResponse_component_prop1_items1_prop4") return 2015;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop1") return 2016;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop2") return 2017;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop3") return 2018;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop4") return 2019;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop5") return 2020;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop6") return 2021;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop7") return 2022;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop8") return 2023;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop9") return 2024;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop10") return 2025;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop11") return 2026;
+    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop12") return 2027;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop1") return 2028;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop2") return 2029;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop3") return 2030;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop4") return 2031;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop5") return 2032;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop6") return 2033;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop7") return 2034;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop8") return 2035;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop9") return 2036;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop10") return 2037;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop11") return 2038;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop12") return 2039;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop13") return 2040;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop14") return 2041;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop15") return 2042;
+    if (id == "GetUserDataResponse_component_prop1_prop16_prop16") return 2043;
     return kNoSchema;
 }
 

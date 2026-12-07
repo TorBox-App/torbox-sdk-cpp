@@ -39,6 +39,7 @@
 #include "../model/DeleteAssistantConversationResponse.h"
 #include "../model/DeleteAssistantConversationsResponse.h"
 #include "../model/GetAssistantUsageResponse.h"
+#include "../model/HTTPValidationError.h"
 #include "../model/ListAssistantConversationsResponse.h"
 #include "../model/ReadAssistantConversationResponse.h"
 #include <string>
