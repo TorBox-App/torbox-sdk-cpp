@@ -40,7 +40,6 @@
 #include "../model/GetSpeedtestFilesResponse.h"
 #include "../model/GetStatsResponse.h"
 #include "../model/GetUpStatusResponse.h"
-#include "../model/HTTPValidationError.h"
 #include <string>
 
 namespace torbox {

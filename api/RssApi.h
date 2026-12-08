@@ -42,7 +42,6 @@
 #include "../model/EditRssFeedResponse.h"
 #include "../model/GetRssFeedItemsResponse.h"
 #include "../model/GetUserRssFeedsResponse.h"
-#include "../model/HTTPValidationError.h"
 #include "../model/ModifyRss.h"
 
 namespace torbox {

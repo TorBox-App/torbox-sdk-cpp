@@ -1664,6 +1664,9 @@ GeneralApi::getSpeedtestFiles(
     if (statusCode == boost::beast::http::status(429)) {
         throw GeneralApiException(statusCode, "Too Many Requests", responseBody);
     }
+    if (statusCode == boost::beast::http::status(500)) {
+        throw GeneralApiException(statusCode, "Internal Server Error", responseBody);
+    }
     throw GeneralApiException(statusCode, "Unexpected HTTP status code", responseBody);
 }
 
@@ -1758,6 +1761,9 @@ GeneralApi::getUpStatus(
     }
     if (statusCode == boost::beast::http::status(429)) {
         throw GeneralApiException(statusCode, "Too Many Requests", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(500)) {
+        throw GeneralApiException(statusCode, "Internal Server Error", responseBody);
     }
     if (statusCode == boost::beast::http::status(502)) {
         throw GeneralApiException(statusCode, "Bad Gateway", responseBody);

@@ -38,7 +38,6 @@
 #include "../model/ControlQueuedDownload.h"
 #include "../model/ControlQueuedDownloadsResponse.h"
 #include "../model/GetQueuedDownloadsResponse.h"
-#include "../model/HTTPValidationError.h"
 #include <string>
 
 namespace torbox {

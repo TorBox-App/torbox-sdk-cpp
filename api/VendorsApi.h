@@ -38,7 +38,6 @@
 #include "../model/GetVendorAccountResponse.h"
 #include "../model/GetVendorUserResponse.h"
 #include "../model/GetVendorUsersResponse.h"
-#include "../model/HTTPValidationError.h"
 #include "../model/RefreshVendorUsersResponse.h"
 #include "../model/RegisterVendorResponse.h"
 #include "../model/RegisterVendorUserResponse.h"
