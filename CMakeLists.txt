@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(torbox-sdk VERSION 9.4.2026120901 LANGUAGES CXX)
+project(torbox-sdk VERSION 9.4.2026121401 LANGUAGES CXX)
 
 include(GNUInstallDirs)
 
@@ -157,14 +157,22 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/CreateTorrentResponse.h
     model/CreateTorrentResponse_data.cpp
     model/CreateTorrentResponse_data.h
+    model/CreateTorrentResponse_data_details.cpp
+    model/CreateTorrentResponse_data_details.h
+    model/CreateTorrentResponse_data_details_files_inner.cpp
+    model/CreateTorrentResponse_data_details_files_inner.h
     model/CreateUsenetDownloadResponse.cpp
     model/CreateUsenetDownloadResponse.h
     model/CreateUsenetDownloadResponse_data.cpp
     model/CreateUsenetDownloadResponse_data.h
+    model/CreateUsenetDownloadResponse_data_details.cpp
+    model/CreateUsenetDownloadResponse_data_details.h
     model/CreateWebDownloadResponse.cpp
     model/CreateWebDownloadResponse.h
     model/CreateWebDownloadResponse_data.cpp
     model/CreateWebDownloadResponse_data.h
+    model/CreateWebDownloadResponse_data_details.cpp
+    model/CreateWebDownloadResponse_data_details.h
     model/DeleteAccountResponse.cpp
     model/DeleteAccountResponse.h
     model/DeleteAccountSchema.cpp
@@ -177,6 +185,12 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/DeleteAssistantConversationsResponse_data.h
     model/DeviceTokenSchema.cpp
     model/DeviceTokenSchema.h
+    model/DownloadReportQuery.cpp
+    model/DownloadReportQuery.h
+    model/DownloadReportReason.cpp
+    model/DownloadReportReason.h
+    model/DownloadReportType.cpp
+    model/DownloadReportType.h
     model/EditRssFeedResponse.cpp
     model/EditRssFeedResponse.h
     model/EditTag.cpp
@@ -307,6 +321,10 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/GetTorrentListResponseDataInner.h
     model/GetTorrentListResponseDataInner_files_inner.cpp
     model/GetTorrentListResponseDataInner_files_inner.h
+    model/GetTorrentResponse.cpp
+    model/GetTorrentResponse.h
+    model/GetTorrentResponse_data.cpp
+    model/GetTorrentResponse_data.h
     model/GetTransactionsResponse.cpp
     model/GetTransactionsResponse.h
     model/GetTransactionsResponse_data_inner.cpp
@@ -317,6 +335,10 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/GetUsenetCachedAvailabilityBatchResponse.h
     model/GetUsenetCachedAvailabilityResponse.cpp
     model/GetUsenetCachedAvailabilityResponse.h
+    model/GetUsenetDownloadResponse.cpp
+    model/GetUsenetDownloadResponse.h
+    model/GetUsenetDownloadResponse_data.cpp
+    model/GetUsenetDownloadResponse_data.h
     model/GetUsenetListResponse.cpp
     model/GetUsenetListResponse.h
     model/GetUsenetListResponseDataInner.cpp
@@ -361,6 +383,10 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/GetWebDownloadListResponse.h
     model/GetWebDownloadListResponseDataInner.cpp
     model/GetWebDownloadListResponseDataInner.h
+    model/GetWebDownloadResponse.cpp
+    model/GetWebDownloadResponse.h
+    model/GetWebDownloadResponse_data.cpp
+    model/GetWebDownloadResponse_data.h
     model/LinkDiscordRolesResponse.cpp
     model/LinkDiscordRolesResponse.h
     model/LinkedRolesData.cpp
@@ -403,6 +429,8 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/RegisterVendorUserResponse_data.h
     model/RemoveVendorUserResponse.cpp
     model/RemoveVendorUserResponse.h
+    model/ReportDownloadResponse.cpp
+    model/ReportDownloadResponse.h
     model/RequestDownloadBatch.cpp
     model/RequestDownloadBatch.h
     model/RequestTorrentDownloadLinkResponse.cpp
@@ -501,6 +529,8 @@ target_sources(${PROJECT_NAME} PRIVATE
     model/schema_ir.generated.chunk2.cpp
     model/schema_ir.generated.chunk3.cpp
     model/schema_ir.generated.chunk4.cpp
+    model/schema_ir.generated.chunk5.cpp
+    model/schema_ir.generated.chunk6.cpp
     model/Oas31SchemaRegistry.h
 )
 

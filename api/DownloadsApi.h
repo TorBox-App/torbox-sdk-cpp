@@ -35,7 +35,9 @@
 #include "../model/ValidationTypes.h"
 
 #include "../model/ApiError.h"
+#include "../model/DownloadReportQuery.h"
 #include "../model/GetDownloadListResponse.h"
+#include "../model/ReportDownloadResponse.h"
 #include "../model/SearchDownloadsResponse.h"
 #include <string>
 #include <vector>
@@ -85,6 +87,16 @@ public:
     virtual std::shared_ptr<GetDownloadListResponse>
     getDownloadList(
         const boost::optional<bool>& bypassCache, const boost::optional<std::int64_t>& offset, const boost::optional<std::int64_t>& limit, const boost::optional<bool>& files, const boost::optional<bool>& active, const boost::optional<bool>& cached, const boost::optional<bool>& airlocked, const boost::optional<bool>& hasTags, const boost::optional<std::vector<std::string>>& tag, const boost::optional<std::string>& tagMatch, const boost::optional<std::vector<std::string>>& downloadState, const boost::optional<std::vector<std::string>>& progress, const boost::optional<std::vector<std::string>>& downloadSpeed, const boost::optional<std::vector<std::string>>& eta, const boost::optional<std::vector<std::string>>& size, const boost::optional<std::vector<std::string>>& type, const boost::optional<std::vector<std::int64_t>>& torrentId, const boost::optional<std::vector<std::int64_t>>& usenetId, const boost::optional<std::vector<std::int64_t>>& webdlId);
+
+    /// <summary>
+    /// Report Download
+    /// </summary>
+    /// <remarks>
+    /// ### Overview\n\nReports one of the user&#39;s downloads to the TorBox Safety team, for example because it contains malware, is missing files or does not work. The download is named by its &#x60;id&#x60; and &#x60;type&#x60;, and must belong to the user: an ID that does not exist, or that belongs to another user, returns a 404 &#x60;ITEM_NOT_FOUND&#x60;.\n\nA user can have one open report per download. While an earlier report of the same download by the same user is still pending, another report returns a 409 &#x60;DUPLICATE_ITEM&#x60; and nothing is saved, whatever its reason. Once the TorBox Safety team has approved or rejected that report, the download can be reported again.\n\n### Reasons\n\n&#x60;reason&#x60; must be one of:\n\n- &#x60;not_working&#x60;\n\n- &#x60;malware&#x60;\n\n- &#x60;copyright&#x60;\n\n- &#x60;slow_download&#x60;\n\n- &#x60;illicit_content&#x60;\n\n- &#x60;missing_files&#x60;\n\n&#x60;reason&#x60; and &#x60;type&#x60; ignore case. Any other value, or a &#x60;comment&#x60; longer than 500 characters, returns a 422 &#x60;VALIDATION_ERROR&#x60;, with each problem in &#x60;data&#x60;.\n\n### Authorization\n\nRequires an API key using the Authorization Bearer Header.\n
+    /// </remarks>
+    virtual std::shared_ptr<ReportDownloadResponse>
+    reportDownload(
+        const std::shared_ptr<DownloadReportQuery>& downloadReportQuery);
 
     /// <summary>
     /// Search Downloads

@@ -16,13 +16,17 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg);
 SchemaIndex schemaNodeForChunk3(std::string const& id);
 void appendSchemaRegistryChunk4(SchemaResourceRegistry& reg);
 SchemaIndex schemaNodeForChunk4(std::string const& id);
+void appendSchemaRegistryChunk5(SchemaResourceRegistry& reg);
+SchemaIndex schemaNodeForChunk5(std::string const& id);
+void appendSchemaRegistryChunk6(SchemaResourceRegistry& reg);
+SchemaIndex schemaNodeForChunk6(std::string const& id);
 } // namespace detail
 
 namespace {
 
 SchemaResourceRegistry buildRegistry() {
     SchemaResourceRegistry reg;
-    reg.nodes.reserve(2544);
+    reg.nodes.reserve(3143);
     SchemaResource res;
     res.baseUri = "urn:openapi-generator:cpp-boost-beast:schema";
     res.dialect = "https://spec.openapis.org/oas/3.1/dialect/2024-11-10";
@@ -33,6 +37,8 @@ SchemaResourceRegistry buildRegistry() {
     detail::appendSchemaRegistryChunk2(reg);
     detail::appendSchemaRegistryChunk3(reg);
     detail::appendSchemaRegistryChunk4(reg);
+    detail::appendSchemaRegistryChunk5(reg);
+    detail::appendSchemaRegistryChunk6(reg);
     reg.dynamicAnchorTables.resize(1);
 
     return reg;
@@ -61,6 +67,10 @@ SchemaIndex schemaNodeFor(std::string const& id) {
     index = detail::schemaNodeForChunk3(id);
     if (index != kNoSchema) return index;
     index = detail::schemaNodeForChunk4(id);
+    if (index != kNoSchema) return index;
+    index = detail::schemaNodeForChunk5(id);
+    if (index != kNoSchema) return index;
+    index = detail::schemaNodeForChunk6(id);
     if (index != kNoSchema) return index;
     return kNoSchema;
 }

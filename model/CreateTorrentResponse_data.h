@@ -19,6 +19,7 @@
 #ifndef TORBOX_MODEL_CreateTorrentResponse_data_MODEL_H_
 #define TORBOX_MODEL_CreateTorrentResponse_data_MODEL_H_
 
+#include "CreateTorrentResponse_data_details.h"
 #include <string>
 #include <vector>
 #include <memory>
@@ -69,6 +70,12 @@ public:
     /// <summary>
     /// 
     /// </summary>
+    CreateTorrentResponse_data_details getDetails() const;
+    void setDetails(CreateTorrentResponse_data_details value);
+
+    /// <summary>
+    /// 
+    /// </summary>
     std::string getName() const;
     void setName(std::string value);
 
@@ -94,6 +101,8 @@ protected:
     bool m_Torrent_idIsSet = false;
     std::string m_Auth_id = "";
     bool m_Auth_idIsSet = false;
+    CreateTorrentResponse_data_details m_Details;
+    bool m_DetailsIsSet = false;
     std::string m_Name = "";
     bool m_NameIsSet = false;
     std::int64_t m_Queued_id = 0L;

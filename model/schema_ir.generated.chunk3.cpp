@@ -17,34 +17,2019 @@ namespace {
 
 void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
 
+    { // node 1347
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2026;
+        n.sourceName = "RequestWebDownloadLinksGetResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/RequestWebDownloadLinksGetResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksGetResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1348
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "RequestWebDownloadLinksGetResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/RequestWebDownloadLinksGetResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksGetResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1349
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "RequestWebDownloadLinksGetResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/RequestWebDownloadLinksGetResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksGetResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1350
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "RequestWebDownloadLinksGetResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/RequestWebDownloadLinksGetResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksGetResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1351
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2027;
+        n.sourceName = "RequestWebDownloadLinksPostResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/RequestWebDownloadLinksPostResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksPostResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1352
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "RequestWebDownloadLinksPostResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/RequestWebDownloadLinksPostResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksPostResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1353
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "RequestWebDownloadLinksPostResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/RequestWebDownloadLinksPostResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksPostResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1354
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "RequestWebDownloadLinksPostResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/RequestWebDownloadLinksPostResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksPostResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1355
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3024);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "connections"; b.node = 2028; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "host"; b.node = 2029; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "password"; b.node = 2030; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "port"; b.node = 2031; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "ssl"; b.node = 2032; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "username"; b.node = 2033; n.properties.push_back(std::move(b)); }
+        n.sourceName = "ResetNewsServerAccountPasswordResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1356
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "ResetNewsServerAccountPasswordResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1357
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "ResetNewsServerAccountPasswordResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1358
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "ResetNewsServerAccountPasswordResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1359
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2034;
+        n.sourceName = "SearchDownloadsResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1360
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "SearchDownloadsResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1361
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "SearchDownloadsResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1362
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "SearchDownloadsResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1363
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop1";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/active";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/active";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1364
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop2";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/airlocked";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/airlocked";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1365
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop3";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/cached";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/cached";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1366
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop4";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/cached_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/cached_at";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1367
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop5";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/created_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/created_at";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1368
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop6";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/download_speed";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/download_speed";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1369
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop7";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/download_state";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/download_state";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1370
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop8";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/download_type";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/download_type";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1371
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop9";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/eta";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/eta";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1372
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop10";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/hash";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1373
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop11";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/id";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1374
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop12";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/magnet";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/magnet";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1375
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop13";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/name";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1376
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop14";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/peers";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/peers";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1377
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop15";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/private";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/private";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1378
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop16";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/progress";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/progress";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1379
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop17";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/ratio";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/ratio";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1380
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop18";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/seed_torrent";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/seed_torrent";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1381
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop19";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/seeds";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/seeds";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1382
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop20";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/size";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/size";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1383
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2035;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop21";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/tags";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/tags";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1384
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop22";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/updated_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/updated_at";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1385
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop23";
+        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/upload_speed";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/upload_speed";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1386
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.sourceName = "SendTestNotificationResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/SendTestNotificationResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SendTestNotificationResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1387
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "SendTestNotificationResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/SendTestNotificationResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SendTestNotificationResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1388
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "SendTestNotificationResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/SendTestNotificationResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SendTestNotificationResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1389
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "SendTestNotificationResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/SendTestNotificationResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SendTestNotificationResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1390
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3134);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "code"; b.node = 2036; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "device_code"; b.node = 2037; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "expires_at"; b.node = 2038; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "expires_in"; b.node = 2039; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "friendly_verification_url"; b.node = 2040; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "interval"; b.node = 2041; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "verification_url"; b.node = 2042; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "verification_url_complete"; b.node = 2043; n.properties.push_back(std::move(b)); }
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1391
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1392
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1393
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1394
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_data_component_prop1";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/code";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/code";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1395
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_data_component_prop2";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/device_code";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/device_code";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1396
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_data_component_prop3";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/expires_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/expires_at";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1397
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_data_component_prop4";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/expires_in";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/expires_in";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1398
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_data_component_prop5";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/friendly_verification_url";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/friendly_verification_url";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1399
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_data_component_prop6";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/interval";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/interval";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1400
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_data_component_prop7";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/verification_url";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/verification_url";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1401
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_data_component_prop8";
+        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/verification_url_complete";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse_data/properties/verification_url_complete";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1402
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.sourceName = "UnregisterOauthLinkResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/UnregisterOauthLinkResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UnregisterOauthLinkResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1403
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "UnregisterOauthLinkResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/UnregisterOauthLinkResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UnregisterOauthLinkResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1404
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "UnregisterOauthLinkResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/UnregisterOauthLinkResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UnregisterOauthLinkResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1405
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "UnregisterOauthLinkResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/UnregisterOauthLinkResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UnregisterOauthLinkResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1406
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3085);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "account_type"; b.node = 2044; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "can_generate_vouchers"; b.node = 2045; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "can_register_new"; b.node = 2046; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2047; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "current_users"; b.node = 2048; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "paid_until"; b.node = 2049; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "plan"; b.node = 2050; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "updated_at"; b.node = 2051; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "users_allowed"; b.node = 2052; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "vendor_email"; b.node = 2053; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "vendor_id"; b.node = 2054; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "vendor_name"; b.node = 2055; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "vendor_status"; b.node = 2056; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "vendor_token"; b.node = 2057; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "vendor_url"; b.node = 2058; n.properties.push_back(std::move(b)); }
+        n.sourceName = "UpdateVendorAccountResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1407
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "UpdateVendorAccountResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1408
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "UpdateVendorAccountResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1409
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "UpdateVendorAccountResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1410
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3140);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "job_id"; b.node = 2059; n.properties.push_back(std::move(b)); }
+        n.sourceName = "UploadTo1fichierResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/UploadTo1fichierResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadTo1fichierResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1411
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "UploadTo1fichierResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/UploadTo1fichierResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadTo1fichierResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1412
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "UploadTo1fichierResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/UploadTo1fichierResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadTo1fichierResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1413
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "UploadTo1fichierResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/UploadTo1fichierResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadTo1fichierResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1414
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3140);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "job_id"; b.node = 2060; n.properties.push_back(std::move(b)); }
+        n.sourceName = "UploadToGofileResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/UploadToGofileResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToGofileResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1415
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "UploadToGofileResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/UploadToGofileResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToGofileResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1416
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "UploadToGofileResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/UploadToGofileResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToGofileResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1417
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "UploadToGofileResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/UploadToGofileResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToGofileResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1418
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3140);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "job_id"; b.node = 2061; n.properties.push_back(std::move(b)); }
+        n.sourceName = "UploadToGoogleDriveResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/UploadToGoogleDriveResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToGoogleDriveResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1419
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "UploadToGoogleDriveResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/UploadToGoogleDriveResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToGoogleDriveResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1420
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "UploadToGoogleDriveResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/UploadToGoogleDriveResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToGoogleDriveResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1421
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "UploadToGoogleDriveResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/UploadToGoogleDriveResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToGoogleDriveResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1422
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "UploadToGoogleDriveResponse_data_component_prop1";
+        n.schemaPath = "#/components/schemas/UploadToGoogleDriveResponse_data/properties/job_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToGoogleDriveResponse_data/properties/job_id";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1423
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3140);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "job_id"; b.node = 2062; n.properties.push_back(std::move(b)); }
+        n.sourceName = "UploadToOnedriveResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/UploadToOnedriveResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToOnedriveResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1424
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "UploadToOnedriveResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/UploadToOnedriveResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToOnedriveResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1425
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "UploadToOnedriveResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/UploadToOnedriveResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToOnedriveResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1426
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "UploadToOnedriveResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/UploadToOnedriveResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToOnedriveResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1427
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3140);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "job_id"; b.node = 2063; n.properties.push_back(std::move(b)); }
+        n.sourceName = "UploadToPixeldrainResponse_component_prop1";
+        n.schemaPath = "#/components/schemas/UploadToPixeldrainResponse/properties/data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToPixeldrainResponse/properties/data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1428
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "UploadToPixeldrainResponse_component_prop2";
+        n.schemaPath = "#/components/schemas/UploadToPixeldrainResponse/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToPixeldrainResponse/properties/detail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1429
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "UploadToPixeldrainResponse_component_prop3";
+        n.schemaPath = "#/components/schemas/UploadToPixeldrainResponse/properties/error";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToPixeldrainResponse/properties/error";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1430
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "UploadToPixeldrainResponse_component_prop4";
+        n.schemaPath = "#/components/schemas/UploadToPixeldrainResponse/properties/success";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToPixeldrainResponse/properties/success";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1431
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "BaseSettingsModel_component_prop27_items1";
+        n.schemaPath = "#/components/schemas/BaseSettingsModel/properties/stremio_cache/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/BaseSettingsModel/properties/stremio_cache/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1432
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "BaseSettingsModel_component_prop31_items1";
+        n.schemaPath = "#/components/schemas/BaseSettingsModel/properties/stremio_language/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/BaseSettingsModel/properties/stremio_language/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1433
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "BaseSettingsModel_component_prop36_items1";
+        n.schemaPath = "#/components/schemas/BaseSettingsModel/properties/stremio_quality/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/BaseSettingsModel/properties/stremio_quality/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1434
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "BaseSettingsModel_component_prop37_items1";
+        n.schemaPath = "#/components/schemas/BaseSettingsModel/properties/stremio_resolution/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/BaseSettingsModel/properties/stremio_resolution/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1435
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "BaseSettingsModel_component_prop47_items1";
+        n.schemaPath = "#/components/schemas/BaseSettingsModel/properties/subscribed_email_segments/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/BaseSettingsModel/properties/subscribed_email_segments/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1436
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        setExact(n.maxLength, n.hasMaxLength, "32");
+        n.sourceName = "ChatRequest_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/ChatRequest/properties/blocks/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ChatRequest/properties/blocks/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1437
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2954);
+        n.sourceName = "ChatRequest_component_prop2_items1";
+        n.schemaPath = "#/components/schemas/ChatRequest/properties/files/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ChatRequest/properties/files/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1438
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CheckCached_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/CheckCached/properties/hashes/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CheckCached/properties/hashes/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1439
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateStreamResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/audio_index";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/audio_index";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1440
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/auth_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/auth_id";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1441
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/created_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/created_at";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1442
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/domain";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/domain";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1443
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateStreamResponse_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/file_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/file_id";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1444
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/hash";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1445
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop7";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/hls_url";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/hls_url";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1446
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateStreamResponse_component_prop1_prop8";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/id";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1447
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2973);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "end_time"; b.node = 2064; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "start_time"; b.node = 2065; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2066; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateStreamResponse_component_prop1_prop9";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/intro_information";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/intro_information";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1448
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop10";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/is_transcoding";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/is_transcoding";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1449
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2974);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "audios"; b.node = 2067; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "chapters"; b.node = 2068; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "subtitles"; b.node = 2069; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "thumbnail"; b.node = 2070; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "video"; b.node = 2071; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateStreamResponse_component_prop1_prop11";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/metadata";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/metadata";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1450
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop12";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/mimetype";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/mimetype";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1451
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop13";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/name";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1452
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop14";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/needs_transcoding";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/needs_transcoding";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1453
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop15";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/open_subtitles_hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/open_subtitles_hash";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1454
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop16";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/presigned_token";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/presigned_token";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1455
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop17";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/region";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/region";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1456
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateStreamResponse_component_prop1_prop18";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/resolution_index";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/resolution_index";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1457
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop19";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/s3_path";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/s3_path";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1458
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop20";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/scrobbling_enabled";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/scrobbling_enabled";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1459
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2977);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "actors"; b.node = 2072; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "backdrop"; b.node = 2073; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "characters"; b.node = 2074; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "contentRating"; b.node = 2075; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "description"; b.node = 2076; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "episodesNumber"; b.node = 2077; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "genres"; b.node = 2078; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "globalID"; b.node = 2079; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2080; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "image"; b.node = 2081; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "isAdult"; b.node = 2082; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "keywords"; b.node = 2083; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "languages"; b.node = 2084; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "link"; b.node = 2085; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "mediaType"; b.node = 2086; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "rating"; b.node = 2087; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "releaseYears"; b.node = 2088; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "releasedDate"; b.node = 2089; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "runtime"; b.node = 2090; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2091; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "titles"; b.node = 2092; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "titles_full"; b.node = 2093; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "trailer"; b.node = 2094; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "type"; b.node = 2095; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateStreamResponse_component_prop1_prop21";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1460
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop22";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/short_name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/short_name";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1461
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateStreamResponse_component_prop1_prop23";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/size";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/size";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1462
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateStreamResponse_component_prop1_prop24";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/subtitle_index";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/subtitle_index";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1463
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop25";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/type";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/type";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1464
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop26";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/user_token";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/user_token";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1465
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_component_prop1_prop27";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/webdav_url";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/webdav_url";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1466
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "CreateStreamResponse_data_component_prop9_prop1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/intro_information/properties/end_time";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/intro_information/properties/end_time";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1467
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "CreateStreamResponse_data_component_prop9_prop2";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/intro_information/properties/start_time";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/intro_information/properties/start_time";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1468
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop9_prop3";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/intro_information/properties/title";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/intro_information/properties/title";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1469
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2096;
+        n.sourceName = "CreateStreamResponse_data_component_prop11_prop1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/audios";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/audios";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1470
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop11_prop2";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/chapters";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/chapters";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1471
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2097;
+        n.sourceName = "CreateStreamResponse_data_component_prop11_prop3";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/subtitles";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/subtitles";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1472
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop11_prop4";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/thumbnail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/thumbnail";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1473
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2976);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "bitrate"; b.node = 2098; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec"; b.node = 2099; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec_type"; b.node = 2100; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "duration"; b.node = 2101; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_name"; b.node = 2102; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "frame_rate"; b.node = 2103; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "height"; b.node = 2104; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "index"; b.node = 2105; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2106; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "pixel_format"; b.node = 2107; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2108; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2109; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title_data"; b.node = 2110; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_chunks"; b.node = 2111; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "width"; b.node = 2112; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1474
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2113;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/actors";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/actors";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1475
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop2";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/backdrop";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/backdrop";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1476
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2114;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop3";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/characters";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/characters";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1477
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop4";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/contentRating";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/contentRating";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1478
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop5";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/description";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/description";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1479
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop6";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/episodesNumber";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/episodesNumber";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1480
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2115;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop7";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/genres";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/genres";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1481
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop8";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/globalID";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/globalID";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1482
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop9";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/id";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1483
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop10";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/image";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/image";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1484
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 2u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop11";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/isAdult";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/isAdult";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1485
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2116;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop12";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/keywords";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/keywords";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1486
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2117;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop13";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/languages";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/languages";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1487
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop14";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/link";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/link";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1488
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop15";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/mediaType";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/mediaType";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1489
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop16";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/rating";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/rating";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1490
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop17";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/releaseYears";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/releaseYears";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1491
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop18";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/releasedDate";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/releasedDate";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1492
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop19";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/runtime";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/runtime";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1493
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop20";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/title";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/title";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1494
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2118;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop21";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/titles";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/titles";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1495
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 16u;
+        n.items = 2119;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop22";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/titles_full";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/titles_full";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1496
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 32u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop23";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/trailer";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/trailer";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1497
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_component_prop21_prop24";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/type";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/type";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1498
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2975);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "channel_layout"; b.node = 2120; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "channels"; b.node = 2121; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec"; b.node = 2122; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec_type"; b.node = 2123; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "default"; b.node = 2124; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "index"; b.node = 2125; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "language"; b.node = 2126; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "language_full"; b.node = 2127; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "sample_rate"; b.node = 2128; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2129; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1499
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop3_items1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/subtitles/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/subtitles/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1500
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/bitrate";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/bitrate";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1501
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop2";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/codec";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/codec";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1502
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop3";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/codec_type";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/codec_type";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1503
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop4";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/duration";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/duration";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1504
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop5";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/file_name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/file_name";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1505
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop6";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/frame_rate";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/frame_rate";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1506
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 4u;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop7";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/height";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/height";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1507
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop8";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/index";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/index";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1508
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop9";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/opensubtitles_hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/opensubtitles_hash";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1509
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop10";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/pixel_format";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/pixel_format";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1510
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop11";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/size";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/size";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1511
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop12";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/title";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/title";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1512
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 32u;
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop13";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/title_data";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/title_data";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1513
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop14";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/total_chunks";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/total_chunks";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1514
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateStreamResponse_data_metadata_component_prop5_prop15";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/width";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/video/properties/width";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1515
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_search_metadata_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_search_metadata/properties/actors/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_search_metadata/properties/actors/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1516
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_search_metadata_component_prop3_items1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_search_metadata/properties/characters/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_search_metadata/properties/characters/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1517
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_search_metadata_component_prop7_items1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_search_metadata/properties/genres/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_search_metadata/properties/genres/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1518
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_search_metadata_component_prop12_items1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_search_metadata/properties/keywords/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_search_metadata/properties/keywords/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1519
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_search_metadata_component_prop13_items1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_search_metadata/properties/languages/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_search_metadata/properties/languages/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1520
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateStreamResponse_data_search_metadata_component_prop21_items1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_search_metadata/properties/titles/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_search_metadata/properties/titles/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1521
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2978);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "language"; b.node = 2130; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2131; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateStreamResponse_data_search_metadata_component_prop22_items1";
+        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_search_metadata/properties/titles_full/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_search_metadata/properties/titles_full/items";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1522
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateTorrentResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse/properties/data/properties/auth_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse/properties/data/properties/auth_id";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1523
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2981);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "active"; b.node = 2132; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "auth_id"; b.node = 2133; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached"; b.node = 2134; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached_at"; b.node = 2135; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2136; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_finished"; b.node = 2137; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_present"; b.node = 2138; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_state"; b.node = 2139; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "files"; b.node = 2140; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2141; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2142; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2143; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "progress"; b.node = 2144; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2145; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "tags"; b.node = 2146; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "updated_at"; b.node = 2147; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateTorrentResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse/properties/data/properties/details";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse/properties/data/properties/details";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1524
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateTorrentResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse/properties/data/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse/properties/data/properties/hash";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1525
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 8u;
+        n.sourceName = "CreateTorrentResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse/properties/data/properties/name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse/properties/data/properties/name";
+        reg.nodes.push_back(std::move(n));
+    }
+
+    { // node 1526
+        SchemaNode n;
+        n.resourceIdentity = 0;
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateTorrentResponse_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse/properties/data/properties/queued_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse/properties/data/properties/queued_id";
+        reg.nodes.push_back(std::move(n));
+    }
+
     { // node 1527
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
         n.annFormat = "\"int64\"";
-        n.sourceName = "GetUserDataResponse_component_prop1_prop24";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/vendor_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/vendor_id";
+        n.sourceName = "CreateTorrentResponse_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse/properties/data/properties/torrent_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse/properties/data/properties/torrent_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1528
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop25";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/web_downloads_downloaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/web_downloads_downloaded";
+        n.typeFlags = 2u;
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop1";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/active";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/active";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1529
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop1";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/allow_zipped";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/allow_zipped";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop2";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/auth_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/auth_id";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -52,9 +2037,9 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop2";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/append_filename_to_links";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/append_filename_to_links";
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop3";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/cached";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/cached";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -62,45 +2047,30 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop3";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/cdn_selection";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/cdn_selection";
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop4";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/cached_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/cached_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1532
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2481);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "active"; b.node = 2083; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "borrowed"; b.node = 2084; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "cached"; b.node = 2085; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "download_ready"; b.node = 2086; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "downloading"; b.node = 2087; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "inactive"; b.node = 2088; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "private"; b.node = 2089; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "processing"; b.node = 2090; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "queued"; b.node = 2091; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "torrents"; b.node = 2092; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "uncached"; b.node = 2093; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "uploading"; b.node = 2094; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "usenet_downloads"; b.node = 2095; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "web_downloads"; b.node = 2096; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop4";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/dashboard_filter";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/dashboard_filter";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop5";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/created_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/created_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1533
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop5";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/dashboard_sort";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/dashboard_sort";
+        n.typeFlags = 2u;
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop6";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/download_finished";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/download_finished";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -108,9 +2078,9 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop6";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/disable_ai";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/disable_ai";
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop7";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/download_present";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/download_present";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -118,39 +2088,41 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop7";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/discord_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/discord_id";
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop8";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/download_state";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/download_state";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1536
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop8";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/discord_notifications";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/discord_notifications";
+        n.typeFlags = 16u;
+        n.items = 2148;
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop9";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/files";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/files";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1537
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop9";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/download_speed_in_tab";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/download_speed_in_tab";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop10";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/hash";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1538
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop10";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/email_notifications";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/email_notifications";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop11";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/id";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -158,39 +2130,41 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop11";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/gofile_api_key";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/gofile_api_key";
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop12";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/name";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1540
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop12";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/gofile_folder_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/gofile_folder_id";
+        n.typeFlags = 4u;
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop13";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/progress";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/progress";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1541
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop13";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/google_drive_folder_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/google_drive_folder_id";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop14";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/size";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/size";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1542
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop14";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/jdownloader_notifications";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/jdownloader_notifications";
+        n.typeFlags = 16u;
+        n.items = 2149;
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop15";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/tags";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/tags";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -198,29 +2172,42 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop15";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/mega_email";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/mega_email";
+        n.sourceName = "CreateTorrentResponse_data_component_prop2_prop16";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data/properties/details/properties/updated_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data/properties/details/properties/updated_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1544
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop16";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/mega_password";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/mega_password";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2982);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "absolute_path"; b.node = 2150; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2151; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2152; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "infected"; b.node = 2153; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "md5"; b.node = 2154; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "mimetype"; b.node = 2155; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2156; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2157; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "s3_path"; b.node = 2158; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "short_name"; b.node = 2159; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2160; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "zipped"; b.node = 2161; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateTorrentResponse_data_details_component_prop9_items1";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data_details/properties/files/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data_details/properties/files/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1545
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop17";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/mobile_notifications";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/mobile_notifications";
+        n.sourceName = "CreateTorrentResponse_data_details_component_prop15_items1";
+        n.schemaPath = "#/components/schemas/CreateTorrentResponse_data_details/properties/tags/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateTorrentResponse_data_details/properties/tags/items";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -228,19 +2215,38 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop18";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/onedrive_save_path";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/onedrive_save_path";
+        n.sourceName = "CreateUsenetDownloadResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse/properties/data/properties/auth_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse/properties/data/properties/auth_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1547
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop19";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/onefichier_api_key";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/onefichier_api_key";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2985);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "active"; b.node = 2162; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "auth_id"; b.node = 2163; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached"; b.node = 2164; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached_at"; b.node = 2165; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2166; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_finished"; b.node = 2167; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_id"; b.node = 2168; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_present"; b.node = 2169; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_state"; b.node = 2170; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "files"; b.node = 2171; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2172; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2173; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2174; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "progress"; b.node = 2175; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2176; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "tags"; b.node = 2177; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "updated_at"; b.node = 2178; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateUsenetDownloadResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse/properties/data/properties/details";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse/properties/data/properties/details";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -248,69 +2254,71 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop20";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/onefichier_folder_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/onefichier_folder_id";
+        n.sourceName = "CreateUsenetDownloadResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse/properties/data/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse/properties/data/properties/hash";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1549
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop21";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/patreon_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/patreon_id";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateUsenetDownloadResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse/properties/data/properties/usenetdownload_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse/properties/data/properties/usenetdownload_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1550
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop22";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/pixeldrain_api_key";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/pixeldrain_api_key";
+        n.typeFlags = 2u;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop1";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/active";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/active";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1551
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop23";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/rss_notifications";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/rss_notifications";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop2";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/auth_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/auth_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1552
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop24";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/seed_torrents";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/seed_torrents";
+        n.typeFlags = 2u;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop3";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/cached";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/cached";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1553
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop25";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/show_tracker_in_torrent";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/show_tracker_in_torrent";
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop4";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/cached_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/cached_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1554
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop26";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_allow_adult";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_allow_adult";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop5";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/created_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/created_at";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -318,20 +2326,19 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop27";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_allow_zipped";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_allow_zipped";
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop6";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/download_finished";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/download_finished";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1556
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2097;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop28";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_cache";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_cache";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop7";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/download_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/download_id";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -339,82 +2346,82 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop29";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_disable_filtered_note";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_disable_filtered_note";
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop8";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/download_present";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/download_present";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1558
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop30";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_disable_your_media_streams";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_disable_your_media_streams";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop9";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/download_state";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/download_state";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1559
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop31";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_emoji_in_description";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_emoji_in_description";
+        n.typeFlags = 16u;
+        n.items = 2179;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop10";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/files";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/files";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1560
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2098;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop32";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_language";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_language";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop11";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/hash";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1561
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop33";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_legacy_your_media";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_legacy_your_media";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop12";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1562
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop34";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_limit_per_resolution_torrent";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_limit_per_resolution_torrent";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop13";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/name";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1563
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop35";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_limit_per_resolution_usenet";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_limit_per_resolution_usenet";
+        n.typeFlags = 4u;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop14";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/progress";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/progress";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1564
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop36";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_only_your_media_streams";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_only_your_media_streams";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop15";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/size";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/size";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -422,63 +2429,92 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2099;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop37";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_quality";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_quality";
+        n.items = 2180;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop16";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/tags";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/tags";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1566
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2100;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop38";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_resolution";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_resolution";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateUsenetDownloadResponse_data_component_prop2_prop17";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/updated_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data/properties/details/properties/updated_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1567
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop39";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_result_sort";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_result_sort";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2982);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "absolute_path"; b.node = 2181; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2182; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2183; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "infected"; b.node = 2184; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "md5"; b.node = 2185; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "mimetype"; b.node = 2186; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2187; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2188; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "s3_path"; b.node = 2189; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "short_name"; b.node = 2190; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2191; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "zipped"; b.node = 2192; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateUsenetDownloadResponse_data_details_component_prop10_items1";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data_details/properties/files/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data_details/properties/files/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1568
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop40";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_seed_torrents";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_seed_torrents";
+        n.sourceName = "CreateUsenetDownloadResponse_data_details_component_prop16_items1";
+        n.schemaPath = "#/components/schemas/CreateUsenetDownloadResponse_data_details/properties/tags/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateUsenetDownloadResponse_data_details/properties/tags/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1569
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop41";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_size_lower";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_size_lower";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateWebDownloadResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse/properties/data/properties/auth_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse/properties/data/properties/auth_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1570
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop42";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_size_upper";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_size_upper";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2988);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "active"; b.node = 2193; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "auth_id"; b.node = 2194; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached"; b.node = 2195; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached_at"; b.node = 2196; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2197; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_finished"; b.node = 2198; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_present"; b.node = 2199; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_state"; b.node = 2200; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "files"; b.node = 2201; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2202; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2203; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2204; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "original_url"; b.node = 2205; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "progress"; b.node = 2206; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2207; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "tags"; b.node = 2208; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "updated_at"; b.node = 2209; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateWebDownloadResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse/properties/data/properties/details";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse/properties/data/properties/details";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -486,39 +2522,40 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop43";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_sort";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_sort";
+        n.sourceName = "CreateWebDownloadResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse/properties/data/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse/properties/data/properties/hash";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1572
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop44";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_torrent_seeders_cutoff";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_torrent_seeders_cutoff";
+        n.sourceName = "CreateWebDownloadResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse/properties/data/properties/jdownloader_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse/properties/data/properties/jdownloader_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1573
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop45";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_use_custom_search_engines";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_use_custom_search_engines";
+        n.typeFlags = 16u;
+        n.items = 2210;
+        n.sourceName = "CreateWebDownloadResponse_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse/properties/data/properties/link_list";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse/properties/data/properties/link_list";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1574
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop46";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_wait_for_download_torrent";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_wait_for_download_torrent";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateWebDownloadResponse_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse/properties/data/properties/webdownload_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse/properties/data/properties/webdownload_id";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -526,50 +2563,50 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop47";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_wait_for_download_usenet";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/stremio_wait_for_download_usenet";
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop1";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/active";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/active";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1576
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2101;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop48";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/subscribed_email_segments";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/subscribed_email_segments";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop2";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/auth_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/auth_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1577
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop49";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/telegram_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/telegram_id";
+        n.typeFlags = 2u;
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop3";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/cached";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/cached";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1578
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop50";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/telegram_notifications";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/telegram_notifications";
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop4";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/cached_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/cached_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1579
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop51";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_notifications";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_notifications";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop5";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/created_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/created_at";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -577,9 +2614,9 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop52";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_always_skip_intro";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_always_skip_intro";
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop6";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/download_finished";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/download_finished";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -587,9 +2624,9 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop53";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_always_transcode";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_always_transcode";
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop7";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/download_present";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/download_present";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -597,39 +2634,41 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop54";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_audio_preferred_language";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_audio_preferred_language";
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop8";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/download_state";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/download_state";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1583
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop55";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_disable_next_up_dialogue";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_disable_next_up_dialogue";
+        n.typeFlags = 16u;
+        n.items = 2211;
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop9";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/files";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/files";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1584
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop56";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_disable_prestream_selector";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_disable_prestream_selector";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop10";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/hash";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1585
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop57";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_enable_scrobbling";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_enable_scrobbling";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop11";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/id";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -637,49 +2676,51 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop58";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_subtitle_preferred_language";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/web_player_subtitle_preferred_language";
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop12";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/name";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1587
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop59";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/webdav_flatten";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/webdav_flatten";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop13";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/original_url";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/original_url";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1588
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop60";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/webdav_use_folder_view";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/webdav_use_folder_view";
+        n.typeFlags = 4u;
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop14";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/progress";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/progress";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1589
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop61";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/webdav_use_local_files";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/webdav_use_local_files";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop15";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/size";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/size";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1590
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop62";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/webhook_notifications";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/webhook_notifications";
+        n.typeFlags = 16u;
+        n.items = 2212;
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop16";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/tags";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/tags";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -687,189 +2728,248 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_component_prop16_prop63";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data/properties/settings/properties/webhook_url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data/properties/settings/properties/webhook_url";
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop2_prop17";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/updated_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/details/properties/updated_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1592
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop1";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/active";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/active";
+        n.typeFlags = 8u;
+        n.sourceName = "CreateWebDownloadResponse_data_component_prop5_items1";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data/properties/link_list/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data/properties/link_list/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1593
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop2";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/borrowed";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/borrowed";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2982);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "absolute_path"; b.node = 2213; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2214; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2215; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "infected"; b.node = 2216; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "md5"; b.node = 2217; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "mimetype"; b.node = 2218; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2219; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2220; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "s3_path"; b.node = 2221; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "short_name"; b.node = 2222; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2223; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "zipped"; b.node = 2224; n.properties.push_back(std::move(b)); }
+        n.sourceName = "CreateWebDownloadResponse_data_details_component_prop9_items1";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data_details/properties/files/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data_details/properties/files/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1594
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop3";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/cached";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/cached";
+        n.sourceName = "CreateWebDownloadResponse_data_details_component_prop16_items1";
+        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse_data_details/properties/tags/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse_data_details/properties/tags/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1595
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop4";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/download_ready";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/download_ready";
+        n.typeFlags = 4u;
+        n.sourceName = "DeleteAssistantConversationsResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/DeleteAssistantConversationsResponse/properties/data/properties/deleted";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/DeleteAssistantConversationsResponse/properties/data/properties/deleted";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1596
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop5";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/downloading";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/downloading";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2996);
+        n.sourceName = "DownloadReportQuery_component_prop3_app1";
+        n.schemaPath = "#/components/schemas/DownloadReportQuery/properties/reason/allOf/0";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/DownloadReportQuery/properties/reason/allOf/0";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1597
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop6";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/inactive";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/inactive";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2997);
+        n.sourceName = "DownloadReportQuery_component_prop4_app1";
+        n.schemaPath = "#/components/schemas/DownloadReportQuery/properties/type/allOf/0";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/DownloadReportQuery/properties/type/allOf/0";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1598
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop7";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/private";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/private";
+        n.typeFlags = 8u;
+        n.sourceName = "EditTagResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/EditTagResponse/properties/data/properties/display_name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/EditTagResponse/properties/data/properties/display_name";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1599
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop8";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/processing";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/processing";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "EditTagResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/EditTagResponse/properties/data/properties/id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/EditTagResponse/properties/data/properties/id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1600
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop9";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/queued";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/queued";
+        n.typeFlags = 8u;
+        n.sourceName = "EditTagResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/EditTagResponse/properties/data/properties/name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/EditTagResponse/properties/data/properties/name";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1601
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop10";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/torrents";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/torrents";
+        n.typeFlags = 8u;
+        n.sourceName = "EditTorrent_component_prop2_items1";
+        n.schemaPath = "#/components/schemas/EditTorrent/properties/alternative_hashes/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/EditTorrent/properties/alternative_hashes/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1602
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop11";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/uncached";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/uncached";
+        n.typeFlags = 8u;
+        n.sourceName = "EditTorrent_component_prop4_items1";
+        n.schemaPath = "#/components/schemas/EditTorrent/properties/tags/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/EditTorrent/properties/tags/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1603
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop12";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/uploading";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/uploading";
+        n.typeFlags = 8u;
+        n.sourceName = "EditUsenetDownload_component_prop2_items1";
+        n.schemaPath = "#/components/schemas/EditUsenetDownload/properties/alternative_hashes/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/EditUsenetDownload/properties/alternative_hashes/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1604
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop13";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/usenet_downloads";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/usenet_downloads";
+        n.typeFlags = 8u;
+        n.sourceName = "EditUsenetDownload_component_prop4_items1";
+        n.schemaPath = "#/components/schemas/EditUsenetDownload/properties/tags/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/EditUsenetDownload/properties/tags/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1605
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop4_prop14";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/web_downloads";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/dashboard_filter/properties/web_downloads";
+        n.typeFlags = 8u;
+        n.sourceName = "EditWebDownload_component_prop2_items1";
+        n.schemaPath = "#/components/schemas/EditWebDownload/properties/alternative_hashes/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/EditWebDownload/properties/alternative_hashes/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1606
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop28_items1";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/stremio_cache/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/stremio_cache/items";
+        n.typeFlags = 8u;
+        n.sourceName = "EditWebDownload_component_prop4_items1";
+        n.schemaPath = "#/components/schemas/EditWebDownload/properties/tags/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/EditWebDownload/properties/tags/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1607
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop32_items1";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/stremio_language/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/stremio_language/items";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3011);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "created_at"; b.node = 2225; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_bytes_downloaded"; b.node = 2226; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_bytes_egressed"; b.node = 2227; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_bytes_uploaded"; b.node = 2228; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_downloads"; b.node = 2229; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_servers"; b.node = 2230; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_users"; b.node = 2231; n.properties.push_back(std::move(b)); }
+        n.sourceName = "Get30DayStatsResponse_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/Get30DayStatsResponse/properties/data/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/Get30DayStatsResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1608
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop37_items1";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/stremio_quality/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/stremio_quality/items";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3038);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "auth_id"; b.node = 2232; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2233; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "detail"; b.node = 2234; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_url"; b.node = 2235; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_id"; b.node = 2236; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_name"; b.node = 2237; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2238; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2239; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "integration"; b.node = 2240; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "progress"; b.node = 2241; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "status"; b.node = 2242; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "task_id"; b.node = 2243; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "type"; b.node = 2244; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "updated_at"; b.node = 2245; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "zip"; b.node = 2246; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1609
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop38_items1";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/stremio_resolution/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/stremio_resolution/items";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3038);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "auth_id"; b.node = 2247; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2248; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "detail"; b.node = 2249; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_url"; b.node = 2250; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_id"; b.node = 2251; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_name"; b.node = 2252; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2253; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2254; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "integration"; b.node = 2255; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "progress"; b.node = 2256; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "status"; b.node = 2257; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "task_id"; b.node = 2258; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "type"; b.node = 2259; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "updated_at"; b.node = 2260; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "zip"; b.node = 2261; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetAllJobsResponse_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -877,20 +2977,19 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_data_settings_component_prop48_items1";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse_data_settings/properties/subscribed_email_segments/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse_data_settings/properties/subscribed_email_segments/items";
+        n.sourceName = "GetAssistantUsageResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetAssistantUsageResponse/properties/data/properties/resets_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAssistantUsageResponse/properties/data/properties/resets_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1611
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2102;
-        n.sourceName = "GetUserStatsResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/GetUserStatsResponse/properties/data/properties/bandwidth";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse/properties/data/properties/bandwidth";
+        n.typeFlags = 4u;
+        n.sourceName = "GetAssistantUsageResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetAssistantUsageResponse/properties/data/properties/used";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAssistantUsageResponse/properties/data/properties/used";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -898,95 +2997,132 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2487);
+        n.children.push_back(3017);
         n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "airlock_storage_limit"; b.node = 2103; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "airlocked_downloads"; b.node = 2104; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "ratio"; b.node = 2105; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_downloaded"; b.node = 2106; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_items_downloaded"; b.node = 2107; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_uploaded"; b.node = 2108; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetUserStatsResponse_component_prop1_prop2";
-        n.schemaPath = "#/components/schemas/GetUserStatsResponse/properties/data/properties/general";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse/properties/data/properties/general";
+        { PropertyBinding b; b.name = "categories"; b.node = 2262; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2263; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "html"; b.node = 2264; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2265; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "image"; b.node = 2266; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "link"; b.node = 2267; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2268; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "slug"; b.node = 2269; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetChangelogsJsonResponse_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetChangelogsJsonResponse/properties/data/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetChangelogsJsonResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1613
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2486);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "bytes_downloaded"; b.node = 2109; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "date"; b.node = 2110; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetUserStatsResponse_data_component_prop1_items1";
-        n.schemaPath = "#/components/schemas/GetUserStatsResponse_data/properties/bandwidth/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse_data/properties/bandwidth/items";
+        n.typeFlags = 8u;
+        n.sourceName = "GetChangelogsJsonResponse_data_inner_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetChangelogsJsonResponse_data_inner/properties/categories/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetChangelogsJsonResponse_data_inner/properties/categories/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1614
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetUserStatsResponse_data_component_prop2_prop1";
-        n.schemaPath = "#/components/schemas/GetUserStatsResponse_data/properties/general/properties/airlock_storage_limit";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse_data/properties/general/properties/airlock_storage_limit";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3020);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "active"; b.node = 2270; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "airlocked"; b.node = 2271; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached"; b.node = 2272; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "cached_at"; b.node = 2273; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2274; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_speed"; b.node = 2275; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_state"; b.node = 2276; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "download_type"; b.node = 2277; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "eta"; b.node = 2278; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2279; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2280; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "magnet"; b.node = 2281; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2282; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "original_url"; b.node = 2283; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "peers"; b.node = 2284; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "private"; b.node = 2285; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "progress"; b.node = 2286; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "ratio"; b.node = 2287; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "seed_torrent"; b.node = 2288; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "seeds"; b.node = 2289; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2290; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "tags"; b.node = 2291; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "updated_at"; b.node = 2292; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "upload_speed"; b.node = 2293; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetDownloadListResponse_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1615
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetUserStatsResponse_data_component_prop2_prop2";
-        n.schemaPath = "#/components/schemas/GetUserStatsResponse_data/properties/general/properties/airlocked_downloads";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse_data/properties/general/properties/airlocked_downloads";
+        n.typeFlags = 8u;
+        n.sourceName = "GetDownloadListResponse_data_inner_component_prop22_items1";
+        n.schemaPath = "#/components/schemas/GetDownloadListResponse_data_inner/properties/tags/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse_data_inner/properties/tags/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1616
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetUserStatsResponse_data_component_prop2_prop3";
-        n.schemaPath = "#/components/schemas/GetUserStatsResponse_data/properties/general/properties/ratio";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse_data/properties/general/properties/ratio";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3022);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "daily_bandwidth_limit"; b.node = 2294; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "daily_bandwidth_used"; b.node = 2295; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "daily_link_limit"; b.node = 2296; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "daily_link_used"; b.node = 2297; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "domains"; b.node = 2298; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "icon"; b.node = 2299; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2300; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2301; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "note"; b.node = 2302; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "nsfw"; b.node = 2303; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "per_link_size_limit"; b.node = 2304; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "regex"; b.node = 2305; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "status"; b.node = 2306; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "type"; b.node = 2307; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "url"; b.node = 2308; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetHosterListResponse_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1617
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetUserStatsResponse_data_component_prop2_prop4";
-        n.schemaPath = "#/components/schemas/GetUserStatsResponse_data/properties/general/properties/total_downloaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse_data/properties/general/properties/total_downloaded";
+        n.typeFlags = 8u;
+        n.sourceName = "GetHosterListResponse_data_inner_component_prop5_items1";
+        n.schemaPath = "#/components/schemas/GetHosterListResponse_data_inner/properties/domains/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse_data_inner/properties/domains/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1618
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetUserStatsResponse_data_component_prop2_prop5";
-        n.schemaPath = "#/components/schemas/GetUserStatsResponse_data/properties/general/properties/total_items_downloaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse_data/properties/general/properties/total_items_downloaded";
+        n.typeFlags = 4u;
+        n.sourceName = "GetNewsServerAccountResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/connections";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/connections";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1619
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetUserStatsResponse_data_component_prop2_prop6";
-        n.schemaPath = "#/components/schemas/GetUserStatsResponse_data/properties/general/properties/total_uploaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserStatsResponse_data/properties/general/properties/total_uploaded";
+        n.typeFlags = 8u;
+        n.sourceName = "GetNewsServerAccountResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/host";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/host";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -994,19 +3130,20 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/account_type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/account_type";
+        n.sourceName = "GetNewsServerAccountResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/password";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/password";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1621
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop2";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/can_generate_vouchers";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/can_generate_vouchers";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetNewsServerAccountResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/port";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/port";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1014,9 +3151,9 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop3";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/can_register_new";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/can_register_new";
+        n.sourceName = "GetNewsServerAccountResponse_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/ssl";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/ssl";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1024,9 +3161,9 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop4";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/created_at";
+        n.sourceName = "GetNewsServerAccountResponse_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/username";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerAccountResponse/properties/data/properties/username";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1034,9 +3171,9 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop5";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/current_users";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/current_users";
+        n.sourceName = "GetNewsServerConnectionInformationResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/connections";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/connections";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1044,20 +3181,19 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop6";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/paid_until";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/paid_until";
+        n.sourceName = "GetNewsServerConnectionInformationResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/host";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/host";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1626
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop7";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/plan";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/plan";
+        n.typeFlags = 8u;
+        n.sourceName = "GetNewsServerConnectionInformationResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/limitations";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/limitations";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1065,40 +3201,40 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop8";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/updated_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/updated_at";
+        n.sourceName = "GetNewsServerConnectionInformationResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/password";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/password";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1628
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop9";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/users_allowed";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/users_allowed";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetNewsServerConnectionInformationResponse_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/port";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/port";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1629
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop10";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_email";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_email";
+        n.typeFlags = 4u;
+        n.sourceName = "GetNewsServerConnectionInformationResponse_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/retention";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/retention";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1630
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop11";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_id";
+        n.typeFlags = 2u;
+        n.sourceName = "GetNewsServerConnectionInformationResponse_component_prop1_prop7";
+        n.schemaPath = "#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/ssl";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/ssl";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1106,70 +3242,79 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop12";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_name";
+        n.sourceName = "GetNewsServerConnectionInformationResponse_component_prop1_prop8";
+        n.schemaPath = "#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/username";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNewsServerConnectionInformationResponse/properties/data/properties/username";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1632
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop13";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_status";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_status";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3028);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "action"; b.node = 2309; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "action_cta"; b.node = 2310; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "action_data"; b.node = 2311; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "auth_id"; b.node = 2312; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2313; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2314; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "message"; b.node = 2315; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2316; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetNotificationFeedResponse_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetNotificationFeedResponse/properties/data/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNotificationFeedResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1633
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop14";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_token";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_token";
+        n.typeFlags = 2u;
+        n.sourceName = "GetOauthIntegrationsResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetOauthIntegrationsResponse/properties/data/properties/anilist";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetOauthIntegrationsResponse/properties/data/properties/anilist";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1634
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetVendorAccountResponse_component_prop1_prop15";
-        n.schemaPath = "#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorAccountResponse/properties/data/properties/vendor_url";
+        n.typeFlags = 2u;
+        n.sourceName = "GetOauthIntegrationsResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetOauthIntegrationsResponse/properties/data/properties/mal";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetOauthIntegrationsResponse/properties/data/properties/mal";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1635
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/additional_concurrent_slots";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/additional_concurrent_slots";
+        n.typeFlags = 2u;
+        n.sourceName = "GetOauthIntegrationsResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/GetOauthIntegrationsResponse/properties/data/properties/simkl";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetOauthIntegrationsResponse/properties/data/properties/simkl";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1636
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop2";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/api_token";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/api_token";
+        n.typeFlags = 2u;
+        n.sourceName = "GetOauthIntegrationsResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/GetOauthIntegrationsResponse/properties/data/properties/trakt";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetOauthIntegrationsResponse/properties/data/properties/trakt";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1637
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop3";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/auth_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/auth_id";
+        n.typeFlags = 4u;
+        n.sourceName = "GetReferralDataResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetReferralDataResponse/properties/data/properties/purchases_referred";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetReferralDataResponse/properties/data/properties/purchases_referred";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1177,29 +3322,44 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop4";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/base_email";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/base_email";
+        n.sourceName = "GetReferralDataResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetReferralDataResponse/properties/data/properties/referral_code";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetReferralDataResponse/properties/data/properties/referral_code";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1639
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop5";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/cooldown_until";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/cooldown_until";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetReferralDataResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/GetReferralDataResponse/properties/data/properties/referred_accounts";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetReferralDataResponse/properties/data/properties/referred_accounts";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1640
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop6";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/created_at";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3036);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "created_at"; b.node = 2317; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "downloaded"; b.node = 2318; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2319; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "ignored"; b.node = 2320; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "link"; b.node = 2321; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2322; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "rss_name"; b.node = 2323; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "rss_url"; b.node = 2324; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "seed_torrents"; b.node = 2325; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "status"; b.node = 2326; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "status_message"; b.node = 2327; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "type"; b.node = 2328; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1207,20 +3367,19 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop7";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/customer";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/customer";
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/auth_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/auth_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1642
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop8";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/daily_bandwidth_usage";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/daily_bandwidth_usage";
+        n.typeFlags = 8u;
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/created_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/created_at";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1228,144 +3387,150 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop9";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/email";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/email";
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/detail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/detail";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1644
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop10";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/id";
+        n.typeFlags = 8u;
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/download_url";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/download_url";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1645
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop11";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/is_subscribed";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/is_subscribed";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/file_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/file_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1646
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop12";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/is_vendor";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/is_vendor";
+        n.typeFlags = 8u;
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/file_name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/file_name";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1647
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop13";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/long_term_seeding";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/long_term_seeding";
+        n.typeFlags = 8u;
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop7";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/hash";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1648
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop14";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/long_term_storage";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/long_term_storage";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop8";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1649
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop15";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/plan";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/plan";
+        n.typeFlags = 8u;
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop9";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/integration";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/integration";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1650
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop16";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/premium_expires_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/premium_expires_at";
+        n.typeFlags = 4u;
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop10";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/progress";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/progress";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1651
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop17";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/purchases_referred";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/purchases_referred";
+        n.typeFlags = 8u;
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop11";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/status";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/status";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1652
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop18";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/torrents_downloaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/torrents_downloaded";
+        n.typeFlags = 8u;
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop12";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/task_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/task_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1653
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop19";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/total_bytes_downloaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/total_bytes_downloaded";
+        n.typeFlags = 8u;
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop13";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/type";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/type";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1654
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop20";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/total_bytes_uploaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/total_bytes_uploaded";
+        n.typeFlags = 8u;
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop14";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/updated_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/updated_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1655
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop21";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/total_downloaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/total_downloaded";
+        n.typeFlags = 2u;
+        n.sourceName = "GetSpecificJobResponse_component_prop1_prop15";
+        n.schemaPath = "#/components/schemas/GetSpecificJobResponse/properties/data/properties/zip";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpecificJobResponse/properties/data/properties/zip";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1656
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop22";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/updated_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/updated_at";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3040);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "closest"; b.node = 2329; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "coordinates"; b.node = 2330; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "domain"; b.node = 2331; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2332; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "path"; b.node = 2333; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "region"; b.node = 2334; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "url"; b.node = 2335; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetSpeedtestFilesResponse_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetSpeedtestFilesResponse/properties/data/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpeedtestFilesResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1373,19 +3538,19 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 4u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop23";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/usenet_downloads_downloaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/usenet_downloads_downloaded";
+        n.sourceName = "GetSpeedtestFilesResponse_data_inner_component_prop2_prop1";
+        n.schemaPath = "#/components/schemas/GetSpeedtestFilesResponse_data_inner/properties/coordinates/properties/lat";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpeedtestFilesResponse_data_inner/properties/coordinates/properties/lat";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1658
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop24";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/user_referral";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/user_referral";
+        n.typeFlags = 4u;
+        n.sourceName = "GetSpeedtestFilesResponse_data_inner_component_prop2_prop2";
+        n.schemaPath = "#/components/schemas/GetSpeedtestFilesResponse_data_inner/properties/coordinates/properties/lng";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpeedtestFilesResponse_data_inner/properties/coordinates/properties/lng";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1394,56 +3559,31 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
         n.annFormat = "\"int64\"";
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop25";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/vendor_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/vendor_id";
+        n.sourceName = "GetStatsResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetStatsResponse/properties/data/properties/total_servers";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStatsResponse/properties/data/properties/total_servers";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1660
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetVendorUserResponse_component_prop1_prop26";
-        n.schemaPath = "#/components/schemas/GetVendorUserResponse/properties/data/properties/web_downloads_downloaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUserResponse/properties/data/properties/web_downloads_downloaded";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetStatsResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetStatsResponse/properties/data/properties/total_users";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStatsResponse/properties/data/properties/total_users";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1661
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2493);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "additional_concurrent_slots"; b.node = 2111; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "auth_id"; b.node = 2112; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "base_email"; b.node = 2113; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "cooldown_until"; b.node = 2114; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "created_at"; b.node = 2115; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "customer"; b.node = 2116; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "daily_bandwidth_usage"; b.node = 2117; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "email"; b.node = 2118; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "id"; b.node = 2119; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "is_subscribed"; b.node = 2120; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "is_vendor"; b.node = 2121; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "long_term_seeding"; b.node = 2122; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "long_term_storage"; b.node = 2123; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "plan"; b.node = 2124; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "premium_expires_at"; b.node = 2125; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "purchases_referred"; b.node = 2126; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "torrents_downloaded"; b.node = 2127; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_bytes_downloaded"; b.node = 2128; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_bytes_uploaded"; b.node = 2129; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_downloaded"; b.node = 2130; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "updated_at"; b.node = 2131; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "usenet_downloads_downloaded"; b.node = 2132; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "user_referral"; b.node = 2133; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "vendor_id"; b.node = 2134; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "web_downloads_downloaded"; b.node = 2135; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetVendorUsersResponse_component_prop1_items1";
-        n.schemaPath = "#/components/schemas/GetVendorUsersResponse/properties/data/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetVendorUsersResponse/properties/data/items";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/audio_index";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/audio_index";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1451,33 +3591,19 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetWebDownloadListResponseDataInner_component_prop3_items1";
-        n.schemaPath = "#/components/schemas/GetWebDownloadListResponseDataInner/properties/alternative_hashes/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetWebDownloadListResponseDataInner/properties/alternative_hashes/items";
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/domain";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/domain";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1663
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2470);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "absolute_path"; b.node = 2136; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "hash"; b.node = 2137; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "id"; b.node = 2138; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "infected"; b.node = 2139; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "md5"; b.node = 2140; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "mimetype"; b.node = 2141; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "name"; b.node = 2142; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2143; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "s3_path"; b.node = 2144; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "short_name"; b.node = 2145; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2146; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "zipped"; b.node = 2147; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetWebDownloadListResponseDataInner_component_prop16_items1";
-        n.schemaPath = "#/components/schemas/GetWebDownloadListResponseDataInner/properties/files/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetWebDownloadListResponseDataInner/properties/files/items";
+        n.typeFlags = 8u;
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/file_token";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/file_token";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1485,164 +3611,204 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "GetWebDownloadListResponseDataInner_component_prop24_items1";
-        n.schemaPath = "#/components/schemas/GetWebDownloadListResponseDataInner/properties/tags/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetWebDownloadListResponseDataInner/properties/tags/items";
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/hls_url";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/hls_url";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1665
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2501);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "created_at"; b.node = 2148; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "id"; b.node = 2149; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "messages"; b.node = 2150; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "support"; b.node = 2151; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2152; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "updated_at"; b.node = 2153; n.properties.push_back(std::move(b)); }
-        n.sourceName = "ListAssistantConversationsResponse_component_prop1_items1";
-        n.schemaPath = "#/components/schemas/ListAssistantConversationsResponse/properties/data/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ListAssistantConversationsResponse/properties/data/items";
+        n.typeFlags = 2u;
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/is_transcoding";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/is_transcoding";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1666
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "ListAssistantConversationsResponse_data_inner_component_prop4_prop1";
-        n.schemaPath = "#/components/schemas/ListAssistantConversationsResponse_data_inner/properties/support/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ListAssistantConversationsResponse_data_inner/properties/support/properties/id";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2974);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "audios"; b.node = 2336; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "chapters"; b.node = 2337; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "subtitles"; b.node = 2338; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "thumbnail"; b.node = 2339; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "video"; b.node = 2340; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1667
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "ListAssistantConversationsResponse_data_inner_component_prop4_prop2";
-        n.schemaPath = "#/components/schemas/ListAssistantConversationsResponse_data_inner/properties/support/properties/state";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ListAssistantConversationsResponse_data_inner/properties/support/properties/state";
+        n.typeFlags = 2u;
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop7";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/needs_transcoding";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/needs_transcoding";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1668
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "ReadAssistantConversationResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/created_at";
+        n.typeFlags = 8u;
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop8";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/presigned_token";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/presigned_token";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1669
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "ReadAssistantConversationResponse_component_prop1_prop2";
-        n.schemaPath = "#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/id";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop9";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/resolution_index";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/resolution_index";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1670
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2154;
-        n.sourceName = "ReadAssistantConversationResponse_component_prop1_prop3";
-        n.schemaPath = "#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/messages";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/messages";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2977);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "actors"; b.node = 2341; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "backdrop"; b.node = 2342; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "characters"; b.node = 2343; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "contentRating"; b.node = 2344; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "description"; b.node = 2345; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "episodesNumber"; b.node = 2346; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "genres"; b.node = 2347; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "globalID"; b.node = 2348; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2349; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "image"; b.node = 2350; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "isAdult"; b.node = 2351; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "keywords"; b.node = 2352; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "languages"; b.node = 2353; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "link"; b.node = 2354; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "mediaType"; b.node = 2355; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "rating"; b.node = 2356; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "releaseYears"; b.node = 2357; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "releasedDate"; b.node = 2358; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "runtime"; b.node = 2359; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2360; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "titles"; b.node = 2361; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "titles_full"; b.node = 2362; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "trailer"; b.node = 2363; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "type"; b.node = 2364; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop10";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1671
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "ReadAssistantConversationResponse_component_prop1_prop4";
-        n.schemaPath = "#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/revision";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/revision";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop11";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/subtitle_index";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/subtitle_index";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1672
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.sourceName = "ReadAssistantConversationResponse_component_prop1_prop5";
-        n.schemaPath = "#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/support";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/support";
+        n.typeFlags = 8u;
+        n.sourceName = "GetStreamDataResponse_component_prop1_prop12";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/token";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/token";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1673
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "ReadAssistantConversationResponse_component_prop1_prop6";
-        n.schemaPath = "#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/title";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/title";
+        n.typeFlags = 16u;
+        n.items = 2365;
+        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop1";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/audios";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/audios";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1674
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "ReadAssistantConversationResponse_component_prop1_prop7";
-        n.schemaPath = "#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/updated_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ReadAssistantConversationResponse/properties/data/properties/updated_at";
+        n.typeFlags = 8u;
+        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop2";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/chapters";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/chapters";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1675
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2509);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "at"; b.node = 2155; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "id"; b.node = 2156; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "role"; b.node = 2157; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "text"; b.node = 2158; n.properties.push_back(std::move(b)); }
-        n.sourceName = "ReadAssistantConversationResponse_data_component_prop3_items1";
-        n.schemaPath = "#/components/schemas/ReadAssistantConversationResponse_data/properties/messages/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ReadAssistantConversationResponse_data/properties/messages/items";
+        n.typeFlags = 16u;
+        n.items = 2366;
+        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop3";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/subtitles";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/subtitles";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1676
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "RegisterVendorResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/RegisterVendorResponse/properties/data/properties/vendor_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RegisterVendorResponse/properties/data/properties/vendor_id";
+        n.typeFlags = 8u;
+        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop4";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/thumbnail";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/thumbnail";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1677
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "RegisterVendorResponse_component_prop1_prop2";
-        n.schemaPath = "#/components/schemas/RegisterVendorResponse/properties/data/properties/vendor_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RegisterVendorResponse/properties/data/properties/vendor_name";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(2976);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "bitrate"; b.node = 2367; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec"; b.node = 2368; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "codec_type"; b.node = 2369; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "duration"; b.node = 2370; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "file_name"; b.node = 2371; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "frame_rate"; b.node = 2372; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "height"; b.node = 2373; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "index"; b.node = 2374; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2375; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "pixel_format"; b.node = 2376; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2377; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title"; b.node = 2378; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "title_data"; b.node = 2379; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_chunks"; b.node = 2380; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "width"; b.node = 2381; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1678
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "RegisterVendorResponse_component_prop1_prop3";
-        n.schemaPath = "#/components/schemas/RegisterVendorResponse/properties/data/properties/vendor_status";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RegisterVendorResponse/properties/data/properties/vendor_status";
+        n.typeFlags = 16u;
+        n.items = 2382;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop1";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/actors";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/actors";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1650,19 +3816,20 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "RegisterVendorResponse_component_prop1_prop4";
-        n.schemaPath = "#/components/schemas/RegisterVendorResponse/properties/data/properties/vendor_token";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RegisterVendorResponse/properties/data/properties/vendor_token";
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop2";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/backdrop";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/backdrop";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1680
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "RegisterVendorResponse_component_prop1_prop5";
-        n.schemaPath = "#/components/schemas/RegisterVendorResponse/properties/data/properties/vendor_url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RegisterVendorResponse/properties/data/properties/vendor_url";
+        n.typeFlags = 16u;
+        n.items = 2383;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop3";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/characters";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/characters";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1670,9 +3837,9 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "RegisterVendorUserResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/RegisterVendorUserResponse/properties/data/properties/auth_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RegisterVendorUserResponse/properties/data/properties/auth_id";
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop4";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/contentRating";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/contentRating";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1680,29 +3847,31 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "RegisterVendorUserResponse_component_prop1_prop2";
-        n.schemaPath = "#/components/schemas/RegisterVendorUserResponse/properties/data/properties/base_email";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RegisterVendorUserResponse/properties/data/properties/base_email";
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop5";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/description";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/description";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1683
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "RegisterVendorUserResponse_component_prop1_prop3";
-        n.schemaPath = "#/components/schemas/RegisterVendorUserResponse/properties/data/properties/customer";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RegisterVendorUserResponse/properties/data/properties/customer";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop6";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/episodesNumber";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/episodesNumber";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1684
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "RegisterVendorUserResponse_component_prop1_prop4";
-        n.schemaPath = "#/components/schemas/RegisterVendorUserResponse/properties/data/properties/email";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RegisterVendorUserResponse/properties/data/properties/email";
+        n.typeFlags = 16u;
+        n.items = 2384;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop7";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/genres";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/genres";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1710,137 +3879,101 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "RegisterVendorUserResponse_component_prop1_prop5";
-        n.schemaPath = "#/components/schemas/RegisterVendorUserResponse/properties/data/properties/password";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RegisterVendorUserResponse/properties/data/properties/password";
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop8";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/globalID";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/globalID";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1686
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "RegisterVendorUserResponse_component_prop1_prop6";
-        n.schemaPath = "#/components/schemas/RegisterVendorUserResponse/properties/data/properties/vendor_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RegisterVendorUserResponse/properties/data/properties/vendor_id";
+        n.typeFlags = 8u;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop9";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1687
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "RequestDownloadBatch_component_prop1_items1";
-        n.schemaPath = "#/components/schemas/RequestDownloadBatch/properties/file_ids/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestDownloadBatch/properties/file_ids/items";
+        n.typeFlags = 8u;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop10";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/image";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/image";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1688
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2159; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2160; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2161; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2162; n.properties.push_back(std::move(b)); }
-        n.sourceName = "RequestTorrentDownloadLinksGetResponse_component_prop1_items1";
-        n.schemaPath = "#/components/schemas/RequestTorrentDownloadLinksGetResponse/properties/data/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestTorrentDownloadLinksGetResponse/properties/data/items";
+        n.typeFlags = 2u;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop11";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/isAdult";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/isAdult";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1689
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2163; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2164; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2165; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2166; n.properties.push_back(std::move(b)); }
-        n.sourceName = "RequestTorrentDownloadLinksPostResponse_component_prop1_items1";
-        n.schemaPath = "#/components/schemas/RequestTorrentDownloadLinksPostResponse/properties/data/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestTorrentDownloadLinksPostResponse/properties/data/items";
+        n.typeFlags = 16u;
+        n.items = 2385;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop12";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/keywords";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/keywords";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1690
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2167; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2168; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2169; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2170; n.properties.push_back(std::move(b)); }
-        n.sourceName = "RequestUsenetDownloadLinksGetResponse_component_prop1_items1";
-        n.schemaPath = "#/components/schemas/RequestUsenetDownloadLinksGetResponse/properties/data/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestUsenetDownloadLinksGetResponse/properties/data/items";
+        n.typeFlags = 16u;
+        n.items = 2386;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop13";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/languages";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/languages";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1691
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2171; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2172; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2173; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2174; n.properties.push_back(std::move(b)); }
-        n.sourceName = "RequestUsenetDownloadLinksPostResponse_component_prop1_items1";
-        n.schemaPath = "#/components/schemas/RequestUsenetDownloadLinksPostResponse/properties/data/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestUsenetDownloadLinksPostResponse/properties/data/items";
+        n.typeFlags = 8u;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop14";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/link";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/link";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1692
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2175; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2176; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2177; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2178; n.properties.push_back(std::move(b)); }
-        n.sourceName = "RequestWebDownloadLinksGetResponse_component_prop1_items1";
-        n.schemaPath = "#/components/schemas/RequestWebDownloadLinksGetResponse/properties/data/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksGetResponse/properties/data/items";
+        n.typeFlags = 8u;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop15";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/mediaType";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/mediaType";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1693
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2522);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "error"; b.node = 2179; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_id"; b.node = 2180; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "success"; b.node = 2181; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "url"; b.node = 2182; n.properties.push_back(std::move(b)); }
-        n.sourceName = "RequestWebDownloadLinksPostResponse_component_prop1_items1";
-        n.schemaPath = "#/components/schemas/RequestWebDownloadLinksPostResponse/properties/data/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/RequestWebDownloadLinksPostResponse/properties/data/items";
+        n.typeFlags = 4u;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop16";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/rating";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/rating";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1694
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "ResetNewsServerAccountPasswordResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/connections";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/connections";
+        n.typeFlags = 8u;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop17";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/releaseYears";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/releaseYears";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1848,9 +3981,9 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "ResetNewsServerAccountPasswordResponse_component_prop1_prop2";
-        n.schemaPath = "#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/host";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/host";
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop18";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/releasedDate";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/releasedDate";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1858,75 +3991,51 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "ResetNewsServerAccountPasswordResponse_component_prop1_prop3";
-        n.schemaPath = "#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/password";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/password";
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop19";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/runtime";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/runtime";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1697
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "ResetNewsServerAccountPasswordResponse_component_prop1_prop4";
-        n.schemaPath = "#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/port";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/port";
+        n.typeFlags = 8u;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop20";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/title";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/title";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1698
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "ResetNewsServerAccountPasswordResponse_component_prop1_prop5";
-        n.schemaPath = "#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/ssl";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/ssl";
+        n.typeFlags = 16u;
+        n.items = 2387;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop21";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/titles";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/titles";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1699
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "ResetNewsServerAccountPasswordResponse_component_prop1_prop6";
-        n.schemaPath = "#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/username";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/ResetNewsServerAccountPasswordResponse/properties/data/properties/username";
+        n.typeFlags = 16u;
+        n.items = 2388;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop22";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/titles_full";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/titles_full";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1700
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2532);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "active"; b.node = 2183; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "airlocked"; b.node = 2184; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "cached"; b.node = 2185; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "cached_at"; b.node = 2186; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "created_at"; b.node = 2187; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "download_speed"; b.node = 2188; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "download_state"; b.node = 2189; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "download_type"; b.node = 2190; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "eta"; b.node = 2191; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "hash"; b.node = 2192; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "id"; b.node = 2193; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "magnet"; b.node = 2194; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "name"; b.node = 2195; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "peers"; b.node = 2196; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "private"; b.node = 2197; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "progress"; b.node = 2198; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "ratio"; b.node = 2199; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "seed_torrent"; b.node = 2200; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "seeds"; b.node = 2201; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2202; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "tags"; b.node = 2203; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "updated_at"; b.node = 2204; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "upload_speed"; b.node = 2205; n.properties.push_back(std::move(b)); }
-        n.sourceName = "SearchDownloadsResponse_component_prop1_items1";
-        n.schemaPath = "#/components/schemas/SearchDownloadsResponse/properties/data/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse/properties/data/items";
+        n.typeFlags = 32u;
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop23";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/trailer";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/trailer";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1934,29 +4043,49 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "SearchDownloadsResponse_data_inner_component_prop21_items1";
-        n.schemaPath = "#/components/schemas/SearchDownloadsResponse_data_inner/properties/tags/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/SearchDownloadsResponse_data_inner/properties/tags/items";
+        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop24";
+        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/type";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/type";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1702
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/code";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/code";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3047);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "auth_id"; b.node = 2389; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "created_at"; b.node = 2390; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "email_token"; b.node = 2391; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "gateway"; b.node = 2392; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "plan_code"; b.node = 2393; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "plan_name"; b.node = 2394; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "status"; b.node = 2395; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "subscription_code"; b.node = 2396; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "updated_at"; b.node = 2397; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetSubscriptionsResponse_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetSubscriptionsResponse/properties/data/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSubscriptionsResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1703
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop2";
-        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/device_code";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/device_code";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3050);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "display_name"; b.node = 2398; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2399; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "num_downloads"; b.node = 2400; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "torrent_ids"; b.node = 2401; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "total_size"; b.node = 2402; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "usenet_ids"; b.node = 2403; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "web_ids"; b.node = 2404; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetTagsResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetTagsResponse/properties/data/properties/string";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse/properties/data/properties/string";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -1964,109 +4093,117 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop3";
-        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/expires_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/expires_at";
+        n.sourceName = "GetTagsResponse_data_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetTagsResponse_data/properties/string/properties/display_name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data/properties/string/properties/display_name";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1705
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop4";
-        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/expires_in";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/expires_in";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetTagsResponse_data_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetTagsResponse_data/properties/string/properties/id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data/properties/string/properties/id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1706
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop5";
-        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/friendly_verification_url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/friendly_verification_url";
+        n.typeFlags = 4u;
+        n.sourceName = "GetTagsResponse_data_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/GetTagsResponse_data/properties/string/properties/num_downloads";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data/properties/string/properties/num_downloads";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1707
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop6";
-        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/interval";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/interval";
+        n.typeFlags = 16u;
+        n.items = 2405;
+        n.sourceName = "GetTagsResponse_data_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/GetTagsResponse_data/properties/string/properties/torrent_ids";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data/properties/string/properties/torrent_ids";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1708
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop7";
-        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/verification_url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/verification_url";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetTagsResponse_data_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/GetTagsResponse_data/properties/string/properties/total_size";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data/properties/string/properties/total_size";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1709
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop8";
-        n.schemaPath = "#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/verification_url_complete";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/StartDeviceCodeAuthorizationProcessResponse/properties/data/properties/verification_url_complete";
+        n.typeFlags = 16u;
+        n.items = 2406;
+        n.sourceName = "GetTagsResponse_data_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/GetTagsResponse_data/properties/string/properties/usenet_ids";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data/properties/string/properties/usenet_ids";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1710
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/account_type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/account_type";
+        n.typeFlags = 16u;
+        n.items = 2407;
+        n.sourceName = "GetTagsResponse_data_component_prop1_prop7";
+        n.schemaPath = "#/components/schemas/GetTagsResponse_data/properties/string/properties/web_ids";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data/properties/string/properties/web_ids";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1711
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop2";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/can_generate_vouchers";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/can_generate_vouchers";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetTagsResponse_data_string_component_prop4_items1";
+        n.schemaPath = "#/components/schemas/GetTagsResponse_data_string/properties/torrent_ids/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data_string/properties/torrent_ids/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1712
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop3";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/can_register_new";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/can_register_new";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetTagsResponse_data_string_component_prop6_items1";
+        n.schemaPath = "#/components/schemas/GetTagsResponse_data_string/properties/usenet_ids/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data_string/properties/usenet_ids/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1713
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop4";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/created_at";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetTagsResponse_data_string_component_prop7_items1";
+        n.schemaPath = "#/components/schemas/GetTagsResponse_data_string/properties/web_ids/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data_string/properties/web_ids/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1714
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop5";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/current_users";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/current_users";
+        n.typeFlags = 8u;
+        n.sourceName = "GetTokenFromDeviceCodeProcessResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetTokenFromDeviceCodeProcessResponse/properties/data/properties/access_token";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTokenFromDeviceCodeProcessResponse/properties/data/properties/access_token";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2074,20 +4211,21 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop6";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/paid_until";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/paid_until";
+        n.sourceName = "GetTokenFromDeviceCodeProcessResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetTokenFromDeviceCodeProcessResponse/properties/data/properties/token_type";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTokenFromDeviceCodeProcessResponse/properties/data/properties/token_type";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1716
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop7";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/plan";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/plan";
+        n.typeFlags = 16u;
+        n.items = 2408;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentInfoFromFileResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/files";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/files";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2095,29 +4233,32 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop8";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/updated_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/updated_at";
+        n.sourceName = "GetTorrentInfoFromFileResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/hash";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1718
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop9";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/users_allowed";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/users_allowed";
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentInfoFromFileResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/name";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1719
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop10";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_email";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_email";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentInfoFromFileResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/peers";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/peers";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2126,39 +4267,48 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
         n.annFormat = "\"int64\"";
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop11";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_id";
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentInfoFromFileResponse_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/seeds";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/seeds";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1721
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop12";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_name";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentInfoFromFileResponse_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/size";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/size";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1722
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop13";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_status";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_status";
+        n.typeFlags = 16u;
+        n.items = 2409;
+        n.sourceName = "GetTorrentInfoFromFileResponse_component_prop1_prop7";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/trackers";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/trackers";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1723
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop14";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_token";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_token";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3059);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "id"; b.node = 2410; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2411; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2412; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetTorrentInfoFromFileResponse_data_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse_data/properties/files/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse_data/properties/files/items";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2166,42 +4316,42 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "UpdateVendorAccountResponse_component_prop1_prop15";
-        n.schemaPath = "#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UpdateVendorAccountResponse/properties/data/properties/vendor_url";
+        n.sourceName = "GetTorrentInfoFromFileResponse_data_component_prop7_items1";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse_data/properties/trackers/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse_data/properties/trackers/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1725
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "UploadTo1fichierResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/UploadTo1fichierResponse/properties/data/properties/job_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadTo1fichierResponse/properties/data/properties/job_id";
+        n.typeFlags = 16u;
+        n.items = 2413;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentInfoResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse/properties/data/properties/files";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse/properties/data/properties/files";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1726
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "UploadToGofileResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/UploadToGofileResponse/properties/data/properties/job_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToGofileResponse/properties/data/properties/job_id";
+        n.typeFlags = 8u;
+        n.sourceName = "GetTorrentInfoResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse/properties/data/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse/properties/data/properties/hash";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1727
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "UploadToGoogleDriveResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/UploadToGoogleDriveResponse/properties/data/properties/job_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToGoogleDriveResponse/properties/data/properties/job_id";
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentInfoResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse/properties/data/properties/name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse/properties/data/properties/name";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2210,9 +4360,9 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
         n.annFormat = "\"int64\"";
-        n.sourceName = "UploadToOnedriveResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/UploadToOnedriveResponse/properties/data/properties/job_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToOnedriveResponse/properties/data/properties/job_id";
+        n.sourceName = "GetTorrentInfoResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse/properties/data/properties/peers";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse/properties/data/properties/peers";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2221,50 +4371,57 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
         n.annFormat = "\"int64\"";
-        n.sourceName = "UploadToPixeldrainResponse_component_prop1_prop1";
-        n.schemaPath = "#/components/schemas/UploadToPixeldrainResponse/properties/data/properties/job_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/UploadToPixeldrainResponse/properties/data/properties/job_id";
+        n.sourceName = "GetTorrentInfoResponse_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse/properties/data/properties/seeds";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse/properties/data/properties/seeds";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1730
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop9_prop1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/intro_information/properties/end_time";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/intro_information/properties/end_time";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentInfoResponse_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse/properties/data/properties/size";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse/properties/data/properties/size";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1731
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop9_prop2";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/intro_information/properties/start_time";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/intro_information/properties/start_time";
+        n.typeFlags = 16u;
+        n.items = 2414;
+        n.sourceName = "GetTorrentInfoResponse_component_prop1_prop7";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse/properties/data/properties/trackers";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse/properties/data/properties/trackers";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1732
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop9_prop3";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/intro_information/properties/title";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/intro_information/properties/title";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3059);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "id"; b.node = 2415; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2416; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2417; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetTorrentInfoResponse_data_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse_data/properties/files/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse_data/properties/files/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1733
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2206;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop11_prop1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/audios";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/audios";
+        n.typeFlags = 8u;
+        n.sourceName = "GetTorrentInfoResponse_data_component_prop7_items1";
+        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse_data/properties/trackers/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse_data/properties/trackers/items";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2272,20 +4429,33 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop11_prop2";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/chapters";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/chapters";
+        n.sourceName = "GetTorrentListResponseDataInner_component_prop4_items1";
+        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/alternative_hashes/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/alternative_hashes/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1735
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2207;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop11_prop3";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/subtitles";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/subtitles";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3062);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "absolute_path"; b.node = 2418; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2419; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2420; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "infected"; b.node = 2421; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "md5"; b.node = 2422; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "mimetype"; b.node = 2423; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2424; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2425; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "s3_path"; b.node = 2426; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "short_name"; b.node = 2427; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2428; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "zipped"; b.node = 2429; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1";
+        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2293,57 +4463,39 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop11_prop4";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/thumbnail";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/thumbnail";
+        n.sourceName = "GetTorrentListResponseDataInner_component_prop32_items1";
+        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/tags/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/tags/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1737
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2391);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "bitrate"; b.node = 2208; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec"; b.node = 2209; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec_type"; b.node = 2210; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "duration"; b.node = 2211; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_name"; b.node = 2212; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "frame_rate"; b.node = 2213; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "height"; b.node = 2214; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "index"; b.node = 2215; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2216; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "pixel_format"; b.node = 2217; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2218; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2219; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title_data"; b.node = 2220; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_chunks"; b.node = 2221; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "width"; b.node = 2222; n.properties.push_back(std::move(b)); }
-        n.sourceName = "CreateStreamResponse_component_prop1_prop11_prop5";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/video";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/metadata/properties/video";
+        n.typeFlags = 2u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/active";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/active";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1738
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2223;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/actors";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/actors";
+        n.typeFlags = 2u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/airlocked";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/airlocked";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1739
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop2";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/backdrop";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/backdrop";
+        n.typeFlags = 2u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/allow_zipped";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/allow_zipped";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2351,10 +4503,10 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 16u;
-        n.items = 2224;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop3";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/characters";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/characters";
+        n.items = 2430;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/alternative_hashes";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/alternative_hashes";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2362,41 +4514,40 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop4";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/contentRating";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/contentRating";
+        n.sourceName = "GetTorrentResponse_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/auth_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/auth_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1742
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop5";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/description";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/description";
+        n.typeFlags = 4u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/availability";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/availability";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1743
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop6";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/episodesNumber";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/episodesNumber";
+        n.typeFlags = 2u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop7";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/cached";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/cached";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1744
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2225;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop7";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/genres";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/genres";
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentResponse_component_prop1_prop8";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/cached_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/cached_at";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2404,19 +4555,19 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop8";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/globalID";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/globalID";
+        n.sourceName = "GetTorrentResponse_component_prop1_prop9";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/created_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/created_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1746
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop9";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/id";
+        n.typeFlags = 2u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop10";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/download_finished";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/download_finished";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2424,9 +4575,10 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop10";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/image";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/image";
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentResponse_component_prop1_prop11";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/download_path";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/download_path";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2434,41 +4586,39 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 2u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop11";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/isAdult";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/isAdult";
+        n.sourceName = "GetTorrentResponse_component_prop1_prop12";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/download_present";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/download_present";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1749
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2226;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop12";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/keywords";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/keywords";
+        n.typeFlags = 4u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop13";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/download_speed";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/download_speed";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1750
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2227;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop13";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/languages";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/languages";
+        n.typeFlags = 8u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop14";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/download_state";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/download_state";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1751
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop14";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/link";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/link";
+        n.typeFlags = 4u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop15";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/eta";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/eta";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2476,19 +4626,22 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop15";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/mediaType";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/mediaType";
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentResponse_component_prop1_prop16";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/expires_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/expires_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1753
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop16";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/rating";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/rating";
+        n.typeFlags = 16u;
+        n.items = 2431;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentResponse_component_prop1_prop17";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/files";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/files";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2496,29 +4649,30 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop17";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/releaseYears";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/releaseYears";
+        n.sourceName = "GetTorrentResponse_component_prop1_prop18";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/hash";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1755
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop18";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/releasedDate";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/releasedDate";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetTorrentResponse_component_prop1_prop19";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1756
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop19";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/runtime";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/runtime";
+        n.typeFlags = 2u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop20";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/long_term_seeding";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/long_term_seeding";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2526,152 +4680,145 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop20";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/title";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/title";
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentResponse_component_prop1_prop21";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/magnet";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/magnet";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1758
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2228;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop21";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/titles";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/titles";
+        n.typeFlags = 8u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop22";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/name";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/name";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1759
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2229;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop22";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/titles_full";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/titles_full";
+        n.typeFlags = 8u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop23";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/owner";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/owner";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1760
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 32u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop23";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/trailer";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/trailer";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetTorrentResponse_component_prop1_prop24";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/peers";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/peers";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1761
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_component_prop1_prop21_prop24";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse/properties/data/properties/search_metadata/properties/type";
+        n.typeFlags = 2u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop25";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/private";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/private";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1762
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2390);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "channel_layout"; b.node = 2230; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "channels"; b.node = 2231; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec"; b.node = 2232; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec_type"; b.node = 2233; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "default"; b.node = 2234; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "index"; b.node = 2235; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "language"; b.node = 2236; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "language_full"; b.node = 2237; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "sample_rate"; b.node = 2238; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2239; n.properties.push_back(std::move(b)); }
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop1_items1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/audios/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/audios/items";
+        n.typeFlags = 4u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop26";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/progress";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/progress";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1763
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop3_items1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/subtitles/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/subtitles/items";
+        n.typeFlags = 4u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop27";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/ratio";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/ratio";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1764
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/bitrate";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/bitrate";
+        n.typeFlags = 2u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop28";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/seed_torrent";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/seed_torrent";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1765
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop2";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/codec";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/codec";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetTorrentResponse_component_prop1_prop29";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/seeds";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/seeds";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1766
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop3";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/codec_type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/codec_type";
+        n.typeFlags = 4u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop30";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/server";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/server";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1767
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop4";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/duration";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/duration";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetTorrentResponse_component_prop1_prop31";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/size";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/size";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1768
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop5";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/file_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/file_name";
+        n.typeFlags = 16u;
+        n.items = 2432;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop32";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/tags";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/tags";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1769
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop6";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/frame_rate";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/frame_rate";
+        n.typeFlags = 2u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop33";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/torrent_file";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/torrent_file";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1770
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop7";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/height";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/height";
+        n.typeFlags = 64u;
+        n.annFormat = "\"int64\"";
+        n.sourceName = "GetTorrentResponse_component_prop1_prop34";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/total_downloaded";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/total_downloaded";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2680,9 +4827,9 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         n.resourceIdentity = 0;
         n.typeFlags = 64u;
         n.annFormat = "\"int64\"";
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop8";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/index";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/index";
+        n.sourceName = "GetTorrentResponse_component_prop1_prop35";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/total_uploaded";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/total_uploaded";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2690,9 +4837,10 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop9";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/opensubtitles_hash";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/opensubtitles_hash";
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentResponse_component_prop1_prop36";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/tracker";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/tracker";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2700,102 +4848,121 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop10";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/pixel_format";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/pixel_format";
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetTorrentResponse_component_prop1_prop37";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/tracker_message";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/tracker_message";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1774
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop11";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/size";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/size";
+        n.typeFlags = 8u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop38";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/updated_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/updated_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1775
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop12";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/title";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/title";
+        n.typeFlags = 4u;
+        n.sourceName = "GetTorrentResponse_component_prop1_prop39";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse/properties/data/properties/upload_speed";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse/properties/data/properties/upload_speed";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1776
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 32u;
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop13";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/title_data";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/title_data";
+        n.typeFlags = 8u;
+        n.sourceName = "GetTorrentResponse_data_component_prop4_items1";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse_data/properties/alternative_hashes/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse_data/properties/alternative_hashes/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1777
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop14";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/total_chunks";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/total_chunks";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3062);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "absolute_path"; b.node = 2433; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "hash"; b.node = 2434; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "id"; b.node = 2435; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "infected"; b.node = 2436; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "md5"; b.node = 2437; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "mimetype"; b.node = 2438; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "name"; b.node = 2439; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2440; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "s3_path"; b.node = 2441; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "short_name"; b.node = 2442; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "size"; b.node = 2443; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "zipped"; b.node = 2444; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetTorrentResponse_data_component_prop17_items1";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse_data/properties/files/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse_data/properties/files/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1778
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "CreateStreamResponse_data_component_prop11_prop5_prop15";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/width";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/metadata/properties/video/properties/width";
+        n.typeFlags = 8u;
+        n.sourceName = "GetTorrentResponse_data_component_prop32_items1";
+        n.schemaPath = "#/components/schemas/GetTorrentResponse_data/properties/tags/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentResponse_data/properties/tags/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1779
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop21_prop1_items1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/actors/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/actors/items";
+        n.applicator = ApplicatorKind::ref;
+        n.children.push_back(3066);
+        n.hasObjectSchema = true;
+        { PropertyBinding b; b.name = "amount"; b.node = 2445; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "at"; b.node = 2446; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "transaction_id"; b.node = 2447; n.properties.push_back(std::move(b)); }
+        { PropertyBinding b; b.name = "type"; b.node = 2448; n.properties.push_back(std::move(b)); }
+        n.sourceName = "GetTransactionsResponse_component_prop1_items1";
+        n.schemaPath = "#/components/schemas/GetTransactionsResponse/properties/data/items";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTransactionsResponse/properties/data/items";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1780
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop21_prop3_items1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/characters/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/characters/items";
+        n.typeFlags = 2u;
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop1";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/active";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/active";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1781
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop21_prop7_items1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/genres/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/genres/items";
+        n.typeFlags = 2u;
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop2";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/airlocked";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/airlocked";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1782
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop21_prop12_items1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/keywords/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/keywords/items";
+        n.typeFlags = 16u;
+        n.items = 2449;
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop3";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/alternative_hashes";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/alternative_hashes";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2803,33 +4970,30 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop21_prop13_items1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/languages/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/languages/items";
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop4";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/auth_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/auth_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1784
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_component_prop21_prop21_items1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/titles/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/titles/items";
+        n.typeFlags = 2u;
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop5";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/cached";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/cached";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1785
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2393);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "language"; b.node = 2240; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2241; n.properties.push_back(std::move(b)); }
-        n.sourceName = "CreateStreamResponse_data_component_prop21_prop22_items1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/titles_full/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data/properties/search_metadata/properties/titles_full/items";
+        n.typeFlags = 8u;
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop6";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/cached_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/cached_at";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2837,19 +5001,19 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_metadata_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/channel_layout";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/channel_layout";
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop7";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/created_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/created_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1787
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "CreateStreamResponse_data_metadata_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/channels";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/channels";
+        n.typeFlags = 2u;
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop8";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/download_finished";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/download_finished";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2857,50 +5021,49 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_metadata_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/codec";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/codec";
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop9";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/download_id";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/download_id";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1789
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_metadata_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/codec_type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/codec_type";
+        n.typeFlags = 2u;
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop10";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/download_present";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/download_present";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1790
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "CreateStreamResponse_data_metadata_component_prop1_items1_prop5";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/default";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/default";
+        n.typeFlags = 4u;
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop11";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/download_speed";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/download_speed";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1791
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "CreateStreamResponse_data_metadata_component_prop1_items1_prop6";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/index";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/index";
+        n.typeFlags = 8u;
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop12";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/download_state";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/download_state";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1792
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_metadata_component_prop1_items1_prop7";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/language";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/language";
+        n.typeFlags = 4u;
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop13";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/eta";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/eta";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2908,19 +5071,21 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_metadata_component_prop1_items1_prop8";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/language_full";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/language_full";
+        n.annExtras.push_back({"x-torbox-nullable", "true"});
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop14";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/expires_at";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/expires_at";
         reg.nodes.push_back(std::move(n));
     }
 
     { // node 1794
         SchemaNode n;
         n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_metadata_component_prop1_items1_prop9";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/sample_rate";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/sample_rate";
+        n.typeFlags = 16u;
+        n.items = 2450;
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop15";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/files";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/files";
         reg.nodes.push_back(std::move(n));
     }
 
@@ -2928,3041 +5093,463 @@ void appendSchemaRegistryChunk3(SchemaResourceRegistry& reg) {
         SchemaNode n;
         n.resourceIdentity = 0;
         n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_metadata_component_prop1_items1_prop10";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/title";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_metadata/properties/audios/items/properties/title";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1796
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_search_metadata_component_prop22_items1_prop1";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_search_metadata/properties/titles_full/items/properties/language";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_search_metadata/properties/titles_full/items/properties/language";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1797
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateStreamResponse_data_search_metadata_component_prop22_items1_prop2";
-        n.schemaPath = "#/components/schemas/CreateStreamResponse_data_search_metadata/properties/titles_full/items/properties/title";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateStreamResponse_data_search_metadata/properties/titles_full/items/properties/title";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1798
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "CreateWebDownloadResponse_component_prop1_prop4_items1";
-        n.schemaPath = "#/components/schemas/CreateWebDownloadResponse/properties/data/properties/link_list/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/CreateWebDownloadResponse/properties/data/properties/link_list/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1799
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "Get30DayStatsResponse_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/created_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1800
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.sourceName = "Get30DayStatsResponse_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_bytes_downloaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_bytes_downloaded";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1801
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.sourceName = "Get30DayStatsResponse_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_bytes_egressed";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_bytes_egressed";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1802
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.sourceName = "Get30DayStatsResponse_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_bytes_uploaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_bytes_uploaded";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1803
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "Get30DayStatsResponse_component_prop1_items1_prop5";
-        n.schemaPath = "#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_downloads";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_downloads";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1804
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "Get30DayStatsResponse_component_prop1_items1_prop6";
-        n.schemaPath = "#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_servers";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_servers";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1805
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "Get30DayStatsResponse_component_prop1_items1_prop7";
-        n.schemaPath = "#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_users";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/Get30DayStatsResponse/properties/data/items/properties/total_users";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1806
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/auth_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/auth_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1807
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/created_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1808
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/detail";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/detail";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1809
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/download_url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/download_url";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1810
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop5";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/file_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/file_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1811
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop6";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/file_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/file_name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1812
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop7";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/hash";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/hash";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1813
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop8";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1814
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop9";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/integration";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/integration";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1815
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop10";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/progress";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/progress";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1816
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop11";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/status";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/status";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1817
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop12";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/task_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/task_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1818
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop13";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/type";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1819
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop14";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/updated_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/updated_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1820
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetAllJobsByHashResponse_component_prop1_items1_prop15";
-        n.schemaPath = "#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/zip";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsByHashResponse/properties/data/items/properties/zip";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1821
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/auth_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/auth_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1822
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/created_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1823
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/detail";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/detail";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1824
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/download_url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/download_url";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1825
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop5";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/file_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/file_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1826
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop6";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/file_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/file_name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1827
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop7";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/hash";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/hash";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1828
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop8";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1829
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop9";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/integration";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/integration";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1830
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop10";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/progress";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/progress";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1831
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop11";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/status";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/status";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1832
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop12";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/task_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/task_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1833
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop13";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/type";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1834
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop14";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/updated_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/updated_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1835
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetAllJobsResponse_component_prop1_items1_prop15";
-        n.schemaPath = "#/components/schemas/GetAllJobsResponse/properties/data/items/properties/zip";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetAllJobsResponse/properties/data/items/properties/zip";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1836
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2242;
-        n.sourceName = "GetChangelogsJsonResponse_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/categories";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/categories";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1837
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetChangelogsJsonResponse_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/created_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1838
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetChangelogsJsonResponse_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/html";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/html";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1839
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetChangelogsJsonResponse_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1840
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetChangelogsJsonResponse_component_prop1_items1_prop5";
-        n.schemaPath = "#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/image";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/image";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1841
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetChangelogsJsonResponse_component_prop1_items1_prop6";
-        n.schemaPath = "#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/link";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/link";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1842
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetChangelogsJsonResponse_component_prop1_items1_prop7";
-        n.schemaPath = "#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1843
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetChangelogsJsonResponse_component_prop1_items1_prop8";
-        n.schemaPath = "#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/slug";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetChangelogsJsonResponse/properties/data/items/properties/slug";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1844
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/active";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/active";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1845
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/airlocked";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/airlocked";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1846
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/cached";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/cached";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1847
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.annExtras.push_back({"x-torbox-nullable", "true"});
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/cached_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/cached_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1848
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop5";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/created_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1849
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop6";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/download_speed";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/download_speed";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1850
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop7";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/download_state";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/download_state";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1851
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop8";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/download_type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/download_type";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1852
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop9";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/eta";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/eta";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1853
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop10";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/hash";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/hash";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1854
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop11";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1855
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop12";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/magnet";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/magnet";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1856
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop13";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1857
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop14";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/original_url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/original_url";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1858
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop15";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/peers";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/peers";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1859
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop16";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/private";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/private";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1860
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop17";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/progress";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/progress";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1861
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop18";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/ratio";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/ratio";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1862
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop19";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/seed_torrent";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/seed_torrent";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1863
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop20";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/seeds";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/seeds";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1864
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop21";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/size";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/size";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1865
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2243;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop22";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/tags";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/tags";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1866
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop23";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/updated_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/updated_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1867
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetDownloadListResponse_component_prop1_items1_prop24";
-        n.schemaPath = "#/components/schemas/GetDownloadListResponse/properties/data/items/properties/upload_speed";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetDownloadListResponse/properties/data/items/properties/upload_speed";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1868
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/daily_bandwidth_limit";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/daily_bandwidth_limit";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1869
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/daily_bandwidth_used";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/daily_bandwidth_used";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1870
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/daily_link_limit";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/daily_link_limit";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1871
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/daily_link_used";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/daily_link_used";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1872
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2244;
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop5";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/domains";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/domains";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1873
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop6";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/icon";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/icon";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1874
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop7";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1875
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop8";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1876
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop9";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/note";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/note";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1877
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop10";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/nsfw";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/nsfw";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1878
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop11";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/per_link_size_limit";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/per_link_size_limit";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1879
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop12";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/regex";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/regex";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1880
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop13";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/status";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/status";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1881
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop14";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/type";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1882
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetHosterListResponse_component_prop1_items1_prop15";
-        n.schemaPath = "#/components/schemas/GetHosterListResponse/properties/data/items/properties/url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetHosterListResponse/properties/data/items/properties/url";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1883
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.annExtras.push_back({"x-torbox-nullable", "true"});
-        n.sourceName = "GetNotificationFeedResponse_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/action";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/action";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1884
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.annExtras.push_back({"x-torbox-nullable", "true"});
-        n.sourceName = "GetNotificationFeedResponse_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/action_cta";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/action_cta";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1885
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.annExtras.push_back({"x-torbox-nullable", "true"});
-        n.sourceName = "GetNotificationFeedResponse_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/action_data";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/action_data";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1886
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetNotificationFeedResponse_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/auth_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/auth_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1887
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetNotificationFeedResponse_component_prop1_items1_prop5";
-        n.schemaPath = "#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/created_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1888
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetNotificationFeedResponse_component_prop1_items1_prop6";
-        n.schemaPath = "#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1889
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetNotificationFeedResponse_component_prop1_items1_prop7";
-        n.schemaPath = "#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/message";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/message";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1890
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetNotificationFeedResponse_component_prop1_items1_prop8";
-        n.schemaPath = "#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/title";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetNotificationFeedResponse/properties/data/items/properties/title";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1891
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/created_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1892
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/downloaded";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/downloaded";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1893
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1894
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/ignored";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/ignored";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1895
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop5";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/link";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/link";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1896
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop6";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1897
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop7";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/rss_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/rss_name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1898
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop8";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/rss_url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/rss_url";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1899
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop9";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/seed_torrents";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/seed_torrents";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1900
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop10";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/status";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/status";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1901
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop11";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/status_message";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/status_message";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1902
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetRssFeedItemsResponse_component_prop1_items1_prop12";
-        n.schemaPath = "#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetRssFeedItemsResponse/properties/data/items/properties/type";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1903
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetSpeedtestFilesResponse_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/closest";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/closest";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1904
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2449);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "lat"; b.node = 2245; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "lng"; b.node = 2246; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetSpeedtestFilesResponse_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/coordinates";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/coordinates";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1905
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSpeedtestFilesResponse_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/domain";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/domain";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1906
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSpeedtestFilesResponse_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1907
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSpeedtestFilesResponse_component_prop1_items1_prop5";
-        n.schemaPath = "#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/path";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/path";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1908
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSpeedtestFilesResponse_component_prop1_items1_prop6";
-        n.schemaPath = "#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/region";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/region";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1909
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSpeedtestFilesResponse_component_prop1_items1_prop7";
-        n.schemaPath = "#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/url";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSpeedtestFilesResponse/properties/data/items/properties/url";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1910
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2247;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop6_prop1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/audios";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/audios";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1911
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop6_prop2";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/chapters";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/chapters";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1912
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2248;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop6_prop3";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/subtitles";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/subtitles";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1913
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop6_prop4";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/thumbnail";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/thumbnail";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1914
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2391);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "bitrate"; b.node = 2249; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec"; b.node = 2250; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec_type"; b.node = 2251; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "duration"; b.node = 2252; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "file_name"; b.node = 2253; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "frame_rate"; b.node = 2254; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "height"; b.node = 2255; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "index"; b.node = 2256; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "opensubtitles_hash"; b.node = 2257; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "pixel_format"; b.node = 2258; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2259; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2260; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title_data"; b.node = 2261; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "total_chunks"; b.node = 2262; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "width"; b.node = 2263; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop6_prop5";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/video";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/metadata/properties/video";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1915
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2264;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/actors";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/actors";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1916
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop2";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/backdrop";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/backdrop";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1917
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2265;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop3";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/characters";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/characters";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1918
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop4";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/contentRating";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/contentRating";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1919
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop5";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/description";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/description";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1920
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop6";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/episodesNumber";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/episodesNumber";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1921
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2266;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop7";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/genres";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/genres";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1922
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop8";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/globalID";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/globalID";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1923
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop9";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1924
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop10";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/image";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/image";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1925
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop11";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/isAdult";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/isAdult";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1926
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2267;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop12";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/keywords";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/keywords";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1927
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2268;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop13";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/languages";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/languages";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1928
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop14";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/link";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/link";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1929
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop15";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/mediaType";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/mediaType";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1930
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop16";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/rating";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/rating";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1931
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop17";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/releaseYears";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/releaseYears";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1932
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop18";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/releasedDate";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/releasedDate";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1933
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop19";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/runtime";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/runtime";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1934
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop20";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/title";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/title";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1935
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2269;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop21";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/titles";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/titles";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1936
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2270;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop22";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/titles_full";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/titles_full";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1937
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 32u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop23";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/trailer";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/trailer";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1938
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_component_prop1_prop10_prop24";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse/properties/data/properties/search_metadata/properties/type";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1939
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2390);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "channel_layout"; b.node = 2271; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "channels"; b.node = 2272; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec"; b.node = 2273; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "codec_type"; b.node = 2274; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "default"; b.node = 2275; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "index"; b.node = 2276; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "language"; b.node = 2277; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "language_full"; b.node = 2278; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "sample_rate"; b.node = 2279; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2280; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop1_items1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/audios/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/audios/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1940
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop3_items1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/subtitles/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/subtitles/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1941
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/bitrate";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/bitrate";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1942
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop2";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/codec";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/codec";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1943
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop3";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/codec_type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/codec_type";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1944
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop4";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/duration";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/duration";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1945
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop5";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/file_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/file_name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1946
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop6";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/frame_rate";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/frame_rate";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1947
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop7";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/height";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/height";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1948
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop8";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/index";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/index";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1949
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop9";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/opensubtitles_hash";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/opensubtitles_hash";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1950
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop10";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/pixel_format";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/pixel_format";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1951
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop11";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/size";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/size";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1952
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop12";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/title";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/title";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1953
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 32u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop13";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/title_data";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/title_data";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1954
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop14";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/total_chunks";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/total_chunks";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1955
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetStreamDataResponse_data_component_prop6_prop5_prop15";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/width";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/metadata/properties/video/properties/width";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1956
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop1_items1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/actors/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/actors/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1957
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop3_items1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/characters/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/characters/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1958
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop7_items1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/genres/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/genres/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1959
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop12_items1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/keywords/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/keywords/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1960
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop13_items1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/languages/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/languages/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1961
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop21_items1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/titles/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/titles/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1962
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2393);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "language"; b.node = 2281; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "title"; b.node = 2282; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetStreamDataResponse_data_component_prop10_prop22_items1";
-        n.schemaPath = "#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/titles_full/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetStreamDataResponse_data/properties/search_metadata/properties/titles_full/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1963
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSubscriptionsResponse_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/auth_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/auth_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1964
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSubscriptionsResponse_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/created_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/created_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1965
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSubscriptionsResponse_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/email_token";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/email_token";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1966
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSubscriptionsResponse_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/gateway";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/gateway";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1967
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSubscriptionsResponse_component_prop1_items1_prop5";
-        n.schemaPath = "#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/plan_code";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/plan_code";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1968
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSubscriptionsResponse_component_prop1_items1_prop6";
-        n.schemaPath = "#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/plan_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/plan_name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1969
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSubscriptionsResponse_component_prop1_items1_prop7";
-        n.schemaPath = "#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/status";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/status";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1970
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSubscriptionsResponse_component_prop1_items1_prop8";
-        n.schemaPath = "#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/subscription_code";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/subscription_code";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1971
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetSubscriptionsResponse_component_prop1_items1_prop9";
-        n.schemaPath = "#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/updated_at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetSubscriptionsResponse/properties/data/items/properties/updated_at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1972
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTagsResponse_component_prop1_prop1_prop1";
-        n.schemaPath = "#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/display_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/display_name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1973
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetTagsResponse_component_prop1_prop1_prop2";
-        n.schemaPath = "#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1974
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetTagsResponse_component_prop1_prop1_prop3";
-        n.schemaPath = "#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/num_downloads";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/num_downloads";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1975
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2283;
-        n.sourceName = "GetTagsResponse_component_prop1_prop1_prop4";
-        n.schemaPath = "#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/torrent_ids";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/torrent_ids";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1976
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetTagsResponse_component_prop1_prop1_prop5";
-        n.schemaPath = "#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/total_size";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/total_size";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1977
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2284;
-        n.sourceName = "GetTagsResponse_component_prop1_prop1_prop6";
-        n.schemaPath = "#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/usenet_ids";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/usenet_ids";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1978
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 16u;
-        n.items = 2285;
-        n.sourceName = "GetTagsResponse_component_prop1_prop1_prop7";
-        n.schemaPath = "#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/web_ids";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse/properties/data/properties/string/properties/web_ids";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1979
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetTagsResponse_data_component_prop1_prop4_items1";
-        n.schemaPath = "#/components/schemas/GetTagsResponse_data/properties/string/properties/torrent_ids/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data/properties/string/properties/torrent_ids/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1980
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetTagsResponse_data_component_prop1_prop6_items1";
-        n.schemaPath = "#/components/schemas/GetTagsResponse_data/properties/string/properties/usenet_ids/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data/properties/string/properties/usenet_ids/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1981
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetTagsResponse_data_component_prop1_prop7_items1";
-        n.schemaPath = "#/components/schemas/GetTagsResponse_data/properties/string/properties/web_ids/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTagsResponse_data/properties/string/properties/web_ids/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1982
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2467);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "id"; b.node = 2286; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "name"; b.node = 2287; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2288; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetTorrentInfoFromFileResponse_component_prop1_prop1_items1";
-        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/files/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/files/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1983
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTorrentInfoFromFileResponse_component_prop1_prop7_items1";
-        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/trackers/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse/properties/data/properties/trackers/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1984
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse_data/properties/files/items/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse_data/properties/files/items/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1985
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse_data/properties/files/items/properties/name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse_data/properties/files/items/properties/name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1986
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetTorrentInfoFromFileResponse_data/properties/files/items/properties/size";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoFromFileResponse_data/properties/files/items/properties/size";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1987
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2467);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "id"; b.node = 2289; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "name"; b.node = 2290; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "size"; b.node = 2291; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetTorrentInfoResponse_component_prop1_prop1_items1";
-        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse/properties/data/properties/files/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse/properties/data/properties/files/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1988
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTorrentInfoResponse_component_prop1_prop7_items1";
-        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse/properties/data/properties/trackers/items";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse/properties/data/properties/trackers/items";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1989
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetTorrentInfoResponse_data_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse_data/properties/files/items/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse_data/properties/files/items/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1990
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTorrentInfoResponse_data_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse_data/properties/files/items/properties/name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse_data/properties/files/items/properties/name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1991
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetTorrentInfoResponse_data_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetTorrentInfoResponse_data/properties/files/items/properties/size";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentInfoResponse_data/properties/files/items/properties/size";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1992
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/absolute_path";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/absolute_path";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1993
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/hash";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/hash";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1994
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1995
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/infected";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/infected";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1996
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.annExtras.push_back({"x-torbox-nullable", "true"});
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop5";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/md5";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/md5";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1997
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop6";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/mimetype";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/mimetype";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1998
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop7";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 1999
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.annExtras.push_back({"x-torbox-nullable", "true"});
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop8";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/opensubtitles_hash";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/opensubtitles_hash";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2000
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop9";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/s3_path";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/s3_path";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2001
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop10";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/short_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/short_name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2002
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop11";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/size";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/size";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2003
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetTorrentListResponseDataInner_component_prop17_items1_prop12";
-        n.schemaPath = "#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/zipped";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTorrentListResponseDataInner/properties/files/items/properties/zipped";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2004
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 4u;
-        n.sourceName = "GetTransactionsResponse_component_prop1_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetTransactionsResponse/properties/data/items/properties/amount";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTransactionsResponse/properties/data/items/properties/amount";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2005
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTransactionsResponse_component_prop1_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetTransactionsResponse/properties/data/items/properties/at";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTransactionsResponse/properties/data/items/properties/at";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2006
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTransactionsResponse_component_prop1_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetTransactionsResponse/properties/data/items/properties/transaction_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTransactionsResponse/properties/data/items/properties/transaction_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2007
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetTransactionsResponse_component_prop1_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetTransactionsResponse/properties/data/items/properties/type";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetTransactionsResponse/properties/data/items/properties/type";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2008
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop1";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/absolute_path";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/absolute_path";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2009
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop2";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/hash";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/hash";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2010
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop3";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2011
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop4";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/infected";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/infected";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2012
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.annExtras.push_back({"x-torbox-nullable", "true"});
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop5";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/md5";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/md5";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2013
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop6";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/mimetype";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/mimetype";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2014
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop7";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2015
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.annExtras.push_back({"x-torbox-nullable", "true"});
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop8";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/opensubtitles_hash";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/opensubtitles_hash";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2016
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop9";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/s3_path";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/s3_path";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2017
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop10";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/short_name";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/short_name";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2018
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 64u;
-        n.annFormat = "\"int64\"";
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop11";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/size";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/size";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2019
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUsenetListResponseDataInner_component_prop15_items1_prop12";
-        n.schemaPath = "#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/zipped";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetListResponseDataInner/properties/files/items/properties/zipped";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2020
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop1";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/allow_zipped";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/allow_zipped";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2021
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop2";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/append_filename_to_links";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/append_filename_to_links";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2022
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop3";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/cdn_selection";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/cdn_selection";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2023
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.applicator = ApplicatorKind::ref;
-        n.children.push_back(2481);
-        n.hasObjectSchema = true;
-        { PropertyBinding b; b.name = "active"; b.node = 2292; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "borrowed"; b.node = 2293; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "cached"; b.node = 2294; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "download_ready"; b.node = 2295; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "downloading"; b.node = 2296; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "inactive"; b.node = 2297; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "private"; b.node = 2298; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "processing"; b.node = 2299; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "queued"; b.node = 2300; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "torrents"; b.node = 2301; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "uncached"; b.node = 2302; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "uploading"; b.node = 2303; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "usenet_downloads"; b.node = 2304; n.properties.push_back(std::move(b)); }
-        { PropertyBinding b; b.name = "web_downloads"; b.node = 2305; n.properties.push_back(std::move(b)); }
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop4";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/dashboard_filter";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/dashboard_filter";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2024
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop5";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/dashboard_sort";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/dashboard_sort";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2025
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop6";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/disable_ai";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/disable_ai";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2026
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop7";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/discord_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/discord_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2027
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop8";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/discord_notifications";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/discord_notifications";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2028
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop9";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/download_speed_in_tab";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/download_speed_in_tab";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2029
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop10";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/email_notifications";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/email_notifications";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2030
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop11";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/gofile_api_key";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/gofile_api_key";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2031
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop12";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/gofile_folder_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/gofile_folder_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2032
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop13";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/google_drive_folder_id";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/google_drive_folder_id";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2033
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 2u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop14";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/jdownloader_notifications";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/jdownloader_notifications";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2034
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop15";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/mega_email";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/mega_email";
-        reg.nodes.push_back(std::move(n));
-    }
-
-    { // node 2035
-        SchemaNode n;
-        n.resourceIdentity = 0;
-        n.typeFlags = 8u;
-        n.sourceName = "GetUserDataResponse_component_prop1_prop16_prop16";
-        n.schemaPath = "#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/mega_password";
-        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUserDataResponse/properties/data/properties/settings/properties/mega_password";
+        n.sourceName = "GetUsenetDownloadResponse_component_prop1_prop16";
+        n.schemaPath = "#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/hash";
+        n.absSchemaUri = "urn:openapi-generator:cpp-boost-beast:schema#/components/schemas/GetUsenetDownloadResponse/properties/data/properties/hash";
         reg.nodes.push_back(std::move(n));
     }
 }
 
 SchemaIndex schemaNodeForChunk3(std::string const& id) {
-    if (id == "GetUserDataResponse_component_prop1_prop24") return 1527;
-    if (id == "GetUserDataResponse_component_prop1_prop25") return 1528;
-    if (id == "GetUserDataResponse_data_component_prop16_prop1") return 1529;
-    if (id == "GetUserDataResponse_data_component_prop16_prop2") return 1530;
-    if (id == "GetUserDataResponse_data_component_prop16_prop3") return 1531;
-    if (id == "GetUserDataResponse_data_component_prop16_prop4") return 1532;
-    if (id == "GetUserDataResponse_data_component_prop16_prop5") return 1533;
-    if (id == "GetUserDataResponse_data_component_prop16_prop6") return 1534;
-    if (id == "GetUserDataResponse_data_component_prop16_prop7") return 1535;
-    if (id == "GetUserDataResponse_data_component_prop16_prop8") return 1536;
-    if (id == "GetUserDataResponse_data_component_prop16_prop9") return 1537;
-    if (id == "GetUserDataResponse_data_component_prop16_prop10") return 1538;
-    if (id == "GetUserDataResponse_data_component_prop16_prop11") return 1539;
-    if (id == "GetUserDataResponse_data_component_prop16_prop12") return 1540;
-    if (id == "GetUserDataResponse_data_component_prop16_prop13") return 1541;
-    if (id == "GetUserDataResponse_data_component_prop16_prop14") return 1542;
-    if (id == "GetUserDataResponse_data_component_prop16_prop15") return 1543;
-    if (id == "GetUserDataResponse_data_component_prop16_prop16") return 1544;
-    if (id == "GetUserDataResponse_data_component_prop16_prop17") return 1545;
-    if (id == "GetUserDataResponse_data_component_prop16_prop18") return 1546;
-    if (id == "GetUserDataResponse_data_component_prop16_prop19") return 1547;
-    if (id == "GetUserDataResponse_data_component_prop16_prop20") return 1548;
-    if (id == "GetUserDataResponse_data_component_prop16_prop21") return 1549;
-    if (id == "GetUserDataResponse_data_component_prop16_prop22") return 1550;
-    if (id == "GetUserDataResponse_data_component_prop16_prop23") return 1551;
-    if (id == "GetUserDataResponse_data_component_prop16_prop24") return 1552;
-    if (id == "GetUserDataResponse_data_component_prop16_prop25") return 1553;
-    if (id == "GetUserDataResponse_data_component_prop16_prop26") return 1554;
-    if (id == "GetUserDataResponse_data_component_prop16_prop27") return 1555;
-    if (id == "GetUserDataResponse_data_component_prop16_prop28") return 1556;
-    if (id == "GetUserDataResponse_data_component_prop16_prop29") return 1557;
-    if (id == "GetUserDataResponse_data_component_prop16_prop30") return 1558;
-    if (id == "GetUserDataResponse_data_component_prop16_prop31") return 1559;
-    if (id == "GetUserDataResponse_data_component_prop16_prop32") return 1560;
-    if (id == "GetUserDataResponse_data_component_prop16_prop33") return 1561;
-    if (id == "GetUserDataResponse_data_component_prop16_prop34") return 1562;
-    if (id == "GetUserDataResponse_data_component_prop16_prop35") return 1563;
-    if (id == "GetUserDataResponse_data_component_prop16_prop36") return 1564;
-    if (id == "GetUserDataResponse_data_component_prop16_prop37") return 1565;
-    if (id == "GetUserDataResponse_data_component_prop16_prop38") return 1566;
-    if (id == "GetUserDataResponse_data_component_prop16_prop39") return 1567;
-    if (id == "GetUserDataResponse_data_component_prop16_prop40") return 1568;
-    if (id == "GetUserDataResponse_data_component_prop16_prop41") return 1569;
-    if (id == "GetUserDataResponse_data_component_prop16_prop42") return 1570;
-    if (id == "GetUserDataResponse_data_component_prop16_prop43") return 1571;
-    if (id == "GetUserDataResponse_data_component_prop16_prop44") return 1572;
-    if (id == "GetUserDataResponse_data_component_prop16_prop45") return 1573;
-    if (id == "GetUserDataResponse_data_component_prop16_prop46") return 1574;
-    if (id == "GetUserDataResponse_data_component_prop16_prop47") return 1575;
-    if (id == "GetUserDataResponse_data_component_prop16_prop48") return 1576;
-    if (id == "GetUserDataResponse_data_component_prop16_prop49") return 1577;
-    if (id == "GetUserDataResponse_data_component_prop16_prop50") return 1578;
-    if (id == "GetUserDataResponse_data_component_prop16_prop51") return 1579;
-    if (id == "GetUserDataResponse_data_component_prop16_prop52") return 1580;
-    if (id == "GetUserDataResponse_data_component_prop16_prop53") return 1581;
-    if (id == "GetUserDataResponse_data_component_prop16_prop54") return 1582;
-    if (id == "GetUserDataResponse_data_component_prop16_prop55") return 1583;
-    if (id == "GetUserDataResponse_data_component_prop16_prop56") return 1584;
-    if (id == "GetUserDataResponse_data_component_prop16_prop57") return 1585;
-    if (id == "GetUserDataResponse_data_component_prop16_prop58") return 1586;
-    if (id == "GetUserDataResponse_data_component_prop16_prop59") return 1587;
-    if (id == "GetUserDataResponse_data_component_prop16_prop60") return 1588;
-    if (id == "GetUserDataResponse_data_component_prop16_prop61") return 1589;
-    if (id == "GetUserDataResponse_data_component_prop16_prop62") return 1590;
-    if (id == "GetUserDataResponse_data_component_prop16_prop63") return 1591;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop1") return 1592;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop2") return 1593;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop3") return 1594;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop4") return 1595;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop5") return 1596;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop6") return 1597;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop7") return 1598;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop8") return 1599;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop9") return 1600;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop10") return 1601;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop11") return 1602;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop12") return 1603;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop13") return 1604;
-    if (id == "GetUserDataResponse_data_settings_component_prop4_prop14") return 1605;
-    if (id == "GetUserDataResponse_data_settings_component_prop28_items1") return 1606;
-    if (id == "GetUserDataResponse_data_settings_component_prop32_items1") return 1607;
-    if (id == "GetUserDataResponse_data_settings_component_prop37_items1") return 1608;
-    if (id == "GetUserDataResponse_data_settings_component_prop38_items1") return 1609;
-    if (id == "GetUserDataResponse_data_settings_component_prop48_items1") return 1610;
-    if (id == "GetUserStatsResponse_component_prop1_prop1") return 1611;
-    if (id == "GetUserStatsResponse_component_prop1_prop2") return 1612;
-    if (id == "GetUserStatsResponse_data_component_prop1_items1") return 1613;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop1") return 1614;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop2") return 1615;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop3") return 1616;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop4") return 1617;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop5") return 1618;
-    if (id == "GetUserStatsResponse_data_component_prop2_prop6") return 1619;
-    if (id == "GetVendorAccountResponse_component_prop1_prop1") return 1620;
-    if (id == "GetVendorAccountResponse_component_prop1_prop2") return 1621;
-    if (id == "GetVendorAccountResponse_component_prop1_prop3") return 1622;
-    if (id == "GetVendorAccountResponse_component_prop1_prop4") return 1623;
-    if (id == "GetVendorAccountResponse_component_prop1_prop5") return 1624;
-    if (id == "GetVendorAccountResponse_component_prop1_prop6") return 1625;
-    if (id == "GetVendorAccountResponse_component_prop1_prop7") return 1626;
-    if (id == "GetVendorAccountResponse_component_prop1_prop8") return 1627;
-    if (id == "GetVendorAccountResponse_component_prop1_prop9") return 1628;
-    if (id == "GetVendorAccountResponse_component_prop1_prop10") return 1629;
-    if (id == "GetVendorAccountResponse_component_prop1_prop11") return 1630;
-    if (id == "GetVendorAccountResponse_component_prop1_prop12") return 1631;
-    if (id == "GetVendorAccountResponse_component_prop1_prop13") return 1632;
-    if (id == "GetVendorAccountResponse_component_prop1_prop14") return 1633;
-    if (id == "GetVendorAccountResponse_component_prop1_prop15") return 1634;
-    if (id == "GetVendorUserResponse_component_prop1_prop1") return 1635;
-    if (id == "GetVendorUserResponse_component_prop1_prop2") return 1636;
-    if (id == "GetVendorUserResponse_component_prop1_prop3") return 1637;
-    if (id == "GetVendorUserResponse_component_prop1_prop4") return 1638;
-    if (id == "GetVendorUserResponse_component_prop1_prop5") return 1639;
-    if (id == "GetVendorUserResponse_component_prop1_prop6") return 1640;
-    if (id == "GetVendorUserResponse_component_prop1_prop7") return 1641;
-    if (id == "GetVendorUserResponse_component_prop1_prop8") return 1642;
-    if (id == "GetVendorUserResponse_component_prop1_prop9") return 1643;
-    if (id == "GetVendorUserResponse_component_prop1_prop10") return 1644;
-    if (id == "GetVendorUserResponse_component_prop1_prop11") return 1645;
-    if (id == "GetVendorUserResponse_component_prop1_prop12") return 1646;
-    if (id == "GetVendorUserResponse_component_prop1_prop13") return 1647;
-    if (id == "GetVendorUserResponse_component_prop1_prop14") return 1648;
-    if (id == "GetVendorUserResponse_component_prop1_prop15") return 1649;
-    if (id == "GetVendorUserResponse_component_prop1_prop16") return 1650;
-    if (id == "GetVendorUserResponse_component_prop1_prop17") return 1651;
-    if (id == "GetVendorUserResponse_component_prop1_prop18") return 1652;
-    if (id == "GetVendorUserResponse_component_prop1_prop19") return 1653;
-    if (id == "GetVendorUserResponse_component_prop1_prop20") return 1654;
-    if (id == "GetVendorUserResponse_component_prop1_prop21") return 1655;
-    if (id == "GetVendorUserResponse_component_prop1_prop22") return 1656;
-    if (id == "GetVendorUserResponse_component_prop1_prop23") return 1657;
-    if (id == "GetVendorUserResponse_component_prop1_prop24") return 1658;
-    if (id == "GetVendorUserResponse_component_prop1_prop25") return 1659;
-    if (id == "GetVendorUserResponse_component_prop1_prop26") return 1660;
-    if (id == "GetVendorUsersResponse_component_prop1_items1") return 1661;
-    if (id == "GetWebDownloadListResponseDataInner_component_prop3_items1") return 1662;
-    if (id == "GetWebDownloadListResponseDataInner_component_prop16_items1") return 1663;
-    if (id == "GetWebDownloadListResponseDataInner_component_prop24_items1") return 1664;
-    if (id == "ListAssistantConversationsResponse_component_prop1_items1") return 1665;
-    if (id == "ListAssistantConversationsResponse_data_inner_component_prop4_prop1") return 1666;
-    if (id == "ListAssistantConversationsResponse_data_inner_component_prop4_prop2") return 1667;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop1") return 1668;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop2") return 1669;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop3") return 1670;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop4") return 1671;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop5") return 1672;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop6") return 1673;
-    if (id == "ReadAssistantConversationResponse_component_prop1_prop7") return 1674;
-    if (id == "ReadAssistantConversationResponse_data_component_prop3_items1") return 1675;
-    if (id == "RegisterVendorResponse_component_prop1_prop1") return 1676;
-    if (id == "RegisterVendorResponse_component_prop1_prop2") return 1677;
-    if (id == "RegisterVendorResponse_component_prop1_prop3") return 1678;
-    if (id == "RegisterVendorResponse_component_prop1_prop4") return 1679;
-    if (id == "RegisterVendorResponse_component_prop1_prop5") return 1680;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop1") return 1681;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop2") return 1682;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop3") return 1683;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop4") return 1684;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop5") return 1685;
-    if (id == "RegisterVendorUserResponse_component_prop1_prop6") return 1686;
-    if (id == "RequestDownloadBatch_component_prop1_items1") return 1687;
-    if (id == "RequestTorrentDownloadLinksGetResponse_component_prop1_items1") return 1688;
-    if (id == "RequestTorrentDownloadLinksPostResponse_component_prop1_items1") return 1689;
-    if (id == "RequestUsenetDownloadLinksGetResponse_component_prop1_items1") return 1690;
-    if (id == "RequestUsenetDownloadLinksPostResponse_component_prop1_items1") return 1691;
-    if (id == "RequestWebDownloadLinksGetResponse_component_prop1_items1") return 1692;
-    if (id == "RequestWebDownloadLinksPostResponse_component_prop1_items1") return 1693;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop1") return 1694;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop2") return 1695;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop3") return 1696;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop4") return 1697;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop5") return 1698;
-    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1_prop6") return 1699;
-    if (id == "SearchDownloadsResponse_component_prop1_items1") return 1700;
-    if (id == "SearchDownloadsResponse_data_inner_component_prop21_items1") return 1701;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop1") return 1702;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop2") return 1703;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop3") return 1704;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop4") return 1705;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop5") return 1706;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop6") return 1707;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop7") return 1708;
-    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1_prop8") return 1709;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop1") return 1710;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop2") return 1711;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop3") return 1712;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop4") return 1713;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop5") return 1714;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop6") return 1715;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop7") return 1716;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop8") return 1717;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop9") return 1718;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop10") return 1719;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop11") return 1720;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop12") return 1721;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop13") return 1722;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop14") return 1723;
-    if (id == "UpdateVendorAccountResponse_component_prop1_prop15") return 1724;
-    if (id == "UploadTo1fichierResponse_component_prop1_prop1") return 1725;
-    if (id == "UploadToGofileResponse_component_prop1_prop1") return 1726;
-    if (id == "UploadToGoogleDriveResponse_component_prop1_prop1") return 1727;
-    if (id == "UploadToOnedriveResponse_component_prop1_prop1") return 1728;
-    if (id == "UploadToPixeldrainResponse_component_prop1_prop1") return 1729;
-    if (id == "CreateStreamResponse_component_prop1_prop9_prop1") return 1730;
-    if (id == "CreateStreamResponse_component_prop1_prop9_prop2") return 1731;
-    if (id == "CreateStreamResponse_component_prop1_prop9_prop3") return 1732;
-    if (id == "CreateStreamResponse_component_prop1_prop11_prop1") return 1733;
-    if (id == "CreateStreamResponse_component_prop1_prop11_prop2") return 1734;
-    if (id == "CreateStreamResponse_component_prop1_prop11_prop3") return 1735;
-    if (id == "CreateStreamResponse_component_prop1_prop11_prop4") return 1736;
-    if (id == "CreateStreamResponse_component_prop1_prop11_prop5") return 1737;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop1") return 1738;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop2") return 1739;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop3") return 1740;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop4") return 1741;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop5") return 1742;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop6") return 1743;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop7") return 1744;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop8") return 1745;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop9") return 1746;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop10") return 1747;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop11") return 1748;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop12") return 1749;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop13") return 1750;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop14") return 1751;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop15") return 1752;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop16") return 1753;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop17") return 1754;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop18") return 1755;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop19") return 1756;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop20") return 1757;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop21") return 1758;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop22") return 1759;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop23") return 1760;
-    if (id == "CreateStreamResponse_component_prop1_prop21_prop24") return 1761;
-    if (id == "CreateStreamResponse_data_component_prop11_prop1_items1") return 1762;
-    if (id == "CreateStreamResponse_data_component_prop11_prop3_items1") return 1763;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop1") return 1764;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop2") return 1765;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop3") return 1766;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop4") return 1767;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop5") return 1768;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop6") return 1769;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop7") return 1770;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop8") return 1771;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop9") return 1772;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop10") return 1773;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop11") return 1774;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop12") return 1775;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop13") return 1776;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop14") return 1777;
-    if (id == "CreateStreamResponse_data_component_prop11_prop5_prop15") return 1778;
-    if (id == "CreateStreamResponse_data_component_prop21_prop1_items1") return 1779;
-    if (id == "CreateStreamResponse_data_component_prop21_prop3_items1") return 1780;
-    if (id == "CreateStreamResponse_data_component_prop21_prop7_items1") return 1781;
-    if (id == "CreateStreamResponse_data_component_prop21_prop12_items1") return 1782;
-    if (id == "CreateStreamResponse_data_component_prop21_prop13_items1") return 1783;
-    if (id == "CreateStreamResponse_data_component_prop21_prop21_items1") return 1784;
-    if (id == "CreateStreamResponse_data_component_prop21_prop22_items1") return 1785;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop1") return 1786;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop2") return 1787;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop3") return 1788;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop4") return 1789;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop5") return 1790;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop6") return 1791;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop7") return 1792;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop8") return 1793;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop9") return 1794;
-    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1_prop10") return 1795;
-    if (id == "CreateStreamResponse_data_search_metadata_component_prop22_items1_prop1") return 1796;
-    if (id == "CreateStreamResponse_data_search_metadata_component_prop22_items1_prop2") return 1797;
-    if (id == "CreateWebDownloadResponse_component_prop1_prop4_items1") return 1798;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop1") return 1799;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop2") return 1800;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop3") return 1801;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop4") return 1802;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop5") return 1803;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop6") return 1804;
-    if (id == "Get30DayStatsResponse_component_prop1_items1_prop7") return 1805;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop1") return 1806;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop2") return 1807;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop3") return 1808;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop4") return 1809;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop5") return 1810;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop6") return 1811;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop7") return 1812;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop8") return 1813;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop9") return 1814;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop10") return 1815;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop11") return 1816;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop12") return 1817;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop13") return 1818;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop14") return 1819;
-    if (id == "GetAllJobsByHashResponse_component_prop1_items1_prop15") return 1820;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop1") return 1821;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop2") return 1822;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop3") return 1823;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop4") return 1824;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop5") return 1825;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop6") return 1826;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop7") return 1827;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop8") return 1828;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop9") return 1829;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop10") return 1830;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop11") return 1831;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop12") return 1832;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop13") return 1833;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop14") return 1834;
-    if (id == "GetAllJobsResponse_component_prop1_items1_prop15") return 1835;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop1") return 1836;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop2") return 1837;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop3") return 1838;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop4") return 1839;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop5") return 1840;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop6") return 1841;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop7") return 1842;
-    if (id == "GetChangelogsJsonResponse_component_prop1_items1_prop8") return 1843;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop1") return 1844;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop2") return 1845;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop3") return 1846;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop4") return 1847;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop5") return 1848;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop6") return 1849;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop7") return 1850;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop8") return 1851;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop9") return 1852;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop10") return 1853;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop11") return 1854;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop12") return 1855;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop13") return 1856;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop14") return 1857;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop15") return 1858;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop16") return 1859;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop17") return 1860;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop18") return 1861;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop19") return 1862;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop20") return 1863;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop21") return 1864;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop22") return 1865;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop23") return 1866;
-    if (id == "GetDownloadListResponse_component_prop1_items1_prop24") return 1867;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop1") return 1868;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop2") return 1869;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop3") return 1870;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop4") return 1871;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop5") return 1872;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop6") return 1873;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop7") return 1874;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop8") return 1875;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop9") return 1876;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop10") return 1877;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop11") return 1878;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop12") return 1879;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop13") return 1880;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop14") return 1881;
-    if (id == "GetHosterListResponse_component_prop1_items1_prop15") return 1882;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop1") return 1883;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop2") return 1884;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop3") return 1885;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop4") return 1886;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop5") return 1887;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop6") return 1888;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop7") return 1889;
-    if (id == "GetNotificationFeedResponse_component_prop1_items1_prop8") return 1890;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop1") return 1891;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop2") return 1892;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop3") return 1893;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop4") return 1894;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop5") return 1895;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop6") return 1896;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop7") return 1897;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop8") return 1898;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop9") return 1899;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop10") return 1900;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop11") return 1901;
-    if (id == "GetRssFeedItemsResponse_component_prop1_items1_prop12") return 1902;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop1") return 1903;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop2") return 1904;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop3") return 1905;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop4") return 1906;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop5") return 1907;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop6") return 1908;
-    if (id == "GetSpeedtestFilesResponse_component_prop1_items1_prop7") return 1909;
-    if (id == "GetStreamDataResponse_component_prop1_prop6_prop1") return 1910;
-    if (id == "GetStreamDataResponse_component_prop1_prop6_prop2") return 1911;
-    if (id == "GetStreamDataResponse_component_prop1_prop6_prop3") return 1912;
-    if (id == "GetStreamDataResponse_component_prop1_prop6_prop4") return 1913;
-    if (id == "GetStreamDataResponse_component_prop1_prop6_prop5") return 1914;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop1") return 1915;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop2") return 1916;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop3") return 1917;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop4") return 1918;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop5") return 1919;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop6") return 1920;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop7") return 1921;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop8") return 1922;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop9") return 1923;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop10") return 1924;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop11") return 1925;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop12") return 1926;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop13") return 1927;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop14") return 1928;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop15") return 1929;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop16") return 1930;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop17") return 1931;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop18") return 1932;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop19") return 1933;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop20") return 1934;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop21") return 1935;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop22") return 1936;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop23") return 1937;
-    if (id == "GetStreamDataResponse_component_prop1_prop10_prop24") return 1938;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop1_items1") return 1939;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop3_items1") return 1940;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop1") return 1941;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop2") return 1942;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop3") return 1943;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop4") return 1944;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop5") return 1945;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop6") return 1946;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop7") return 1947;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop8") return 1948;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop9") return 1949;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop10") return 1950;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop11") return 1951;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop12") return 1952;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop13") return 1953;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop14") return 1954;
-    if (id == "GetStreamDataResponse_data_component_prop6_prop5_prop15") return 1955;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop1_items1") return 1956;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop3_items1") return 1957;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop7_items1") return 1958;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop12_items1") return 1959;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop13_items1") return 1960;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop21_items1") return 1961;
-    if (id == "GetStreamDataResponse_data_component_prop10_prop22_items1") return 1962;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop1") return 1963;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop2") return 1964;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop3") return 1965;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop4") return 1966;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop5") return 1967;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop6") return 1968;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop7") return 1969;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop8") return 1970;
-    if (id == "GetSubscriptionsResponse_component_prop1_items1_prop9") return 1971;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop1") return 1972;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop2") return 1973;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop3") return 1974;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop4") return 1975;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop5") return 1976;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop6") return 1977;
-    if (id == "GetTagsResponse_component_prop1_prop1_prop7") return 1978;
-    if (id == "GetTagsResponse_data_component_prop1_prop4_items1") return 1979;
-    if (id == "GetTagsResponse_data_component_prop1_prop6_items1") return 1980;
-    if (id == "GetTagsResponse_data_component_prop1_prop7_items1") return 1981;
-    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop1_items1") return 1982;
-    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop7_items1") return 1983;
-    if (id == "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop1") return 1984;
-    if (id == "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop2") return 1985;
-    if (id == "GetTorrentInfoFromFileResponse_data_component_prop1_items1_prop3") return 1986;
-    if (id == "GetTorrentInfoResponse_component_prop1_prop1_items1") return 1987;
-    if (id == "GetTorrentInfoResponse_component_prop1_prop7_items1") return 1988;
-    if (id == "GetTorrentInfoResponse_data_component_prop1_items1_prop1") return 1989;
-    if (id == "GetTorrentInfoResponse_data_component_prop1_items1_prop2") return 1990;
-    if (id == "GetTorrentInfoResponse_data_component_prop1_items1_prop3") return 1991;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop1") return 1992;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop2") return 1993;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop3") return 1994;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop4") return 1995;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop5") return 1996;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop6") return 1997;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop7") return 1998;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop8") return 1999;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop9") return 2000;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop10") return 2001;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop11") return 2002;
-    if (id == "GetTorrentListResponseDataInner_component_prop17_items1_prop12") return 2003;
-    if (id == "GetTransactionsResponse_component_prop1_items1_prop1") return 2004;
-    if (id == "GetTransactionsResponse_component_prop1_items1_prop2") return 2005;
-    if (id == "GetTransactionsResponse_component_prop1_items1_prop3") return 2006;
-    if (id == "GetTransactionsResponse_component_prop1_items1_prop4") return 2007;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop1") return 2008;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop2") return 2009;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop3") return 2010;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop4") return 2011;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop5") return 2012;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop6") return 2013;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop7") return 2014;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop8") return 2015;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop9") return 2016;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop10") return 2017;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop11") return 2018;
-    if (id == "GetUsenetListResponseDataInner_component_prop15_items1_prop12") return 2019;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop1") return 2020;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop2") return 2021;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop3") return 2022;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop4") return 2023;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop5") return 2024;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop6") return 2025;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop7") return 2026;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop8") return 2027;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop9") return 2028;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop10") return 2029;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop11") return 2030;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop12") return 2031;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop13") return 2032;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop14") return 2033;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop15") return 2034;
-    if (id == "GetUserDataResponse_component_prop1_prop16_prop16") return 2035;
+    if (id == "RequestWebDownloadLinksGetResponse_component_prop1") return 1347;
+    if (id == "RequestWebDownloadLinksGetResponse_component_prop2") return 1348;
+    if (id == "RequestWebDownloadLinksGetResponse_component_prop3") return 1349;
+    if (id == "RequestWebDownloadLinksGetResponse_component_prop4") return 1350;
+    if (id == "RequestWebDownloadLinksPostResponse_component_prop1") return 1351;
+    if (id == "RequestWebDownloadLinksPostResponse_component_prop2") return 1352;
+    if (id == "RequestWebDownloadLinksPostResponse_component_prop3") return 1353;
+    if (id == "RequestWebDownloadLinksPostResponse_component_prop4") return 1354;
+    if (id == "ResetNewsServerAccountPasswordResponse_component_prop1") return 1355;
+    if (id == "ResetNewsServerAccountPasswordResponse_component_prop2") return 1356;
+    if (id == "ResetNewsServerAccountPasswordResponse_component_prop3") return 1357;
+    if (id == "ResetNewsServerAccountPasswordResponse_component_prop4") return 1358;
+    if (id == "SearchDownloadsResponse_component_prop1") return 1359;
+    if (id == "SearchDownloadsResponse_component_prop2") return 1360;
+    if (id == "SearchDownloadsResponse_component_prop3") return 1361;
+    if (id == "SearchDownloadsResponse_component_prop4") return 1362;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop1") return 1363;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop2") return 1364;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop3") return 1365;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop4") return 1366;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop5") return 1367;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop6") return 1368;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop7") return 1369;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop8") return 1370;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop9") return 1371;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop10") return 1372;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop11") return 1373;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop12") return 1374;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop13") return 1375;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop14") return 1376;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop15") return 1377;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop16") return 1378;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop17") return 1379;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop18") return 1380;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop19") return 1381;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop20") return 1382;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop21") return 1383;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop22") return 1384;
+    if (id == "SearchDownloadsResponse_data_inner_component_prop23") return 1385;
+    if (id == "SendTestNotificationResponse_component_prop1") return 1386;
+    if (id == "SendTestNotificationResponse_component_prop2") return 1387;
+    if (id == "SendTestNotificationResponse_component_prop3") return 1388;
+    if (id == "SendTestNotificationResponse_component_prop4") return 1389;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop1") return 1390;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop2") return 1391;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop3") return 1392;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_component_prop4") return 1393;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_data_component_prop1") return 1394;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_data_component_prop2") return 1395;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_data_component_prop3") return 1396;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_data_component_prop4") return 1397;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_data_component_prop5") return 1398;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_data_component_prop6") return 1399;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_data_component_prop7") return 1400;
+    if (id == "StartDeviceCodeAuthorizationProcessResponse_data_component_prop8") return 1401;
+    if (id == "UnregisterOauthLinkResponse_component_prop1") return 1402;
+    if (id == "UnregisterOauthLinkResponse_component_prop2") return 1403;
+    if (id == "UnregisterOauthLinkResponse_component_prop3") return 1404;
+    if (id == "UnregisterOauthLinkResponse_component_prop4") return 1405;
+    if (id == "UpdateVendorAccountResponse_component_prop1") return 1406;
+    if (id == "UpdateVendorAccountResponse_component_prop2") return 1407;
+    if (id == "UpdateVendorAccountResponse_component_prop3") return 1408;
+    if (id == "UpdateVendorAccountResponse_component_prop4") return 1409;
+    if (id == "UploadTo1fichierResponse_component_prop1") return 1410;
+    if (id == "UploadTo1fichierResponse_component_prop2") return 1411;
+    if (id == "UploadTo1fichierResponse_component_prop3") return 1412;
+    if (id == "UploadTo1fichierResponse_component_prop4") return 1413;
+    if (id == "UploadToGofileResponse_component_prop1") return 1414;
+    if (id == "UploadToGofileResponse_component_prop2") return 1415;
+    if (id == "UploadToGofileResponse_component_prop3") return 1416;
+    if (id == "UploadToGofileResponse_component_prop4") return 1417;
+    if (id == "UploadToGoogleDriveResponse_component_prop1") return 1418;
+    if (id == "UploadToGoogleDriveResponse_component_prop2") return 1419;
+    if (id == "UploadToGoogleDriveResponse_component_prop3") return 1420;
+    if (id == "UploadToGoogleDriveResponse_component_prop4") return 1421;
+    if (id == "UploadToGoogleDriveResponse_data_component_prop1") return 1422;
+    if (id == "UploadToOnedriveResponse_component_prop1") return 1423;
+    if (id == "UploadToOnedriveResponse_component_prop2") return 1424;
+    if (id == "UploadToOnedriveResponse_component_prop3") return 1425;
+    if (id == "UploadToOnedriveResponse_component_prop4") return 1426;
+    if (id == "UploadToPixeldrainResponse_component_prop1") return 1427;
+    if (id == "UploadToPixeldrainResponse_component_prop2") return 1428;
+    if (id == "UploadToPixeldrainResponse_component_prop3") return 1429;
+    if (id == "UploadToPixeldrainResponse_component_prop4") return 1430;
+    if (id == "BaseSettingsModel_component_prop27_items1") return 1431;
+    if (id == "BaseSettingsModel_component_prop31_items1") return 1432;
+    if (id == "BaseSettingsModel_component_prop36_items1") return 1433;
+    if (id == "BaseSettingsModel_component_prop37_items1") return 1434;
+    if (id == "BaseSettingsModel_component_prop47_items1") return 1435;
+    if (id == "ChatRequest_component_prop1_items1") return 1436;
+    if (id == "ChatRequest_component_prop2_items1") return 1437;
+    if (id == "CheckCached_component_prop1_items1") return 1438;
+    if (id == "CreateStreamResponse_component_prop1_prop1") return 1439;
+    if (id == "CreateStreamResponse_component_prop1_prop2") return 1440;
+    if (id == "CreateStreamResponse_component_prop1_prop3") return 1441;
+    if (id == "CreateStreamResponse_component_prop1_prop4") return 1442;
+    if (id == "CreateStreamResponse_component_prop1_prop5") return 1443;
+    if (id == "CreateStreamResponse_component_prop1_prop6") return 1444;
+    if (id == "CreateStreamResponse_component_prop1_prop7") return 1445;
+    if (id == "CreateStreamResponse_component_prop1_prop8") return 1446;
+    if (id == "CreateStreamResponse_component_prop1_prop9") return 1447;
+    if (id == "CreateStreamResponse_component_prop1_prop10") return 1448;
+    if (id == "CreateStreamResponse_component_prop1_prop11") return 1449;
+    if (id == "CreateStreamResponse_component_prop1_prop12") return 1450;
+    if (id == "CreateStreamResponse_component_prop1_prop13") return 1451;
+    if (id == "CreateStreamResponse_component_prop1_prop14") return 1452;
+    if (id == "CreateStreamResponse_component_prop1_prop15") return 1453;
+    if (id == "CreateStreamResponse_component_prop1_prop16") return 1454;
+    if (id == "CreateStreamResponse_component_prop1_prop17") return 1455;
+    if (id == "CreateStreamResponse_component_prop1_prop18") return 1456;
+    if (id == "CreateStreamResponse_component_prop1_prop19") return 1457;
+    if (id == "CreateStreamResponse_component_prop1_prop20") return 1458;
+    if (id == "CreateStreamResponse_component_prop1_prop21") return 1459;
+    if (id == "CreateStreamResponse_component_prop1_prop22") return 1460;
+    if (id == "CreateStreamResponse_component_prop1_prop23") return 1461;
+    if (id == "CreateStreamResponse_component_prop1_prop24") return 1462;
+    if (id == "CreateStreamResponse_component_prop1_prop25") return 1463;
+    if (id == "CreateStreamResponse_component_prop1_prop26") return 1464;
+    if (id == "CreateStreamResponse_component_prop1_prop27") return 1465;
+    if (id == "CreateStreamResponse_data_component_prop9_prop1") return 1466;
+    if (id == "CreateStreamResponse_data_component_prop9_prop2") return 1467;
+    if (id == "CreateStreamResponse_data_component_prop9_prop3") return 1468;
+    if (id == "CreateStreamResponse_data_component_prop11_prop1") return 1469;
+    if (id == "CreateStreamResponse_data_component_prop11_prop2") return 1470;
+    if (id == "CreateStreamResponse_data_component_prop11_prop3") return 1471;
+    if (id == "CreateStreamResponse_data_component_prop11_prop4") return 1472;
+    if (id == "CreateStreamResponse_data_component_prop11_prop5") return 1473;
+    if (id == "CreateStreamResponse_data_component_prop21_prop1") return 1474;
+    if (id == "CreateStreamResponse_data_component_prop21_prop2") return 1475;
+    if (id == "CreateStreamResponse_data_component_prop21_prop3") return 1476;
+    if (id == "CreateStreamResponse_data_component_prop21_prop4") return 1477;
+    if (id == "CreateStreamResponse_data_component_prop21_prop5") return 1478;
+    if (id == "CreateStreamResponse_data_component_prop21_prop6") return 1479;
+    if (id == "CreateStreamResponse_data_component_prop21_prop7") return 1480;
+    if (id == "CreateStreamResponse_data_component_prop21_prop8") return 1481;
+    if (id == "CreateStreamResponse_data_component_prop21_prop9") return 1482;
+    if (id == "CreateStreamResponse_data_component_prop21_prop10") return 1483;
+    if (id == "CreateStreamResponse_data_component_prop21_prop11") return 1484;
+    if (id == "CreateStreamResponse_data_component_prop21_prop12") return 1485;
+    if (id == "CreateStreamResponse_data_component_prop21_prop13") return 1486;
+    if (id == "CreateStreamResponse_data_component_prop21_prop14") return 1487;
+    if (id == "CreateStreamResponse_data_component_prop21_prop15") return 1488;
+    if (id == "CreateStreamResponse_data_component_prop21_prop16") return 1489;
+    if (id == "CreateStreamResponse_data_component_prop21_prop17") return 1490;
+    if (id == "CreateStreamResponse_data_component_prop21_prop18") return 1491;
+    if (id == "CreateStreamResponse_data_component_prop21_prop19") return 1492;
+    if (id == "CreateStreamResponse_data_component_prop21_prop20") return 1493;
+    if (id == "CreateStreamResponse_data_component_prop21_prop21") return 1494;
+    if (id == "CreateStreamResponse_data_component_prop21_prop22") return 1495;
+    if (id == "CreateStreamResponse_data_component_prop21_prop23") return 1496;
+    if (id == "CreateStreamResponse_data_component_prop21_prop24") return 1497;
+    if (id == "CreateStreamResponse_data_metadata_component_prop1_items1") return 1498;
+    if (id == "CreateStreamResponse_data_metadata_component_prop3_items1") return 1499;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop1") return 1500;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop2") return 1501;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop3") return 1502;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop4") return 1503;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop5") return 1504;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop6") return 1505;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop7") return 1506;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop8") return 1507;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop9") return 1508;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop10") return 1509;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop11") return 1510;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop12") return 1511;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop13") return 1512;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop14") return 1513;
+    if (id == "CreateStreamResponse_data_metadata_component_prop5_prop15") return 1514;
+    if (id == "CreateStreamResponse_data_search_metadata_component_prop1_items1") return 1515;
+    if (id == "CreateStreamResponse_data_search_metadata_component_prop3_items1") return 1516;
+    if (id == "CreateStreamResponse_data_search_metadata_component_prop7_items1") return 1517;
+    if (id == "CreateStreamResponse_data_search_metadata_component_prop12_items1") return 1518;
+    if (id == "CreateStreamResponse_data_search_metadata_component_prop13_items1") return 1519;
+    if (id == "CreateStreamResponse_data_search_metadata_component_prop21_items1") return 1520;
+    if (id == "CreateStreamResponse_data_search_metadata_component_prop22_items1") return 1521;
+    if (id == "CreateTorrentResponse_component_prop1_prop1") return 1522;
+    if (id == "CreateTorrentResponse_component_prop1_prop2") return 1523;
+    if (id == "CreateTorrentResponse_component_prop1_prop3") return 1524;
+    if (id == "CreateTorrentResponse_component_prop1_prop4") return 1525;
+    if (id == "CreateTorrentResponse_component_prop1_prop5") return 1526;
+    if (id == "CreateTorrentResponse_component_prop1_prop6") return 1527;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop1") return 1528;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop2") return 1529;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop3") return 1530;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop4") return 1531;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop5") return 1532;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop6") return 1533;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop7") return 1534;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop8") return 1535;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop9") return 1536;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop10") return 1537;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop11") return 1538;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop12") return 1539;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop13") return 1540;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop14") return 1541;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop15") return 1542;
+    if (id == "CreateTorrentResponse_data_component_prop2_prop16") return 1543;
+    if (id == "CreateTorrentResponse_data_details_component_prop9_items1") return 1544;
+    if (id == "CreateTorrentResponse_data_details_component_prop15_items1") return 1545;
+    if (id == "CreateUsenetDownloadResponse_component_prop1_prop1") return 1546;
+    if (id == "CreateUsenetDownloadResponse_component_prop1_prop2") return 1547;
+    if (id == "CreateUsenetDownloadResponse_component_prop1_prop3") return 1548;
+    if (id == "CreateUsenetDownloadResponse_component_prop1_prop4") return 1549;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop1") return 1550;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop2") return 1551;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop3") return 1552;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop4") return 1553;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop5") return 1554;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop6") return 1555;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop7") return 1556;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop8") return 1557;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop9") return 1558;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop10") return 1559;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop11") return 1560;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop12") return 1561;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop13") return 1562;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop14") return 1563;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop15") return 1564;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop16") return 1565;
+    if (id == "CreateUsenetDownloadResponse_data_component_prop2_prop17") return 1566;
+    if (id == "CreateUsenetDownloadResponse_data_details_component_prop10_items1") return 1567;
+    if (id == "CreateUsenetDownloadResponse_data_details_component_prop16_items1") return 1568;
+    if (id == "CreateWebDownloadResponse_component_prop1_prop1") return 1569;
+    if (id == "CreateWebDownloadResponse_component_prop1_prop2") return 1570;
+    if (id == "CreateWebDownloadResponse_component_prop1_prop3") return 1571;
+    if (id == "CreateWebDownloadResponse_component_prop1_prop4") return 1572;
+    if (id == "CreateWebDownloadResponse_component_prop1_prop5") return 1573;
+    if (id == "CreateWebDownloadResponse_component_prop1_prop6") return 1574;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop1") return 1575;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop2") return 1576;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop3") return 1577;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop4") return 1578;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop5") return 1579;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop6") return 1580;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop7") return 1581;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop8") return 1582;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop9") return 1583;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop10") return 1584;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop11") return 1585;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop12") return 1586;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop13") return 1587;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop14") return 1588;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop15") return 1589;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop16") return 1590;
+    if (id == "CreateWebDownloadResponse_data_component_prop2_prop17") return 1591;
+    if (id == "CreateWebDownloadResponse_data_component_prop5_items1") return 1592;
+    if (id == "CreateWebDownloadResponse_data_details_component_prop9_items1") return 1593;
+    if (id == "CreateWebDownloadResponse_data_details_component_prop16_items1") return 1594;
+    if (id == "DeleteAssistantConversationsResponse_component_prop1_prop1") return 1595;
+    if (id == "DownloadReportQuery_component_prop3_app1") return 1596;
+    if (id == "DownloadReportQuery_component_prop4_app1") return 1597;
+    if (id == "EditTagResponse_component_prop1_prop1") return 1598;
+    if (id == "EditTagResponse_component_prop1_prop2") return 1599;
+    if (id == "EditTagResponse_component_prop1_prop3") return 1600;
+    if (id == "EditTorrent_component_prop2_items1") return 1601;
+    if (id == "EditTorrent_component_prop4_items1") return 1602;
+    if (id == "EditUsenetDownload_component_prop2_items1") return 1603;
+    if (id == "EditUsenetDownload_component_prop4_items1") return 1604;
+    if (id == "EditWebDownload_component_prop2_items1") return 1605;
+    if (id == "EditWebDownload_component_prop4_items1") return 1606;
+    if (id == "Get30DayStatsResponse_component_prop1_items1") return 1607;
+    if (id == "GetAllJobsByHashResponse_component_prop1_items1") return 1608;
+    if (id == "GetAllJobsResponse_component_prop1_items1") return 1609;
+    if (id == "GetAssistantUsageResponse_component_prop1_prop1") return 1610;
+    if (id == "GetAssistantUsageResponse_component_prop1_prop2") return 1611;
+    if (id == "GetChangelogsJsonResponse_component_prop1_items1") return 1612;
+    if (id == "GetChangelogsJsonResponse_data_inner_component_prop1_items1") return 1613;
+    if (id == "GetDownloadListResponse_component_prop1_items1") return 1614;
+    if (id == "GetDownloadListResponse_data_inner_component_prop22_items1") return 1615;
+    if (id == "GetHosterListResponse_component_prop1_items1") return 1616;
+    if (id == "GetHosterListResponse_data_inner_component_prop5_items1") return 1617;
+    if (id == "GetNewsServerAccountResponse_component_prop1_prop1") return 1618;
+    if (id == "GetNewsServerAccountResponse_component_prop1_prop2") return 1619;
+    if (id == "GetNewsServerAccountResponse_component_prop1_prop3") return 1620;
+    if (id == "GetNewsServerAccountResponse_component_prop1_prop4") return 1621;
+    if (id == "GetNewsServerAccountResponse_component_prop1_prop5") return 1622;
+    if (id == "GetNewsServerAccountResponse_component_prop1_prop6") return 1623;
+    if (id == "GetNewsServerConnectionInformationResponse_component_prop1_prop1") return 1624;
+    if (id == "GetNewsServerConnectionInformationResponse_component_prop1_prop2") return 1625;
+    if (id == "GetNewsServerConnectionInformationResponse_component_prop1_prop3") return 1626;
+    if (id == "GetNewsServerConnectionInformationResponse_component_prop1_prop4") return 1627;
+    if (id == "GetNewsServerConnectionInformationResponse_component_prop1_prop5") return 1628;
+    if (id == "GetNewsServerConnectionInformationResponse_component_prop1_prop6") return 1629;
+    if (id == "GetNewsServerConnectionInformationResponse_component_prop1_prop7") return 1630;
+    if (id == "GetNewsServerConnectionInformationResponse_component_prop1_prop8") return 1631;
+    if (id == "GetNotificationFeedResponse_component_prop1_items1") return 1632;
+    if (id == "GetOauthIntegrationsResponse_component_prop1_prop1") return 1633;
+    if (id == "GetOauthIntegrationsResponse_component_prop1_prop2") return 1634;
+    if (id == "GetOauthIntegrationsResponse_component_prop1_prop3") return 1635;
+    if (id == "GetOauthIntegrationsResponse_component_prop1_prop4") return 1636;
+    if (id == "GetReferralDataResponse_component_prop1_prop1") return 1637;
+    if (id == "GetReferralDataResponse_component_prop1_prop2") return 1638;
+    if (id == "GetReferralDataResponse_component_prop1_prop3") return 1639;
+    if (id == "GetRssFeedItemsResponse_component_prop1_items1") return 1640;
+    if (id == "GetSpecificJobResponse_component_prop1_prop1") return 1641;
+    if (id == "GetSpecificJobResponse_component_prop1_prop2") return 1642;
+    if (id == "GetSpecificJobResponse_component_prop1_prop3") return 1643;
+    if (id == "GetSpecificJobResponse_component_prop1_prop4") return 1644;
+    if (id == "GetSpecificJobResponse_component_prop1_prop5") return 1645;
+    if (id == "GetSpecificJobResponse_component_prop1_prop6") return 1646;
+    if (id == "GetSpecificJobResponse_component_prop1_prop7") return 1647;
+    if (id == "GetSpecificJobResponse_component_prop1_prop8") return 1648;
+    if (id == "GetSpecificJobResponse_component_prop1_prop9") return 1649;
+    if (id == "GetSpecificJobResponse_component_prop1_prop10") return 1650;
+    if (id == "GetSpecificJobResponse_component_prop1_prop11") return 1651;
+    if (id == "GetSpecificJobResponse_component_prop1_prop12") return 1652;
+    if (id == "GetSpecificJobResponse_component_prop1_prop13") return 1653;
+    if (id == "GetSpecificJobResponse_component_prop1_prop14") return 1654;
+    if (id == "GetSpecificJobResponse_component_prop1_prop15") return 1655;
+    if (id == "GetSpeedtestFilesResponse_component_prop1_items1") return 1656;
+    if (id == "GetSpeedtestFilesResponse_data_inner_component_prop2_prop1") return 1657;
+    if (id == "GetSpeedtestFilesResponse_data_inner_component_prop2_prop2") return 1658;
+    if (id == "GetStatsResponse_component_prop1_prop1") return 1659;
+    if (id == "GetStatsResponse_component_prop1_prop2") return 1660;
+    if (id == "GetStreamDataResponse_component_prop1_prop1") return 1661;
+    if (id == "GetStreamDataResponse_component_prop1_prop2") return 1662;
+    if (id == "GetStreamDataResponse_component_prop1_prop3") return 1663;
+    if (id == "GetStreamDataResponse_component_prop1_prop4") return 1664;
+    if (id == "GetStreamDataResponse_component_prop1_prop5") return 1665;
+    if (id == "GetStreamDataResponse_component_prop1_prop6") return 1666;
+    if (id == "GetStreamDataResponse_component_prop1_prop7") return 1667;
+    if (id == "GetStreamDataResponse_component_prop1_prop8") return 1668;
+    if (id == "GetStreamDataResponse_component_prop1_prop9") return 1669;
+    if (id == "GetStreamDataResponse_component_prop1_prop10") return 1670;
+    if (id == "GetStreamDataResponse_component_prop1_prop11") return 1671;
+    if (id == "GetStreamDataResponse_component_prop1_prop12") return 1672;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop1") return 1673;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop2") return 1674;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop3") return 1675;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop4") return 1676;
+    if (id == "GetStreamDataResponse_data_component_prop6_prop5") return 1677;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop1") return 1678;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop2") return 1679;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop3") return 1680;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop4") return 1681;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop5") return 1682;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop6") return 1683;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop7") return 1684;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop8") return 1685;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop9") return 1686;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop10") return 1687;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop11") return 1688;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop12") return 1689;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop13") return 1690;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop14") return 1691;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop15") return 1692;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop16") return 1693;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop17") return 1694;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop18") return 1695;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop19") return 1696;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop20") return 1697;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop21") return 1698;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop22") return 1699;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop23") return 1700;
+    if (id == "GetStreamDataResponse_data_component_prop10_prop24") return 1701;
+    if (id == "GetSubscriptionsResponse_component_prop1_items1") return 1702;
+    if (id == "GetTagsResponse_component_prop1_prop1") return 1703;
+    if (id == "GetTagsResponse_data_component_prop1_prop1") return 1704;
+    if (id == "GetTagsResponse_data_component_prop1_prop2") return 1705;
+    if (id == "GetTagsResponse_data_component_prop1_prop3") return 1706;
+    if (id == "GetTagsResponse_data_component_prop1_prop4") return 1707;
+    if (id == "GetTagsResponse_data_component_prop1_prop5") return 1708;
+    if (id == "GetTagsResponse_data_component_prop1_prop6") return 1709;
+    if (id == "GetTagsResponse_data_component_prop1_prop7") return 1710;
+    if (id == "GetTagsResponse_data_string_component_prop4_items1") return 1711;
+    if (id == "GetTagsResponse_data_string_component_prop6_items1") return 1712;
+    if (id == "GetTagsResponse_data_string_component_prop7_items1") return 1713;
+    if (id == "GetTokenFromDeviceCodeProcessResponse_component_prop1_prop1") return 1714;
+    if (id == "GetTokenFromDeviceCodeProcessResponse_component_prop1_prop2") return 1715;
+    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop1") return 1716;
+    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop2") return 1717;
+    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop3") return 1718;
+    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop4") return 1719;
+    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop5") return 1720;
+    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop6") return 1721;
+    if (id == "GetTorrentInfoFromFileResponse_component_prop1_prop7") return 1722;
+    if (id == "GetTorrentInfoFromFileResponse_data_component_prop1_items1") return 1723;
+    if (id == "GetTorrentInfoFromFileResponse_data_component_prop7_items1") return 1724;
+    if (id == "GetTorrentInfoResponse_component_prop1_prop1") return 1725;
+    if (id == "GetTorrentInfoResponse_component_prop1_prop2") return 1726;
+    if (id == "GetTorrentInfoResponse_component_prop1_prop3") return 1727;
+    if (id == "GetTorrentInfoResponse_component_prop1_prop4") return 1728;
+    if (id == "GetTorrentInfoResponse_component_prop1_prop5") return 1729;
+    if (id == "GetTorrentInfoResponse_component_prop1_prop6") return 1730;
+    if (id == "GetTorrentInfoResponse_component_prop1_prop7") return 1731;
+    if (id == "GetTorrentInfoResponse_data_component_prop1_items1") return 1732;
+    if (id == "GetTorrentInfoResponse_data_component_prop7_items1") return 1733;
+    if (id == "GetTorrentListResponseDataInner_component_prop4_items1") return 1734;
+    if (id == "GetTorrentListResponseDataInner_component_prop17_items1") return 1735;
+    if (id == "GetTorrentListResponseDataInner_component_prop32_items1") return 1736;
+    if (id == "GetTorrentResponse_component_prop1_prop1") return 1737;
+    if (id == "GetTorrentResponse_component_prop1_prop2") return 1738;
+    if (id == "GetTorrentResponse_component_prop1_prop3") return 1739;
+    if (id == "GetTorrentResponse_component_prop1_prop4") return 1740;
+    if (id == "GetTorrentResponse_component_prop1_prop5") return 1741;
+    if (id == "GetTorrentResponse_component_prop1_prop6") return 1742;
+    if (id == "GetTorrentResponse_component_prop1_prop7") return 1743;
+    if (id == "GetTorrentResponse_component_prop1_prop8") return 1744;
+    if (id == "GetTorrentResponse_component_prop1_prop9") return 1745;
+    if (id == "GetTorrentResponse_component_prop1_prop10") return 1746;
+    if (id == "GetTorrentResponse_component_prop1_prop11") return 1747;
+    if (id == "GetTorrentResponse_component_prop1_prop12") return 1748;
+    if (id == "GetTorrentResponse_component_prop1_prop13") return 1749;
+    if (id == "GetTorrentResponse_component_prop1_prop14") return 1750;
+    if (id == "GetTorrentResponse_component_prop1_prop15") return 1751;
+    if (id == "GetTorrentResponse_component_prop1_prop16") return 1752;
+    if (id == "GetTorrentResponse_component_prop1_prop17") return 1753;
+    if (id == "GetTorrentResponse_component_prop1_prop18") return 1754;
+    if (id == "GetTorrentResponse_component_prop1_prop19") return 1755;
+    if (id == "GetTorrentResponse_component_prop1_prop20") return 1756;
+    if (id == "GetTorrentResponse_component_prop1_prop21") return 1757;
+    if (id == "GetTorrentResponse_component_prop1_prop22") return 1758;
+    if (id == "GetTorrentResponse_component_prop1_prop23") return 1759;
+    if (id == "GetTorrentResponse_component_prop1_prop24") return 1760;
+    if (id == "GetTorrentResponse_component_prop1_prop25") return 1761;
+    if (id == "GetTorrentResponse_component_prop1_prop26") return 1762;
+    if (id == "GetTorrentResponse_component_prop1_prop27") return 1763;
+    if (id == "GetTorrentResponse_component_prop1_prop28") return 1764;
+    if (id == "GetTorrentResponse_component_prop1_prop29") return 1765;
+    if (id == "GetTorrentResponse_component_prop1_prop30") return 1766;
+    if (id == "GetTorrentResponse_component_prop1_prop31") return 1767;
+    if (id == "GetTorrentResponse_component_prop1_prop32") return 1768;
+    if (id == "GetTorrentResponse_component_prop1_prop33") return 1769;
+    if (id == "GetTorrentResponse_component_prop1_prop34") return 1770;
+    if (id == "GetTorrentResponse_component_prop1_prop35") return 1771;
+    if (id == "GetTorrentResponse_component_prop1_prop36") return 1772;
+    if (id == "GetTorrentResponse_component_prop1_prop37") return 1773;
+    if (id == "GetTorrentResponse_component_prop1_prop38") return 1774;
+    if (id == "GetTorrentResponse_component_prop1_prop39") return 1775;
+    if (id == "GetTorrentResponse_data_component_prop4_items1") return 1776;
+    if (id == "GetTorrentResponse_data_component_prop17_items1") return 1777;
+    if (id == "GetTorrentResponse_data_component_prop32_items1") return 1778;
+    if (id == "GetTransactionsResponse_component_prop1_items1") return 1779;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop1") return 1780;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop2") return 1781;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop3") return 1782;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop4") return 1783;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop5") return 1784;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop6") return 1785;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop7") return 1786;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop8") return 1787;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop9") return 1788;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop10") return 1789;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop11") return 1790;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop12") return 1791;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop13") return 1792;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop14") return 1793;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop15") return 1794;
+    if (id == "GetUsenetDownloadResponse_component_prop1_prop16") return 1795;
     return kNoSchema;
 }
 

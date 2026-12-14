@@ -1653,6 +1653,88 @@ DownloadsApi::getDownloadList(
     throw DownloadsApiException(statusCode, "Unexpected HTTP status code", responseBody);
 }
 
+std::shared_ptr<ReportDownloadResponse>
+DownloadsApi::reportDownload(
+    const std::shared_ptr<DownloadReportQuery>& downloadReportQuery) {
+    std::string serializedRequestBody;
+    std::string path = operationServerPrefix(m_context, "https://api.torbox.app") + "/v1/api/downloads/report";
+    std::map<std::string, std::string> headers;
+    static const std::vector<std::string> contentTypes{ "application/json", };
+    std::string requestContentType = selectPreferredContentType(contentTypes);
+    headers["Content-Type"] = requestContentType;
+    // Body params
+    if (isJsonContentType(requestContentType)) {
+        serializedRequestBody = boost::json::serialize(toRequestJsonValue(downloadReportQuery));
+    } else {
+        throw std::invalid_argument("Content type '" + requestContentType + "' does not support structured request bodies");
+    }
+
+    std::string responseContentType = "application/json";
+    static const std::vector<std::string> acceptTypes{ "application/json", };
+    responseContentType = selectPreferredContentType(acceptTypes);
+    headers["Accept"] = responseContentType;
+
+    // Security alternatives are OR groups containing AND-required schemes.
+    {
+        static const std::vector<SecurityRequirementGroup> operationSecurity = {
+            SecurityRequirementGroup{ {
+                SecuritySchemeUse{"ApiKey", "http", "", "", "bearer", {}},
+            } },
+        };
+        applyOperationSecurity("reportDownload", operationSecurity, path, headers);
+    }
+    auto statusCode = boost::beast::http::status::unknown;
+    std::string responseBody;
+    try {
+        std::tie(statusCode, responseBody) =
+            m_client->execute("POST",
+                              path,
+                              serializedRequestBody,
+                              headers);
+    }
+    catch(const std::exception& exception) {
+        handleStdException(exception);
+    }
+    catch(...) {
+        handleUncaughtException();
+    }
+
+    std::shared_ptr<ReportDownloadResponse> deserializedResponse = std::make_shared<ReportDownloadResponse>();
+    if (statusCode == boost::beast::http::status(200)) {
+        ResponseBodyDeserializer<std::shared_ptr<ReportDownloadResponse>>::deserialize(
+            deserializedResponse,
+            responseBody,
+            responseContentType,
+            false);
+        return deserializedResponse;
+    }
+    if (statusCode == boost::beast::http::status(401)) {
+        throw DownloadsApiException(statusCode, "Unauthorized", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(403)) {
+        throw DownloadsApiException(statusCode, "Forbidden", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(404)) {
+        throw DownloadsApiException(statusCode, "Not Found", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(409)) {
+        throw DownloadsApiException(statusCode, "Conflict", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(422)) {
+        throw DownloadsApiException(statusCode, "Validation Error", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(429)) {
+        throw DownloadsApiException(statusCode, "Too Many Requests", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(500)) {
+        throw DownloadsApiException(statusCode, "Internal Server Error", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(503)) {
+        throw DownloadsApiException(statusCode, "Service Unavailable", responseBody);
+    }
+    throw DownloadsApiException(statusCode, "Unexpected HTTP status code", responseBody);
+}
+
 std::shared_ptr<SearchDownloadsResponse>
 DownloadsApi::searchDownloads(
     const std::string& query, const boost::optional<std::int64_t>& offset, const boost::optional<std::int64_t>& limit, const boost::optional<bool>& files, const boost::optional<std::vector<std::string>>& type, const boost::optional<bool>& cached, const boost::optional<std::vector<std::string>>& tag) {

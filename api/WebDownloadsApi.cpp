@@ -1570,7 +1570,7 @@ WebDownloadsApi::controlWebDownload(
 
 std::shared_ptr<CreateWebDownloadResponse>
 WebDownloadsApi::createWebDownload(
-    const std::string& link, const boost::optional<std::string>& password, const boost::optional<std::string>& name, const boost::optional<bool>& asQueued, const boost::optional<bool>& addOnlyIfCached) {
+    const std::string& link, const boost::optional<std::string>& password, const boost::optional<std::string>& name, const boost::optional<bool>& asQueued, const boost::optional<bool>& addOnlyIfCached, const boost::optional<bool>& details) {
     std::string serializedRequestBody;
     std::string path = operationServerPrefix(m_context, "https://api.torbox.app") + "/v1/api/webdl/createwebdownload";
     std::map<std::string, std::string> headers;
@@ -1608,6 +1608,12 @@ WebDownloadsApi::createWebDownload(
     formParameters.emplace_back(
         "add_only_if_cached",
         toFormParameterValue(*addOnlyIfCached),
+        false);
+    }
+    if (hasFormParameterValue(details)) {
+    formParameters.emplace_back(
+        "details",
+        toFormParameterValue(*details),
         false);
     }
     if (normalizeMediaType(requestContentType) == "multipart/form-data") {
@@ -1814,6 +1820,111 @@ WebDownloadsApi::getHosterList(
     }
     if (statusCode == boost::beast::http::status(404)) {
         throw WebDownloadsApiException(statusCode, "Not Found", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(429)) {
+        throw WebDownloadsApiException(statusCode, "Too Many Requests", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(500)) {
+        throw WebDownloadsApiException(statusCode, "Internal Server Error", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(503)) {
+        throw WebDownloadsApiException(statusCode, "Service Unavailable", responseBody);
+    }
+    throw WebDownloadsApiException(statusCode, "Unexpected HTTP status code", responseBody);
+}
+
+std::shared_ptr<GetWebDownloadResponse>
+WebDownloadsApi::getWebDownload(
+    const std::int64_t& id, const boost::optional<bool>& bypassCache, const boost::optional<bool>& files) {
+    std::string serializedRequestBody;
+    std::string path = operationServerPrefix(m_context, "https://api.torbox.app") + "/v1/api/webdl/myitem";
+    std::map<std::string, std::string> headers;
+    // Query parameters preserve style, explode, allowReserved, and allowEmptyValue.
+    std::stringstream queryParameterStream;
+    const char* queryParameterSeparator = "?";
+    if (bypassCache) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "bypass_cache",
+            *bypassCache,
+            "form",
+            true,
+            false,
+            false);
+    }
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "id",
+            id,
+            "form",
+            true,
+            false,
+            false);
+    if (files) {
+        appendParamQueryParameter(
+            queryParameterStream,
+            queryParameterSeparator,
+            "files",
+            *files,
+            "form",
+            true,
+            false,
+            false);
+    }
+    path += queryParameterStream.str();
+
+    std::string responseContentType = "application/json";
+    static const std::vector<std::string> acceptTypes{ "application/json", };
+    responseContentType = selectPreferredContentType(acceptTypes);
+    headers["Accept"] = responseContentType;
+
+    // Security alternatives are OR groups containing AND-required schemes.
+    {
+        static const std::vector<SecurityRequirementGroup> operationSecurity = {
+            SecurityRequirementGroup{ {
+                SecuritySchemeUse{"ApiKey", "http", "", "", "bearer", {}},
+            } },
+        };
+        applyOperationSecurity("getWebDownload", operationSecurity, path, headers);
+    }
+    auto statusCode = boost::beast::http::status::unknown;
+    std::string responseBody;
+    try {
+        std::tie(statusCode, responseBody) =
+            m_client->execute("GET",
+                              path,
+                              serializedRequestBody,
+                              headers);
+    }
+    catch(const std::exception& exception) {
+        handleStdException(exception);
+    }
+    catch(...) {
+        handleUncaughtException();
+    }
+
+    std::shared_ptr<GetWebDownloadResponse> deserializedResponse = std::make_shared<GetWebDownloadResponse>();
+    if (statusCode == boost::beast::http::status(200)) {
+        ResponseBodyDeserializer<std::shared_ptr<GetWebDownloadResponse>>::deserialize(
+            deserializedResponse,
+            responseBody,
+            responseContentType,
+            false);
+        return deserializedResponse;
+    }
+    if (statusCode == boost::beast::http::status(401)) {
+        throw WebDownloadsApiException(statusCode, "Unauthorized", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(403)) {
+        throw WebDownloadsApiException(statusCode, "Forbidden", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(404)) {
+        throw WebDownloadsApiException(statusCode, "Not Found", responseBody);
+    }
+    if (statusCode == boost::beast::http::status(422)) {
+        throw WebDownloadsApiException(statusCode, "Validation Error", responseBody);
     }
     if (statusCode == boost::beast::http::status(429)) {
         throw WebDownloadsApiException(statusCode, "Too Many Requests", responseBody);

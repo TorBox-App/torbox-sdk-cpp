@@ -20,6 +20,7 @@
 #define TORBOX_MODEL_CreateWebDownloadResponse_data_MODEL_H_
 
 #include <string>
+#include "CreateWebDownloadResponse_data_details.h"
 #include <vector>
 #include "AnyType.h"
 #include <memory>
@@ -79,6 +80,12 @@ public:
     std::vector<std::string> getLinkList() const;
     void setLinkList(std::vector<std::string> value);
 
+    /// <summary>
+    /// 
+    /// </summary>
+    CreateWebDownloadResponse_data_details getDetails() const;
+    void setDetails(CreateWebDownloadResponse_data_details value);
+
 protected:
     //////////////////////////////////////
     // Override these for customization //
@@ -99,6 +106,8 @@ protected:
     bool m_Jdownloader_idIsSet = false;
     std::vector<std::string> m_Link_list;
     bool m_Link_listIsSet = false;
+    CreateWebDownloadResponse_data_details m_Details;
+    bool m_DetailsIsSet = false;
 };
 
 std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<CreateWebDownloadResponse_data>>& data);

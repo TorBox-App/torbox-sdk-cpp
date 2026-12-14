@@ -723,6 +723,9 @@ boost::json::object CreateWebDownloadResponse_data::toJsonObject_internal() cons
         if (m_Link_listIsSet) {
             object["link_list"] = JsonValueConverter<std::vector<std::string>>::toJsonValue(getLinkList());
         }
+        if (m_DetailsIsSet) {
+            object["details"] = JsonValueConverter<CreateWebDownloadResponse_data_details>::toJsonValue(getDetails());
+        }
     return object;
 }
 
@@ -738,6 +741,8 @@ void CreateWebDownloadResponse_data::fromJsonObject_internal(boost::json::object
     m_Jdownloader_id = {};
     m_Link_listIsSet = false;
     m_Link_list = {};
+    m_DetailsIsSet = false;
+    m_Details = {};
     {
         const auto HashIt = object.find("hash");
         if (HashIt != object.end()) {
@@ -801,6 +806,19 @@ void CreateWebDownloadResponse_data::fromJsonObject_internal(boost::json::object
             }
         }
     }
+    {
+        const auto DetailsIt = object.find("details");
+        if (DetailsIt != object.end()) {
+            if (!DetailsIt->value().is_null()) {
+            try {
+                setDetails(JsonValueConverter<CreateWebDownloadResponse_data_details>::fromJsonValue(DetailsIt->value()));
+            } catch (std::exception const& ex) {
+                throw std::invalid_argument(
+                    "Decode failed for 'details' in CreateWebDownloadResponse_data: " + std::string(ex.what()));
+            }
+            }
+        }
+    }
 }
 
 std::string CreateWebDownloadResponse_data::getHash() const
@@ -857,6 +875,17 @@ void CreateWebDownloadResponse_data::setLinkList(std::vector<std::string> value)
     
     m_Link_list = std::move(value);
     m_Link_listIsSet = true;
+}
+CreateWebDownloadResponse_data_details CreateWebDownloadResponse_data::getDetails() const
+{
+    return m_Details;
+}
+
+void CreateWebDownloadResponse_data::setDetails(CreateWebDownloadResponse_data_details value)
+{
+    
+    m_Details = std::move(value);
+    m_DetailsIsSet = true;
 }
 
 std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<CreateWebDownloadResponse_data>>& data)

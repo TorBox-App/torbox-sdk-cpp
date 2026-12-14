@@ -717,6 +717,9 @@ boost::json::object CreateUsenetDownloadResponse_data::toJsonObject_internal() c
         if (m_Auth_idIsSet) {
             object["auth_id"] = JsonValueConverter<std::string>::toJsonValue(getAuthId());
         }
+        if (m_DetailsIsSet) {
+            object["details"] = JsonValueConverter<CreateUsenetDownloadResponse_data_details>::toJsonValue(getDetails());
+        }
     return object;
 }
 
@@ -728,6 +731,8 @@ void CreateUsenetDownloadResponse_data::fromJsonObject_internal(boost::json::obj
     m_Usenetdownload_id = {};
     m_Auth_idIsSet = false;
     m_Auth_id = {};
+    m_DetailsIsSet = false;
+    m_Details = {};
     {
         const auto HashIt = object.find("hash");
         if (HashIt != object.end()) {
@@ -767,6 +772,19 @@ void CreateUsenetDownloadResponse_data::fromJsonObject_internal(boost::json::obj
             }
         }
     }
+    {
+        const auto DetailsIt = object.find("details");
+        if (DetailsIt != object.end()) {
+            if (!DetailsIt->value().is_null()) {
+            try {
+                setDetails(JsonValueConverter<CreateUsenetDownloadResponse_data_details>::fromJsonValue(DetailsIt->value()));
+            } catch (std::exception const& ex) {
+                throw std::invalid_argument(
+                    "Decode failed for 'details' in CreateUsenetDownloadResponse_data: " + std::string(ex.what()));
+            }
+            }
+        }
+    }
 }
 
 std::string CreateUsenetDownloadResponse_data::getHash() const
@@ -801,6 +819,17 @@ void CreateUsenetDownloadResponse_data::setAuthId(std::string value)
     
     m_Auth_id = std::move(value);
     m_Auth_idIsSet = true;
+}
+CreateUsenetDownloadResponse_data_details CreateUsenetDownloadResponse_data::getDetails() const
+{
+    return m_Details;
+}
+
+void CreateUsenetDownloadResponse_data::setDetails(CreateUsenetDownloadResponse_data_details value)
+{
+    
+    m_Details = std::move(value);
+    m_DetailsIsSet = true;
 }
 
 std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<CreateUsenetDownloadResponse_data>>& data)

@@ -19,6 +19,7 @@
 #ifndef TORBOX_MODEL_CreateUsenetDownloadResponse_data_MODEL_H_
 #define TORBOX_MODEL_CreateUsenetDownloadResponse_data_MODEL_H_
 
+#include "CreateUsenetDownloadResponse_data_details.h"
 #include <string>
 #include <vector>
 #include <memory>
@@ -66,6 +67,12 @@ public:
     std::string getAuthId() const;
     void setAuthId(std::string value);
 
+    /// <summary>
+    /// 
+    /// </summary>
+    CreateUsenetDownloadResponse_data_details getDetails() const;
+    void setDetails(CreateUsenetDownloadResponse_data_details value);
+
 protected:
     //////////////////////////////////////
     // Override these for customization //
@@ -82,6 +89,8 @@ protected:
     bool m_Usenetdownload_idIsSet = false;
     std::string m_Auth_id = "";
     bool m_Auth_idIsSet = false;
+    CreateUsenetDownloadResponse_data_details m_Details;
+    bool m_DetailsIsSet = false;
 };
 
 std::string createJsonStringFromModelVector(const std::vector<std::shared_ptr<CreateUsenetDownloadResponse_data>>& data);
