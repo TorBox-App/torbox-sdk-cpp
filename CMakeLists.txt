@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(torbox-sdk VERSION 9.4.2026121401 LANGUAGES CXX)
+project(torbox-sdk VERSION 9.4.2026122301 LANGUAGES CXX)
 
 include(GNUInstallDirs)
 
